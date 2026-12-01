@@ -1,21 +1,21 @@
 {
- "title": "「好き」を先に言うのは男？女？",
+ "title": "花火の夜、「好き」を先に言うのは？",
  "note": "心理学の実験の紹介です(個人差があります)",
  "sources": [
   "Ackerman, Griskevicius & Li (2011) Let's get serious: Communicating commitment in romantic relationships. J Pers Soc Psychol, 100(6), 1079-1094(要旨で確認)"
  ],
  "beats": [
   {
-   "id": "b01",
+   "id": "c01",
    "shot": "CF4",
-   "caption": "[[好き]]を先に言うのは\n男？女？",
-   "narration": "「好き」って、先に言うのは、男の人？ 女の人？",
+   "caption": "花火の夜\n[[好き]]を先に言うのは？",
+   "narration": "花火の夜。「好き」って、先に言うのは、どっち？",
    "cafe": {
     "pairs": [
      {
       "gap": [
        2.4,
-       2.2
+       2.1
       ]
      }
     ],
@@ -23,69 +23,75 @@
    }
   },
   {
-   "id": "b02",
+   "id": "c02",
    "shot": "CF7",
-   "caption": "答えは\n[[男性のほう]]",
-   "narration": "実は、答えは、男性のほうです。",
+   "caption": "[[好き]]って\n言いたいな…",
+   "narration": "彼女は、好きって言いたい。でも、先に言うのは、ちょっと怖い。",
    "cafe": {
     "pairs": [
      {
       "gap": [
-       2.2,
+       2.1,
        1.9
-      ]
+      ],
+      "talk": "L"
      }
     ],
     "place": "fireworks"
    },
-   "stat": {
-    "big": "男性が先",
-    "lines": [
-     "実験の結果"
-    ]
-   }
+   "bubbles": [
+    {
+     "who": "L",
+     "text": "好きって\n言いたいな…"
+    }
+   ]
   },
   {
-   "id": "b03",
+   "id": "c03",
    "shot": "CF1",
-   "caption": "実は\n[[先に言いがち]]",
-   "narration": "男って、意外と、先に言っちゃいがちなんです。",
+   "caption": "やっぱり\n[[待とうかな]]",
+   "narration": "やっぱり、彼から言ってくれるのを、待とうかな。",
    "cafe": {
     "pairs": [
      {
       "gap": [
        1.9,
-       1.8
+       2.0
       ],
-      "hearts": true
+      "talk": "L"
      }
     ],
-    "place": "sunset"
-   }
+    "place": "night"
+   },
+   "bubbles": [
+    {
+     "who": "L",
+     "text": "彼から\n言ってほしいな"
+    }
+   ]
   },
   {
-   "id": "b04",
-   "shot": "CF3",
-   "caption": "実験では",
-   "narration": "恋愛の実験で、調べられました。",
+   "id": "c04",
+   "shot": "CF4",
+   "caption": "でも\n[[ちょっと待って]]",
+   "narration": "でもね、ちょっと待ってください。",
    "cafe": {
     "pairs": [
      {
       "gap": [
-       1.8,
+       2.0,
        1.8
-      ],
-      "talk": "both"
+      ]
      }
     ],
-    "place": "cafe"
+    "place": "bar"
    }
   },
   {
-   "id": "b05",
-   "shot": "CF4",
-   "caption": "[[6つの研究]]で\n確かめた",
-   "narration": "六つの研究で、今の恋人や、昔の恋人との関係を振り返ってもらったんです。",
+   "id": "c05",
+   "shot": "CF7",
+   "caption": "先に言うのは\n[[男性が多い]]",
+   "narration": "実は、先に好きって言っているのは、男性のほうが多いんです。",
    "cafe": {
     "pairs": [
      {
@@ -95,14 +101,20 @@
       ]
      }
     ],
-    "place": "dinner"
+    "place": "cafe"
+   },
+   "stat": {
+    "big": "先に言うのは",
+    "lines": [
+     "男性のほうが多い"
+    ]
    }
   },
   {
-   "id": "b06",
+   "id": "c06",
    "shot": "CF6",
-   "caption": "多くの人は\n[[女性が先]]と思う",
-   "narration": "すると、多くの人は、女性が先に言うと思っていました。",
+   "caption": "みんなの予想は\n[[女性が先]]",
+   "narration": "みんなは、女性が先だと思っていたのに、意外ですよね。",
    "cafe": {
     "pairs": [
      {
@@ -112,49 +124,48 @@
       ]
      }
     ],
-    "place": "park"
+    "place": "dinner"
    },
    "stat": {
-    "big": "女性が先？",
+    "big": "予想: 女性が先",
     "lines": [
-     "多くの人の予想"
+     "実際: 男性が先"
     ]
    }
   },
   {
-   "id": "b07",
+   "id": "c07",
    "shot": "CF4",
-   "caption": "でも実際は\n[[男性が先]]",
-   "narration": "でも、実際に先に言っていたのは、男性のほうでした。",
+   "caption": "恋人たちに聞いた\n[[実験]]でわかった",
+   "narration": "恋人同士に聞いた、心理学の実験で、わかったことです。",
    "cafe": {
     "pairs": [
      {
       "gap": [
        1.7,
-       1.4
-      ],
-      "hearts": true
+       1.5
+      ]
      }
     ],
-    "place": "fireworks"
+    "place": "park"
    }
   },
   {
-   "id": "b08",
+   "id": "c08",
    "shot": "CF7",
-   "caption": "さらに\n[[男性のほうが嬉しい]]",
-   "narration": "さらに、言われたときに、より嬉しいと答えたのも、男性でした。",
+   "caption": "言われて\n[[嬉しい]]のも男性",
+   "narration": "しかも、好きと言われて、より嬉しいと答えたのも、男性でした。",
    "cafe": {
     "pairs": [
      {
       "gap": [
-       1.4,
-       1.2
+       1.5,
+       1.3
       ],
       "hearts": true
      }
     ],
-    "place": "night"
+    "place": "aquarium"
    },
    "stat": {
     "big": "言われて嬉しい",
@@ -164,109 +175,75 @@
    }
   },
   {
-   "id": "b09",
+   "id": "c09",
    "shot": "CF1",
-   "caption": "男は\n[[言われると嬉しい]]",
-   "narration": "つまり、男の人は、好きと言われると、思った以上に嬉しいんです。",
-   "cafe": {
-    "pairs": [
-     {
-      "gap": [
-       1.2,
-       1.3
-      ]
-     }
-    ],
-    "place": "bar"
-   }
-  },
-  {
-   "id": "b10",
-   "shot": "CF4",
-   "caption": "理由は\n[[気持ちを伝えるコスト]]",
-   "narration": "理由は、気持ちを伝える得と損を考える理論で、説明されています。",
+   "caption": "だから\n[[先に言って]]OK",
+   "narration": "だったら、先に言っても、彼は喜ぶ可能性が高いんです。",
    "cafe": {
     "pairs": [
      {
       "gap": [
        1.3,
-       1.5
-      ]
+       1.4
+      ],
+      "hearts": true
      }
     ],
-    "place": "aquarium"
+    "place": "sunset"
    }
   },
   {
-   "id": "b11",
-   "shot": "CF6",
-   "caption": "「好き」の意味は\n[[言う人と時期]]で変わる",
-   "narration": "しかも、好きの伝わり方は、言う人や、タイミングで変わると言われます。",
+   "id": "c10",
+   "shot": "CF4",
+   "caption": "帰り道\n[[勇気を出して]]",
+   "narration": "帰り道。彼女は、勇気を出しました。",
    "cafe": {
     "pairs": [
      {
       "gap": [
-       1.5,
-       1.5
-      ]
+       1.4,
+       1.2
+      ],
+      "talk": "L"
      }
     ],
     "place": "street"
    }
   },
   {
-   "id": "b12",
-   "shot": "CF4",
-   "caption": "使える一言は\n[[これ]]",
-   "narration": "じゃあ、使える一言は、これです。",
-   "cafe": {
-    "pairs": [
-     {
-      "gap": [
-       1.5,
-       1.4
-      ],
-      "talk": "L"
-     }
-    ],
-    "place": "cafe"
-   }
-  },
-  {
-   "id": "b13",
+   "id": "c11",
    "shot": "CF7",
-   "caption": "[[一緒にいると\n楽しいな]]",
-   "narration": "一緒にいると、楽しいな。",
-   "cafe": {
-    "pairs": [
-     {
-      "gap": [
-       1.4,
-       1.0
-      ],
-      "talk": "L",
-      "hearts": true
-     }
-    ],
-    "place": "sunset"
-   },
-   "bubbles": [
-    {
-     "who": "L",
-     "text": "一緒にいると、\n楽しいな"
-    }
-   ]
-  },
-  {
-   "id": "b14",
-   "shot": "CF4",
-   "caption": "[[今日 会えて\n嬉しかった]]",
-   "narration": "今日、会えて、嬉しかった。",
+   "caption": "今日\n[[嬉しかった]]",
+   "narration": "今日、一緒に来られて、嬉しかった。",
    "cafe": {
     "pairs": [
      {
       "gap": [
        1.2,
+       1.0
+      ],
+      "talk": "L"
+     }
+    ],
+    "place": "street"
+   },
+   "bubbles": [
+    {
+     "who": "L",
+     "text": "今日、一緒に来られて\n嬉しかった"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "shot": "CF4",
+   "caption": "…[[好きだな]]",
+   "narration": "それから、小さく。好きだな。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.0,
        0.9
       ],
       "talk": "L",
@@ -278,15 +255,76 @@
    "bubbles": [
     {
      "who": "L",
-     "text": "今日、会えて\n嬉しかった"
+     "text": "…好きだな"
     }
    ]
   },
   {
-   "id": "b15",
+   "id": "c13",
+   "shot": "CF6",
+   "caption": "彼は\n[[にっこり]]",
+   "narration": "彼は、一瞬固まって、それから、にっこり笑いました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       0.9,
+       0.8
+      ],
+      "talk": "R",
+      "hearts": true
+     }
+    ],
+    "place": "rain"
+   },
+   "bubbles": [
+    {
+     "who": "R",
+     "text": "え…\n俺も好き"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "shot": "CF7",
+   "caption": "コツは\n[[軽く]]伝える",
+   "narration": "コツは、重い告白にしないこと。ひと言で、十分です。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.0,
+       1.3
+      ]
+     }
+    ],
+    "place": "park"
+   }
+  },
+  {
+   "id": "c15",
    "shot": "CF1",
-   "caption": "重い告白じゃなくて\n[[軽く]]でOK",
-   "narration": "いきなり重い告白じゃなくて、軽い好意の一言からで、大丈夫です。",
+   "caption": "男の[[あるある]]",
+   "narration": "男は、好きって言われると、にやけるのを隠せなかったりします。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.3,
+       1.4
+      ],
+      "talk": "R",
+      "hearts": true
+     }
+    ],
+    "place": "bar"
+   }
+  },
+  {
+   "id": "c16",
+   "shot": "CF3",
+   "caption": "ただし\n[[人それぞれ]]",
+   "narration": "ただし、実験の傾向なので、人によって違うと言われます。",
    "cafe": {
     "pairs": [
      {
@@ -296,54 +334,19 @@
       ]
      }
     ],
-    "place": "park"
-   }
-  },
-  {
-   "id": "b16",
-   "shot": "CF3",
-   "caption": "男の[[あるある]]",
-   "narration": "男は、言いたいのに、先に言えない人もいますけどね。",
-   "cafe": {
-    "pairs": [
-     {
-      "gap": [
-       1.5,
-       1.5
-      ],
-      "talk": "R"
-     }
-    ],
-    "place": "bar"
-   }
-  },
-  {
-   "id": "b17",
-   "shot": "CF6",
-   "caption": "ただし\n[[個人差]]あり",
-   "narration": "ただし、実験の傾向なので、人によって違うと言われます。",
-   "cafe": {
-    "pairs": [
-     {
-      "gap": [
-       1.5,
-       1.6
-      ]
-     }
-    ],
     "place": "night"
    }
   },
   {
-   "id": "b18",
+   "id": "c17",
    "shot": "CF4",
-   "caption": "相手のペースを\n[[大切に]]",
-   "narration": "相手のペースを、大切にしてください。",
+   "caption": "相手の\n[[ペース]]を大切に",
+   "narration": "相手のペースを、大切にしてくださいね。",
    "cafe": {
     "pairs": [
      {
       "gap": [
-       1.6,
+       1.5,
        1.4
       ]
      }
@@ -352,16 +355,16 @@
    }
   },
   {
-   "id": "b19",
+   "id": "c18",
    "shot": "CF7",
    "caption": "あなたは\n[[先に言う派？]]",
-   "narration": "あなたは、先に言う派ですか？ 待つ派ですか？ コメントで教えてください。",
+   "narration": "あなたは、先に言う派？ 待つ派？ コメントで教えてください。",
    "cafe": {
     "pairs": [
      {
       "gap": [
        1.4,
-       1.1
+       1.0
       ],
       "talk": "both",
       "hearts": true
