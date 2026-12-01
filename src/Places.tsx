@@ -3,7 +3,7 @@ import { Doll, Heart } from "./Doll";
 import { easeInOutCubic } from "./layout";
 import type { CafePair, SceneDef } from "./script";
 
-export type Place = "cafe" | "street" | "dinner" | "bar" | "sunset" | "night" | "park" | "aquarium" | "rain";
+export type Place = "cafe" | "street" | "dinner" | "bar" | "sunset" | "night" | "park" | "aquarium" | "rain" | "fireworks";
 
 export const PLACE_LOOK: Record<Place, { bg: string; fog: string; amb: number; ambColor: string; dir: number; dirColor: string; dirPos: [number, number, number] }> = {
   cafe: { bg: "#a8d4f6", fog: "#cfe6f7", amb: 0.85, ambColor: "#ffffff", dir: 1.5, dirColor: "#ffffff", dirPos: [7, 14, 9] },
@@ -14,6 +14,7 @@ export const PLACE_LOOK: Record<Place, { bg: string; fog: string; amb: number; a
   park: { bg: "#f0a08a", fog: "#f3b7a0", amb: 0.95, ambColor: "#ffe0c8", dir: 1.2, dirColor: "#ffc79a", dirPos: [6, 8, 10] },
   aquarium: { bg: "#06183a", fog: "#0a2850", amb: 0.9, ambColor: "#9ad0ff", dir: 1.1, dirColor: "#bfe6ff", dirPos: [0, 6, 12] },
   rain: { bg: "#6d7f9c", fog: "#8a9ab4", amb: 0.95, ambColor: "#d4dff0", dir: 1.0, dirColor: "#e6eeff", dirPos: [0, 8, 10] },
+  fireworks: { bg: "#070a24", fog: "#0d1236", amb: 0.95, ambColor: "#b0b8ff", dir: 1.1, dirColor: "#ffd9f0", dirPos: [0, 8, 12] },
   night: { bg: "#0b1030", fog: "#141b4a", amb: 1.0, ambColor: "#a8b4ff", dir: 1.3, dirColor: "#c4ccff", dirPos: [0, 6, 12] },
 };
 
@@ -519,6 +520,58 @@ export const Umbrella: React.FC<{ z: number }> = ({ z }) => (
   </group>
 );
 
+// 花火大会(夜空に花火が上がる)
+const Fireworks: React.FC<{ frame: number }> = ({ frame }) => {
+  const COLORS = ["#ff6fa8", "#ffd45e", "#7fd8ff", "#b69cff", "#ff9a5e"];
+  return (
+    <group>
+      <Floor color="#1a1f3a" />
+      {/* 川面の光 */}
+      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.03, -12]}>
+        <planeGeometry args={[60, 14]} />
+        <meshStandardMaterial color="#1b2a5a" emissive="#2a3c8a" emissiveIntensity={0.5} />
+      </mesh>
+      {/* 花火(周期的に開く) */}
+      {[0, 1, 2, 3].map((k) => {
+        const period = 70;
+        const ph = (((frame + k * 19) % period) + period) % period;
+        const cx = -9 + k * 6 + Math.sin(k * 2.1) * 1.5;
+        const cy = 8 + ((k * 5) % 3);
+        const r = ph < 12 ? 0.2 : Math.min(3.6, (ph - 12) * 0.12);
+        const rise = ph < 12 ? -((12 - ph) * 0.9) : 0;
+        const fade = ph < 12 ? 1 : Math.max(0.05, 1 - (ph - 12) / 52);
+        const col = COLORS[(k + Math.floor((frame + k * 19) / period)) % COLORS.length];
+        return (
+          <group key={k} position={[cx, cy + rise, -16]}>
+            {Array.from({ length: 22 }).map((_, i) => {
+              const a = (i / 22) * Math.PI * 2;
+              return (
+                <mesh key={i} position={[Math.cos(a) * r, Math.sin(a) * r - (ph > 12 ? (ph - 12) * 0.012 * (ph - 12) * 0.05 : 0), 0]}>
+                  <sphereGeometry args={[0.2, 6, 6]} />
+                  <meshStandardMaterial color={col} emissive={col} emissiveIntensity={2.2 * fade} transparent opacity={fade} />
+                </mesh>
+              );
+            })}
+          </group>
+        );
+      })}
+      {/* 屋台の提灯 */}
+      {Array.from({ length: 9 }).map((_, i) => (
+        <group key={i} position={[-16 + i * 4, 0, -9]}>
+          <mesh position={[0, 0.8, 0]}>
+            <boxGeometry args={[2.4, 1.6, 1.6]} />
+            <meshStandardMaterial color={["#c94f4f", "#e8c06a", "#4f7fc9"][i % 3]} roughness={0.9} />
+          </mesh>
+          <mesh position={[0, 2.2, 0.9]}>
+            <sphereGeometry args={[0.3, 10, 10]} />
+            <meshStandardMaterial color="#ff8a5e" emissive="#ff6a3a" emissiveIntensity={1.4 + 0.3 * Math.sin(frame * 0.1 + i)} />
+          </mesh>
+        </group>
+      ))}
+    </group>
+  );
+};
+
 export const PlaceBackdrop: React.FC<{ place: Place; frame: number }> = ({ place, frame }) => {
   switch (place) {
     case "street":
@@ -537,6 +590,8 @@ export const PlaceBackdrop: React.FC<{ place: Place; frame: number }> = ({ place
       return <Aquarium frame={frame} />;
     case "rain":
       return <Rain frame={frame} />;
+    case "fireworks":
+      return <Fireworks frame={frame} />;
     default:
       return null;
   }
@@ -555,7 +610,7 @@ export const PlaceStage: React.FC<{ scene: SceneDef; t: number; frame: number; p
   const p = Math.min(1, Math.max(0, (t - scene.start) / Math.max(0.1, scene.end - scene.start)));
   const e = easeInOutCubic(p);
   const mode: "face" | "walk" | "watch" | "close" =
-    place === "street" ? "walk" : place === "sunset" || place === "night" || place === "aquarium" ? "watch" : place === "rain" ? "close" : "face";
+    place === "street" ? "walk" : place === "sunset" || place === "night" || place === "aquarium" || place === "fireworks" ? "watch" : place === "rain" ? "close" : "face";
   return (
     <>
       <PlaceBackdrop place={place} frame={frame} />
