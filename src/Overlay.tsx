@@ -180,14 +180,15 @@ export const Overlay: React.FC<{ script: VideoScript }> = ({ script }) => {
       <div
         style={{
           position: "absolute",
-          top: 1620,
-          left: 0,
-          width: 1080,
-          textAlign: "center",
+          bottom: 36,
+          left: 40,
+          width: 1000,
+          textAlign: "left",
           color: "#fff",
-          fontSize: 30,
-          fontWeight: 700,
-          textShadow: "0 2px 6px rgba(0,0,0,0.7)",
+          opacity: 0.5,
+          fontSize: 22,
+          fontWeight: 500,
+          textShadow: "0 1px 3px rgba(0,0,0,0.6)",
         }}
       >
         ※{script.note}
