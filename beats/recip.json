@@ -1,0 +1,378 @@
+{
+ "title": "好きな人に好かれるには(好意の返報性)",
+ "note": "心理学の実験の紹介です(個人差があります)",
+ "sources": [
+  "Curtis & Miller (1986) Believing another likes or dislikes you(Sprecher 2021 Curr Psychol 42:1044 の引用で確認)",
+  "Montoya & Insko (2008) / Aronson & Worchel (1966)(同上)",
+  "Boothby et al. (2018) liking gap(同上。一次未確認)"
+ ],
+ "beats": [
+  {
+   "id": "r01",
+   "shot": "CF4",
+   "caption": "好きな人に\n[[好かれる]]には？",
+   "narration": "好きな人に、好かれるには、どうしたらいいと思いますか？",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.4,
+       2.3
+      ]
+     }
+    ],
+    "place": "sunset"
+   }
+  },
+  {
+   "id": "r02",
+   "shot": "CF7",
+   "caption": "答えは\n[[好意を先に伝える]]",
+   "narration": "答えは、あなたの好意を、先に伝えることです。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.3,
+       2.0
+      ],
+      "talk": "L"
+     }
+    ],
+    "place": "street"
+   },
+   "bubbles": [
+    {
+     "who": "L",
+     "text": "あなたと話すの\n楽しい！"
+    }
+   ]
+  },
+  {
+   "id": "r03",
+   "shot": "CF4",
+   "caption": "好かれると\n[[好きになりやすい]]",
+   "narration": "人は、好かれていると感じると、相手を好きになりやすいんです。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.2,
+       1.8
+      ],
+      "hearts": true
+     }
+    ],
+    "place": "street"
+   },
+   "stat": {
+    "big": "好意の返報性",
+    "lines": [
+     "好かれる → 好きになる"
+    ]
+   }
+  },
+  {
+   "id": "r04",
+   "shot": "CF3",
+   "caption": "実験では",
+   "narration": "実験では、相手に好かれていると思った人は、",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.8,
+       1.8
+      ],
+      "talk": "both"
+     }
+    ],
+    "place": "dinner"
+   }
+  },
+  {
+   "id": "r05",
+   "shot": "CF6",
+   "caption": "[[より優しく]]\n自分のことも話した",
+   "narration": "より優しく接して、自分のことも話すようになりました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.8,
+       1.5
+      ],
+      "talk": "both"
+     }
+    ],
+    "place": "dinner"
+   },
+   "bubbles": [
+    {
+     "who": "R",
+     "text": "実は私ね…"
+    }
+   ]
+  },
+  {
+   "id": "r06",
+   "shot": "CF4",
+   "caption": "すると相手からも\n[[好かれやすく]]",
+   "narration": "すると、相手からも、好かれやすくなったんです。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.5,
+       1.3
+      ],
+      "hearts": true
+     }
+    ],
+    "place": "dinner"
+   }
+  },
+  {
+   "id": "r07",
+   "shot": "CF1",
+   "caption": "好意は\n[[返ってくる]]",
+   "narration": "つまり、好意は、まわりまわって返ってくるんです。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.3,
+       1.3
+      ],
+      "hearts": true
+     }
+    ],
+    "place": "sunset"
+   }
+  },
+  {
+   "id": "r08",
+   "shot": "CF2",
+   "caption": "でも\n[[ここが落とし穴]]",
+   "narration": "でも、ここに落とし穴があります。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.2,
+       2.6
+      ]
+     }
+    ],
+    "place": "bar"
+   }
+  },
+  {
+   "id": "r09",
+   "shot": "CF7",
+   "caption": "相手の好意を\n[[低く見積もりがち]]",
+   "narration": "人は、会話のあと、相手が自分を好きな度合いを、低く見積もりやすいと言われます。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.6,
+       3.0
+      ]
+     }
+    ],
+    "place": "bar"
+   },
+   "stat": {
+    "big": "好かれてる",
+    "lines": [
+     "自分が思うより、相手の評価は高め"
+    ]
+   }
+  },
+  {
+   "id": "r10",
+   "shot": "CF4",
+   "caption": "言わないと\n[[伝わらない]]",
+   "narration": "だから、好意は、言葉にしないと伝わりません。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       3.0,
+       2.2
+      ]
+     }
+    ],
+    "place": "bar"
+   }
+  },
+  {
+   "id": "r11",
+   "shot": "CF1",
+   "caption": "使える一言は\n[[3つ]]",
+   "narration": "使える一言は、三つです。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.2,
+       1.8
+      ]
+     }
+    ],
+    "place": "night"
+   },
+   "stat": {
+    "big": "3つ",
+    "lines": [
+     "軽くて、短くて、重くない"
+    ]
+   }
+  },
+  {
+   "id": "r12",
+   "shot": "CF4",
+   "caption": "[[1]] 今日は\n話せて楽しかった",
+   "narration": "一つ目、今日は話せて楽しかった。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.8,
+       1.6
+      ],
+      "talk": "L"
+     }
+    ],
+    "place": "street"
+   },
+   "bubbles": [
+    {
+     "who": "L",
+     "text": "今日は話せて\n楽しかった！"
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "shot": "CF6",
+   "caption": "[[2]] その話\nもっと聞きたい",
+   "narration": "二つ目、その話、もっと聞きたい。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.6,
+       1.5
+      ],
+      "talk": "L"
+     }
+    ],
+    "place": "street"
+   },
+   "bubbles": [
+    {
+     "who": "L",
+     "text": "その話、\nもっと聞きたい！"
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "shot": "CF4",
+   "caption": "[[3]] また\n話したいな",
+   "narration": "三つ目、また話したいな。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.5,
+       1.3
+      ],
+      "talk": "L",
+      "hearts": true
+     }
+    ],
+    "place": "street"
+   },
+   "bubbles": [
+    {
+     "who": "L",
+     "text": "また話したいな！"
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "shot": "CF7",
+   "caption": "ポイントは\n[[軽く・短く]]",
+   "narration": "ポイントは、軽く、短く、重くしないこと。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.3,
+       1.3
+      ]
+     }
+    ],
+    "place": "night"
+   }
+  },
+  {
+   "id": "r16",
+   "shot": "CF4",
+   "caption": "男は言われると\n[[急に意識する]]",
+   "narration": "男って、好意を言われると、急に意識しがちです。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.3,
+       1.2
+      ],
+      "hearts": true
+     }
+    ],
+    "place": "dinner"
+   }
+  },
+  {
+   "id": "r17",
+   "shot": "CF1",
+   "caption": "相手の[[ペース]]も\n大切",
+   "narration": "ただし、これは傾向なので、相手のペースも大切です。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.2,
+       1.8
+      ]
+     }
+    ],
+    "place": "bar"
+   }
+  },
+  {
+   "id": "r18",
+   "shot": "CF4",
+   "caption": "どの一言を\n[[使いますか？]]",
+   "narration": "あなたなら、どの一言を使いますか？ コメントで教えてください。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.8,
+       1.2
+      ],
+      "talk": "both",
+      "hearts": true
+     }
+    ],
+    "place": "night"
+   }
+  }
+ ]
+}
