@@ -2,10 +2,11 @@ import React from "react";
 import { Doll, Heart } from "./Doll";
 import { easeInOutCubic } from "./layout";
 import type { CafePair, SceneDef } from "./script";
+import { Backdrop2, CoasterCart, NEW_LOOK, NEW_PLACES, NEW_STAGE, type NewPlace } from "./Places2";
 
-export type Place = "cafe" | "street" | "dinner" | "bar" | "sunset" | "night" | "park" | "aquarium" | "rain" | "fireworks" | "coaster" | "bridge";
+export type Place = "cafe" | "street" | "dinner" | "bar" | "sunset" | "night" | "park" | "aquarium" | "rain" | "fireworks" | NewPlace;
 
-export const PLACE_LOOK: Record<Place, { bg: string; fog: string; amb: number; ambColor: string; dir: number; dirColor: string; dirPos: [number, number, number] }> = {
+export const PLACE_LOOK: Record<string, { bg: string; fog: string; amb: number; ambColor: string; dir: number; dirColor: string; dirPos: [number, number, number] }> = {
   cafe: { bg: "#a8d4f6", fog: "#cfe6f7", amb: 0.85, ambColor: "#ffffff", dir: 1.5, dirColor: "#ffffff", dirPos: [7, 14, 9] },
   street: { bg: "#ff9a6b", fog: "#ffb48a", amb: 0.75, ambColor: "#ffd9b8", dir: 1.5, dirColor: "#ffb36b", dirPos: [-10, 5, 8] },
   dinner: { bg: "#2a1810", fog: "#2a1810", amb: 0.85, ambColor: "#ffd9a8", dir: 1.0, dirColor: "#ffc27a", dirPos: [0, 6, 10] },
@@ -15,10 +16,9 @@ export const PLACE_LOOK: Record<Place, { bg: string; fog: string; amb: number; a
   aquarium: { bg: "#06183a", fog: "#0a2850", amb: 0.9, ambColor: "#9ad0ff", dir: 1.1, dirColor: "#bfe6ff", dirPos: [0, 6, 12] },
   rain: { bg: "#6d7f9c", fog: "#8a9ab4", amb: 0.95, ambColor: "#d4dff0", dir: 1.0, dirColor: "#e6eeff", dirPos: [0, 8, 10] },
   fireworks: { bg: "#070a24", fog: "#0d1236", amb: 0.95, ambColor: "#b0b8ff", dir: 1.1, dirColor: "#ffd9f0", dirPos: [0, 8, 12] },
-  coaster: { bg: "#ffb27a", fog: "#ffc79a", amb: 1.0, ambColor: "#ffe2c4", dir: 1.3, dirColor: "#ffc48a", dirPos: [5, 8, 10] },
-  bridge: { bg: "#8fc4e8", fog: "#b4d8ee", amb: 0.9, ambColor: "#e6f2ff", dir: 1.3, dirColor: "#fff2d6", dirPos: [6, 12, 9] },
   night: { bg: "#0b1030", fog: "#141b4a", amb: 1.0, ambColor: "#a8b4ff", dir: 1.3, dirColor: "#c4ccff", dirPos: [0, 6, 12] },
 };
+Object.assign(PLACE_LOOK, NEW_LOOK);
 
 const mod = (a: number, n: number) => ((a % n) + n) % n;
 
@@ -574,139 +574,6 @@ const Fireworks: React.FC<{ frame: number }> = ({ frame }) => {
   );
 };
 
-// 遊園地(観覧車とジェットコースターのレール)
-const Coaster: React.FC<{ frame: number }> = ({ frame }) => {
-  const N = 12;
-  return (
-    <group>
-      <Floor color="#e8c9a0" />
-      {/* 観覧車 */}
-      <group position={[6, 6.2, -12]}>
-        <mesh rotation={[0, 0, 0]}>
-          <torusGeometry args={[5, 0.12, 8, 48]} />
-          <meshStandardMaterial color="#fff6e8" />
-        </mesh>
-        <group rotation={[0, 0, frame * 0.006]}>
-          {Array.from({ length: N }).map((_, i) => {
-            const a = (i / N) * Math.PI * 2;
-            return (
-              <group key={i}>
-                <mesh position={[Math.cos(a) * 2.5, Math.sin(a) * 2.5, 0]} rotation={[0, 0, a]}>
-                  <boxGeometry args={[5, 0.06, 0.06]} />
-                  <meshStandardMaterial color="#fff6e8" />
-                </mesh>
-                <mesh position={[Math.cos(a) * 5, Math.sin(a) * 5 - 0.5, 0]}>
-                  <boxGeometry args={[0.9, 0.8, 0.9]} />
-                  <meshStandardMaterial color={["#ff6f9a", "#ffd45e", "#7fd8ff", "#b69cff"][i % 4]} emissive={["#ff6f9a", "#ffd45e", "#7fd8ff", "#b69cff"][i % 4]} emissiveIntensity={0.35} />
-                </mesh>
-              </group>
-            );
-          })}
-        </group>
-        <mesh position={[-2.6, -3.6, 0]} rotation={[0, 0, 0.5]}>
-          <boxGeometry args={[0.25, 7.8, 0.25]} />
-          <meshStandardMaterial color="#d8c8b0" />
-        </mesh>
-        <mesh position={[2.6, -3.6, 0]} rotation={[0, 0, -0.5]}>
-          <boxGeometry args={[0.25, 7.8, 0.25]} />
-          <meshStandardMaterial color="#d8c8b0" />
-        </mesh>
-      </group>
-      {/* ジェットコースターのレール(波) */}
-      {Array.from({ length: 40 }).map((_, i) => {
-        const x = -20 + i * 1.0;
-        const y = 3.2 + Math.sin(i * 0.5) * 2.2 + 1.2;
-        return (
-          <group key={i}>
-            <mesh position={[x, y, -8]}>
-              <boxGeometry args={[1.05, 0.14, 0.7]} />
-              <meshStandardMaterial color="#e24a5a" />
-            </mesh>
-            {i % 3 === 0 && (
-              <mesh position={[x, y / 2 - 0.05, -8]}>
-                <boxGeometry args={[0.12, y, 0.12]} />
-                <meshStandardMaterial color="#f4efe6" />
-              </mesh>
-            )}
-          </group>
-        );
-      })}
-      {/* 走るコースター */}
-      {(() => {
-        const i = (frame * 0.18) % 38;
-        const x = -20 + i;
-        const y = 3.2 + Math.sin(i * 0.5) * 2.2 + 1.7;
-        return (
-          <mesh position={[x, y, -8]}>
-            <boxGeometry args={[1.8, 0.6, 0.8]} />
-            <meshStandardMaterial color="#ffd45e" />
-          </mesh>
-        );
-      })()}
-      {/* 風船 */}
-      {[-5, -2, 3, 8].map((x, i) => (
-        <mesh key={i} position={[x, 3.2 + Math.sin(frame * 0.05 + i) * 0.3, -4]}>
-          <sphereGeometry args={[0.35, 12, 12]} />
-          <meshStandardMaterial color={["#ff6f9a", "#7fd8ff", "#ffd45e", "#b69cff"][i % 4]} />
-        </mesh>
-      ))}
-    </group>
-  );
-};
-
-// 高くて揺れる吊り橋(谷の上)
-const Bridge: React.FC<{ frame: number }> = ({ frame }) => (
-  <group>
-    <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -6, -6]}>
-      <planeGeometry args={[120, 60]} />
-      <meshStandardMaterial color="#2f5a3c" roughness={1} />
-    </mesh>
-    {/* 谷の崖 */}
-    {[-1, 1].map((sd) => (
-      <mesh key={sd} position={[sd * 16, -2, -2]}>
-        <boxGeometry args={[10, 8, 14]} />
-        <meshStandardMaterial color="#6b7a5a" roughness={1} />
-      </mesh>
-    ))}
-    {/* 遠くの山 */}
-    {[-18, -6, 8, 20].map((x, i) => (
-      <mesh key={i} position={[x, 3, -26]}>
-        <coneGeometry args={[9 + (i % 2) * 3, 14 + (i % 3) * 3, 5]} />
-        <meshStandardMaterial color={["#7aa88a", "#6a9a7e", "#86b496"][i % 3]} roughness={1} />
-      </mesh>
-    ))}
-    {/* 橋板(ゆれる) */}
-    {Array.from({ length: 36 }).map((_, i) => (
-      <mesh key={i} position={[-18 + i * 1.0, -0.05 + Math.sin(frame * 0.12 + i * 0.5) * 0.07, 0]} rotation={[0, 0, Math.sin(frame * 0.12 + i * 0.5) * 0.03]}>
-        <boxGeometry args={[0.85, 0.1, 3.2]} />
-        <meshStandardMaterial color="#b88a55" roughness={0.95} />
-      </mesh>
-    ))}
-    {/* ロープと柱 */}
-    {[-1.6, 1.6].map((z) => (
-      <mesh key={z} position={[0, 1.3 + Math.sin(frame * 0.12) * 0.03, z]}>
-        <boxGeometry args={[40, 0.07, 0.07]} />
-        <meshStandardMaterial color="#e8d8b8" />
-      </mesh>
-    ))}
-    {Array.from({ length: 10 }).flatMap((_, i) =>
-      [-1.6, 1.6].map((z) => (
-        <mesh key={`${i}_${z}`} position={[-18 + i * 4, 0.65, z]}>
-          <boxGeometry args={[0.06, 1.3, 0.06]} />
-          <meshStandardMaterial color="#e8d8b8" />
-        </mesh>
-      ))
-    )}
-    {/* 鳥 */}
-    {[0, 1, 2].map((k) => (
-      <mesh key={k} position={[-10 + ((frame * 0.05 + k * 9) % 24), 7 + k * 1.2, -12]}>
-        <sphereGeometry args={[0.18, 8, 8]} />
-        <meshStandardMaterial color="#334" />
-      </mesh>
-    ))}
-  </group>
-);
-
 export const PlaceBackdrop: React.FC<{ place: Place; frame: number }> = ({ place, frame }) => {
   switch (place) {
     case "street":
@@ -727,12 +594,8 @@ export const PlaceBackdrop: React.FC<{ place: Place; frame: number }> = ({ place
       return <Rain frame={frame} />;
     case "fireworks":
       return <Fireworks frame={frame} />;
-    case "coaster":
-      return <Coaster frame={frame} />;
-    case "bridge":
-      return <Bridge frame={frame} />;
     default:
-      return null;
+      return (NEW_PLACES as readonly string[]).includes(place) ? <Backdrop2 place={place as NewPlace} frame={frame} /> : null;
   }
 };
 
@@ -748,8 +611,11 @@ export const PlaceStage: React.FC<{ scene: SceneDef; t: number; frame: number; p
   const cafe = scene.cafe!;
   const p = Math.min(1, Math.max(0, (t - scene.start) / Math.max(0.1, scene.end - scene.start)));
   const e = easeInOutCubic(p);
-  const mode: "face" | "walk" | "watch" | "close" =
-    place === "street" ? "walk" : place === "sunset" || place === "night" || place === "aquarium" || place === "fireworks" ? "watch" : place === "rain" ? "close" : "face";
+  const ns = (NEW_PLACES as readonly string[]).includes(place) ? NEW_STAGE[place as NewPlace] : null;
+  const mode: "face" | "walk" | "watch" | "close" | "cart" | "bench" | "front" = ns
+    ? ns.mode
+    : place === "street" ? "walk" : place === "sunset" || place === "night" || place === "aquarium" || place === "fireworks" ? "watch" : place === "rain" ? "close" : "face";
+  const yOff = ns ? ns.y : 0;
   return (
     <>
       <PlaceBackdrop place={place} frame={frame} />
@@ -760,18 +626,25 @@ export const PlaceStage: React.FC<{ scene: SceneDef; t: number; frame: number; p
         const sp = (who: "L" | "R") => talk === "both" || talk === who;
         const wave = (who: "L" | "R") => (sp(who) ? 0.22 + 0.1 * Math.sin(frame * 0.35) : 0);
         const nod = (who: "L" | "R") => (talk !== "none" && !sp(who) ? 1 : talk === "both" ? 0.6 : 0);
-        const gap = mode === "face" ? rawGap : mode === "close" ? Math.max(0.8, Math.min(1.2, rawGap * 0.5)) : Math.max(0.75, rawGap * 0.55);
+        const gap = mode === "cart" ? 1.1 : mode === "bench" ? Math.max(0.85, Math.min(1.05, rawGap * 0.5)) : mode === "front" ? Math.max(1.0, Math.min(1.9, rawGap * 0.7)) : mode === "face" ? rawGap : mode === "close" ? Math.max(0.8, Math.min(1.2, rawGap * 0.5)) : Math.max(0.75, rawGap * 0.55);
         const wphase = frame * 0.28;
         const posL: [number, number, number] =
-          mode === "walk" ? [-gap / 2, 0, z + 0.1] : [-gap / 2, 0, z];
+          mode === "walk" ? [-gap / 2, yOff, z + 0.1] : [-gap / 2, yOff, z];
         const posR: [number, number, number] =
-          mode === "walk" ? [gap / 2, 0, z - 0.1] : [gap / 2, 0, z];
-        const rotL = mode === "close" ? 0.3 : mode === "face" ? Math.PI / 2 - 0.35 : mode === "walk" ? Math.PI / 2 - 0.25 : Math.PI + 0.12;
-        const rotR = mode === "close" ? -0.3 : mode === "face" ? -Math.PI / 2 + 0.35 : mode === "walk" ? Math.PI / 2 - 0.45 : Math.PI - 0.12;
+          mode === "walk" ? [gap / 2, yOff, z - 0.1] : [gap / 2, yOff, z];
+        const rotL = mode === "cart" ? 0 : mode === "bench" ? 0.25 : mode === "front" ? 0.35 : mode === "close" ? 0.3 : mode === "face" ? Math.PI / 2 - 0.35 : mode === "walk" ? Math.PI / 2 - 0.25 : Math.PI + 0.12;
+        const rotR = mode === "cart" ? 0 : mode === "bench" ? -0.25 : mode === "front" ? -0.35 : mode === "close" ? -0.3 : mode === "face" ? -Math.PI / 2 + 0.35 : mode === "walk" ? Math.PI / 2 - 0.45 : Math.PI - 0.12;
         const moving = mode === "walk";
         return (
           <group key={k}>
             {place === "rain" && <Umbrella z={z} />}
+            {mode === "cart" && <CoasterCart frame={frame} />}
+            {(place === "bridge_high" || place === "bridge_low") && (
+              <group position={[posL[0] + 0.32, yOff + 0.85, 0.38]} rotation={[-0.2, -0.3, 0]}>
+                <mesh><boxGeometry args={[0.3, 0.4, 0.03]} /><meshStandardMaterial color="#ffffff" /></mesh>
+                <mesh position={[0, 0.2, 0.02]}><boxGeometry args={[0.12, 0.06, 0.03]} /><meshStandardMaterial color="#8a8a98" /></mesh>
+              </group>
+            )}
             {place === "dinner" && rawGap >= 1.5 && <DinnerTable z={z} frame={frame} />}
             <Doll
               look={{ shirt: pr.shirtL ?? "#ef7fa6", hair: "#4a3426", skin: SKIN[0] }}
@@ -783,7 +656,7 @@ export const PlaceStage: React.FC<{ scene: SceneDef; t: number; frame: number; p
             />
             {pr.hearts && (
               <Heart
-                position={[0, 2.3 + Math.sin(frame * 0.12) * 0.08, z]}
+                position={[0, 2.3 + yOff + Math.sin(frame * 0.12) * 0.08, z]}
                 size={0.5 * Math.min(1, Math.max(0, (t - scene.start) / 0.35))}
               />
             )}

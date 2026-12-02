@@ -14,7 +14,7 @@ export type CafePair = {
   shirtL?: string;
   shirtR?: string;
 };
-export type CafeDef = { pairs: CafePair[]; table?: boolean; place?: "cafe" | "street" | "dinner" | "bar" | "sunset" | "night" | "park" | "aquarium" | "rain" | "fireworks" | "coaster" | "bridge" };
+export type CafeDef = { pairs: CafePair[]; table?: boolean; place?: "cafe" | "street" | "dinner" | "bar" | "sunset" | "night" | "park" | "aquarium" | "rain" | "fireworks" | "coaster_ride" | "exit" | "exit_dusk" | "bench" | "bench_dusk" | "walk" | "queue" | "bridge_high" | "bridge_low" | "overlook" };
 export type Bubble = { who: "L" | "R"; text: string };
 
 export type Counter = { label: string; unit: string };
@@ -50,7 +50,7 @@ export type VideoScript = {
 export const script: VideoScript = {
   "title": "ジェットコースターの後、彼が急にかっこよく見える理由",
   "fps": 30,
-  "durationSec": 64.158,
+  "durationSec": 65.302,
   "pairCount": 10,
   "matchStart": 0.2,
   "matchEnd": 2.6,
@@ -61,34 +61,6 @@ export const script: VideoScript = {
   "cameraKeys": [
     {
       "t": 0.0,
-      "pos": [
-        0,
-        1.9,
-        8.4
-      ],
-      "look": [
-        0,
-        1.25,
-        0
-      ],
-      "fov": 42
-    },
-    {
-      "t": 4.411,
-      "pos": [
-        0,
-        1.8,
-        7.2
-      ],
-      "look": [
-        0,
-        1.25,
-        0
-      ],
-      "fov": 42
-    },
-    {
-      "t": 4.445,
       "pos": [
         0,
         2.6,
@@ -102,7 +74,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 7.395,
+      "t": 4.411,
       "pos": [
         0,
         2.3,
@@ -114,6 +86,34 @@ export const script: VideoScript = {
         0
       ],
       "fov": 46
+    },
+    {
+      "t": 4.445,
+      "pos": [
+        0,
+        1.9,
+        8.4
+      ],
+      "look": [
+        0,
+        1.25,
+        0
+      ],
+      "fov": 42
+    },
+    {
+      "t": 7.395,
+      "pos": [
+        0,
+        1.8,
+        7.2
+      ],
+      "look": [
+        0,
+        1.25,
+        0
+      ],
+      "fov": 42
     },
     {
       "t": 7.429,
@@ -203,34 +203,6 @@ export const script: VideoScript = {
       "t": 14.64,
       "pos": [
         0,
-        1.9,
-        8.4
-      ],
-      "look": [
-        0,
-        1.25,
-        0
-      ],
-      "fov": 42
-    },
-    {
-      "t": 16.828,
-      "pos": [
-        0,
-        1.8,
-        7.2
-      ],
-      "look": [
-        0,
-        1.25,
-        0
-      ],
-      "fov": 42
-    },
-    {
-      "t": 16.862,
-      "pos": [
-        0,
         2.6,
         11
       ],
@@ -242,7 +214,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 20.947,
+      "t": 16.828,
       "pos": [
         0,
         2.3,
@@ -256,7 +228,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 20.981,
+      "t": 16.862,
       "pos": [
         0,
         1.9,
@@ -270,7 +242,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 24.514,
+      "t": 20.947,
       "pos": [
         0,
         1.8,
@@ -284,7 +256,91 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
+      "t": 20.981,
+      "pos": [
+        0,
+        3.4,
+        16.5
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "t": 24.514,
+      "pos": [
+        0,
+        2.8,
+        13.5
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 46
+    },
+    {
       "t": 24.548,
+      "pos": [
+        0,
+        2.6,
+        11
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "t": 28.277,
+      "pos": [
+        0,
+        2.3,
+        9.5
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "t": 28.311,
+      "pos": [
+        0,
+        2.6,
+        11
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "t": 30.338,
+      "pos": [
+        0,
+        2.3,
+        9.5
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "t": 30.372,
       "pos": [
         5.5,
         2.2,
@@ -298,7 +354,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 29.194,
+      "t": 35.067,
       "pos": [
         4.2,
         2.0,
@@ -312,7 +368,63 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 29.228,
+      "t": 35.101,
+      "pos": [
+        5.5,
+        2.2,
+        9.5
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "t": 38.755,
+      "pos": [
+        4.2,
+        2.0,
+        8.2
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 44
+    },
+    {
+      "t": 38.789,
+      "pos": [
+        0,
+        1.9,
+        8.4
+      ],
+      "look": [
+        0,
+        1.25,
+        0
+      ],
+      "fov": 42
+    },
+    {
+      "t": 42.204,
+      "pos": [
+        0,
+        1.8,
+        7.2
+      ],
+      "look": [
+        0,
+        1.25,
+        0
+      ],
+      "fov": 42
+    },
+    {
+      "t": 42.238,
       "pos": [
         0,
         2.6,
@@ -326,7 +438,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 33.923,
+      "t": 45.299,
       "pos": [
         0,
         2.3,
@@ -340,7 +452,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 33.957,
+      "t": 45.333,
       "pos": [
         0,
         3.4,
@@ -354,7 +466,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 37.611,
+      "t": 48.421,
       "pos": [
         0,
         2.8,
@@ -368,7 +480,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 37.645,
+      "t": 48.455,
       "pos": [
         0,
         1.9,
@@ -382,7 +494,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 41.06,
+      "t": 52.476,
       "pos": [
         0,
         1.8,
@@ -396,7 +508,35 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 41.094,
+      "t": 52.51,
+      "pos": [
+        5.5,
+        2.2,
+        9.5
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "t": 55.178,
+      "pos": [
+        4.2,
+        2.0,
+        8.2
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 44
+    },
+    {
+      "t": 55.212,
       "pos": [
         0,
         2.6,
@@ -410,7 +550,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 44.155,
+      "t": 58.164,
       "pos": [
         0,
         2.3,
@@ -424,35 +564,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 44.189,
-      "pos": [
-        0,
-        3.4,
-        16.5
-      ],
-      "look": [
-        0,
-        1.1,
-        0
-      ],
-      "fov": 46
-    },
-    {
-      "t": 47.278,
-      "pos": [
-        0,
-        2.8,
-        13.5
-      ],
-      "look": [
-        0,
-        1.1,
-        0
-      ],
-      "fov": 46
-    },
-    {
-      "t": 47.312,
+      "t": 58.198,
       "pos": [
         0,
         1.9,
@@ -466,7 +578,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 51.332,
+      "t": 60.73,
       "pos": [
         0,
         1.8,
@@ -480,35 +592,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 51.366,
-      "pos": [
-        0,
-        6.8,
-        10.5
-      ],
-      "look": [
-        0,
-        0.9,
-        0
-      ],
-      "fov": 48
-    },
-    {
-      "t": 54.034,
-      "pos": [
-        0,
-        5.6,
-        9.0
-      ],
-      "look": [
-        0,
-        0.9,
-        0
-      ],
-      "fov": 46
-    },
-    {
-      "t": 54.068,
+      "t": 60.764,
       "pos": [
         0,
         2.6,
@@ -522,63 +606,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 57.02,
-      "pos": [
-        0,
-        2.3,
-        9.5
-      ],
-      "look": [
-        0,
-        1.1,
-        0
-      ],
-      "fov": 46
-    },
-    {
-      "t": 57.054,
-      "pos": [
-        0,
-        1.9,
-        8.4
-      ],
-      "look": [
-        0,
-        1.25,
-        0
-      ],
-      "fov": 42
-    },
-    {
-      "t": 59.586,
-      "pos": [
-        0,
-        1.8,
-        7.2
-      ],
-      "look": [
-        0,
-        1.25,
-        0
-      ],
-      "fov": 42
-    },
-    {
-      "t": 59.62,
-      "pos": [
-        0,
-        2.6,
-        11
-      ],
-      "look": [
-        0,
-        1.1,
-        0
-      ],
-      "fov": 46
-    },
-    {
-      "t": 64.124,
+      "t": 65.268,
       "pos": [
         0,
         2.3,
@@ -609,7 +637,7 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "coaster"
+        "place": "coaster_ride"
       }
     },
     {
@@ -629,7 +657,7 @@ export const script: VideoScript = {
             "talk": "both"
           }
         ],
-        "place": "coaster"
+        "place": "coaster_ride"
       },
       "bubbles": [
         {
@@ -655,7 +683,7 @@ export const script: VideoScript = {
             "hearts": true
           }
         ],
-        "place": "sunset"
+        "place": "exit"
       }
     },
     {
@@ -675,7 +703,7 @@ export const script: VideoScript = {
             "talk": "L"
           }
         ],
-        "place": "sunset"
+        "place": "bench"
       },
       "bubbles": [
         {
@@ -702,7 +730,7 @@ export const script: VideoScript = {
             "hearts": true
           }
         ],
-        "place": "night"
+        "place": "walk"
       },
       "bubbles": [
         {
@@ -727,7 +755,7 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "night"
+        "place": "bench_dusk"
       }
     },
     {
@@ -746,7 +774,7 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "bridge"
+        "place": "exit_dusk"
       }
     },
     {
@@ -765,16 +793,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "bridge"
+        "place": "bridge_high"
       }
     },
     {
       "id": "d09",
       "start": 24.548,
-      "end": 29.228,
-      "caption": "揺れる橋 と\n[[安定した橋]]",
-      "narration": "女性に声をかけられた男性を、揺れる橋と、安定した橋で、比べました。",
-      "audioSec": 4.64,
+      "end": 28.311,
+      "caption": "まず\n[[揺れる橋]]で",
+      "narration": "女性に声をかけられた男性を、まず、揺れる橋で調べました。",
+      "audioSec": 3.723,
       "cafe": {
         "pairs": [
           {
@@ -784,7 +812,26 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "bridge"
+        "place": "bridge_high"
+      }
+    },
+    {
+      "id": "d09b",
+      "start": 28.311,
+      "end": 30.372,
+      "caption": "もう一つは\n[[安定した橋]]で",
+      "narration": "もう一つは、低くて安定した橋で。",
+      "audioSec": 2.021,
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.8,
+              1.9
+            ]
+          }
+        ],
+        "place": "bridge_low"
       },
       "stat": {
         "big": "橋の上で比べた",
@@ -795,8 +842,8 @@ export const script: VideoScript = {
     },
     {
       "id": "d10",
-      "start": 29.228,
-      "end": 33.957,
+      "start": 30.372,
+      "end": 35.101,
       "caption": "揺れる橋の男性は\n[[連絡しがち]]",
       "narration": "すると、揺れる橋の男性のほうが、あとで彼女に連絡しようとする人が多かったんです。",
       "audioSec": 4.689,
@@ -809,7 +856,7 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "bridge"
+        "place": "bridge_high"
       },
       "stat": {
         "big": "揺れる橋のほうが",
@@ -820,8 +867,8 @@ export const script: VideoScript = {
     },
     {
       "id": "d11",
-      "start": 33.957,
-      "end": 37.645,
+      "start": 35.101,
+      "end": 38.789,
       "caption": "安定した橋は\n[[少なめ]]",
       "narration": "低くて安定した橋では、連絡しようとする人は、少なめでした。",
       "audioSec": 3.648,
@@ -834,13 +881,13 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "park"
+        "place": "bridge_low"
       }
     },
     {
       "id": "d12",
-      "start": 37.645,
-      "end": 41.094,
+      "start": 38.789,
+      "end": 42.238,
       "caption": "怖いドキドキを\n[[恋と勘違い]]？",
       "narration": "怖いドキドキを、恋のドキドキだと、思ったのかもしれません。",
       "audioSec": 3.409,
@@ -854,13 +901,13 @@ export const script: VideoScript = {
             "hearts": true
           }
         ],
-        "place": "park"
+        "place": "bridge_high"
       }
     },
     {
       "id": "d13",
-      "start": 41.094,
-      "end": 44.189,
+      "start": 42.238,
+      "end": 45.333,
       "caption": "使えるのは\n[[初デート]]",
       "narration": "だから、初デートは、ちょっとドキドキする場所がおすすめ。",
       "audioSec": 3.055,
@@ -874,13 +921,13 @@ export const script: VideoScript = {
             "talk": "both"
           }
         ],
-        "place": "street"
+        "place": "queue"
       }
     },
     {
       "id": "d14",
-      "start": 44.189,
-      "end": 47.312,
+      "start": 45.333,
+      "end": 48.455,
       "caption": "遊園地・[[花火]]\n高い[[夜景]]",
       "narration": "遊園地や、花火大会、高いところの夜景とか。",
       "audioSec": 3.083,
@@ -894,13 +941,13 @@ export const script: VideoScript = {
             "hearts": true
           }
         ],
-        "place": "fireworks"
+        "place": "overlook"
       }
     },
     {
       "id": "d15",
-      "start": 47.312,
-      "end": 51.366,
+      "start": 48.455,
+      "end": 52.51,
       "caption": "彼が\n[[手を差し出す]]",
       "narration": "絶叫のあとに、彼が、大丈夫？って、手を差し出す。",
       "audioSec": 4.015,
@@ -915,7 +962,7 @@ export const script: VideoScript = {
             "hearts": true
           }
         ],
-        "place": "coaster"
+        "place": "exit_dusk"
       },
       "bubbles": [
         {
@@ -926,8 +973,8 @@ export const script: VideoScript = {
     },
     {
       "id": "d16",
-      "start": 51.366,
-      "end": 54.068,
+      "start": 52.51,
+      "end": 55.212,
       "caption": "男の[[あるある]]",
       "narration": "男は、怖くても、平気なふりをしがちです。",
       "audioSec": 2.662,
@@ -941,13 +988,13 @@ export const script: VideoScript = {
             "talk": "R"
           }
         ],
-        "place": "cafe"
+        "place": "queue"
       }
     },
     {
       "id": "d17",
-      "start": 54.068,
-      "end": 57.054,
+      "start": 55.212,
+      "end": 58.198,
       "caption": "ただし\n[[人それぞれ]]",
       "narration": "ただし、同じ結果にならなかった実験もあると言われます。",
       "audioSec": 2.946,
@@ -960,13 +1007,13 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "dinner"
+        "place": "bench"
       }
     },
     {
       "id": "d18",
-      "start": 57.054,
-      "end": 59.62,
+      "start": 58.198,
+      "end": 60.764,
       "caption": "[[無理は]]\nさせない",
       "narration": "怖がりな相手には、無理をさせないでくださいね。",
       "audioSec": 2.526,
@@ -979,13 +1026,13 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "bar"
+        "place": "exit"
       }
     },
     {
       "id": "d19",
-      "start": 59.62,
-      "end": 64.158,
+      "start": 60.764,
+      "end": 65.302,
       "caption": "あなたの\n[[ドキドキデート]]は？",
       "narration": "あなたが、一番ドキドキしたデートは？ コメントで教えてください。",
       "audioSec": 3.598,
@@ -1000,7 +1047,7 @@ export const script: VideoScript = {
             "hearts": true
           }
         ],
-        "place": "sunset"
+        "place": "exit_dusk"
       }
     }
   ]

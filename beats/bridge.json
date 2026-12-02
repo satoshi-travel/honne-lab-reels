@@ -7,7 +7,7 @@
  "beats": [
   {
    "id": "d01",
-   "shot": "CF4",
+   "shot": "CF7",
    "caption": "ジェットコースターの後\n[[彼が急にかっこいい]]",
    "narration": "ジェットコースターの後。彼が、急にかっこよく見えたこと、ありませんか？",
    "cafe": {
@@ -19,12 +19,12 @@
       ]
      }
     ],
-    "place": "coaster"
+    "place": "coaster_ride"
    }
   },
   {
    "id": "d02",
-   "shot": "CF7",
+   "shot": "CF4",
    "caption": "二人で\n[[キャー！]]",
    "narration": "さっきまで、二人で、思いっきり叫んでいました。",
    "cafe": {
@@ -37,7 +37,7 @@
       "talk": "both"
      }
     ],
-    "place": "coaster"
+    "place": "coaster_ride"
    },
    "bubbles": [
     {
@@ -61,7 +61,7 @@
       "hearts": true
      }
     ],
-    "place": "sunset"
+    "place": "exit"
    }
   },
   {
@@ -79,7 +79,7 @@
       "talk": "L"
      }
     ],
-    "place": "sunset"
+    "place": "bench"
    },
    "bubbles": [
     {
@@ -104,7 +104,7 @@
       "hearts": true
      }
     ],
-    "place": "night"
+    "place": "walk"
    },
    "bubbles": [
     {
@@ -115,7 +115,7 @@
   },
   {
    "id": "d06",
-   "shot": "CF4",
+   "shot": "CF7",
    "caption": "実は\n[[勘違い]]かも",
    "narration": "実は、ドキドキの勘違いかもしれません。",
    "cafe": {
@@ -127,12 +127,12 @@
       ]
      }
     ],
-    "place": "night"
+    "place": "bench_dusk"
    }
   },
   {
    "id": "d07",
-   "shot": "CF7",
+   "shot": "CF4",
    "caption": "[[ドキドキ]]を\n恋と取り違える",
    "narration": "人は、ドキドキすると、その理由を、恋だと思いやすいと言われます。",
    "cafe": {
@@ -144,12 +144,12 @@
       ]
      }
     ],
-    "place": "bridge"
+    "place": "exit_dusk"
    }
   },
   {
    "id": "d08",
-   "shot": "CF4",
+   "shot": "CF1",
    "caption": "有名な実験\n[[揺れる橋]]",
    "narration": "有名な実験があります。舞台は、高くて、揺れる橋。",
    "cafe": {
@@ -161,14 +161,14 @@
       ]
      }
     ],
-    "place": "bridge"
+    "place": "bridge_high"
    }
   },
   {
    "id": "d09",
-   "shot": "CF6",
-   "caption": "揺れる橋 と\n[[安定した橋]]",
-   "narration": "女性に声をかけられた男性を、揺れる橋と、安定した橋で、比べました。",
+   "shot": "CF7",
+   "caption": "まず\n[[揺れる橋]]で",
+   "narration": "女性に声をかけられた男性を、まず、揺れる橋で調べました。",
    "cafe": {
     "pairs": [
      {
@@ -178,7 +178,24 @@
       ]
      }
     ],
-    "place": "bridge"
+    "place": "bridge_high"
+   }
+  },
+  {
+   "id": "d09b",
+   "shot": "CF7",
+   "caption": "もう一つは\n[[安定した橋]]で",
+   "narration": "もう一つは、低くて安定した橋で。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.8,
+       1.9
+      ]
+     }
+    ],
+    "place": "bridge_low"
    },
    "stat": {
     "big": "橋の上で比べた",
@@ -189,7 +206,7 @@
   },
   {
    "id": "d10",
-   "shot": "CF7",
+   "shot": "CF6",
    "caption": "揺れる橋の男性は\n[[連絡しがち]]",
    "narration": "すると、揺れる橋の男性のほうが、あとで彼女に連絡しようとする人が多かったんです。",
    "cafe": {
@@ -201,7 +218,7 @@
       ]
      }
     ],
-    "place": "bridge"
+    "place": "bridge_high"
    },
    "stat": {
     "big": "揺れる橋のほうが",
@@ -212,7 +229,7 @@
   },
   {
    "id": "d11",
-   "shot": "CF1",
+   "shot": "CF6",
    "caption": "安定した橋は\n[[少なめ]]",
    "narration": "低くて安定した橋では、連絡しようとする人は、少なめでした。",
    "cafe": {
@@ -224,7 +241,7 @@
       ]
      }
     ],
-    "place": "park"
+    "place": "bridge_low"
    }
   },
   {
@@ -242,7 +259,7 @@
       "hearts": true
      }
     ],
-    "place": "park"
+    "place": "bridge_high"
    }
   },
   {
@@ -260,7 +277,7 @@
       "talk": "both"
      }
     ],
-    "place": "street"
+    "place": "queue"
    }
   },
   {
@@ -278,7 +295,7 @@
       "hearts": true
      }
     ],
-    "place": "fireworks"
+    "place": "overlook"
    }
   },
   {
@@ -297,7 +314,7 @@
       "hearts": true
      }
     ],
-    "place": "coaster"
+    "place": "exit_dusk"
    },
    "bubbles": [
     {
@@ -308,7 +325,7 @@
   },
   {
    "id": "d16",
-   "shot": "CF3",
+   "shot": "CF6",
    "caption": "男の[[あるある]]",
    "narration": "男は、怖くても、平気なふりをしがちです。",
    "cafe": {
@@ -321,7 +338,7 @@
       "talk": "R"
      }
     ],
-    "place": "cafe"
+    "place": "queue"
    }
   },
   {
@@ -338,7 +355,7 @@
       ]
      }
     ],
-    "place": "dinner"
+    "place": "bench"
    }
   },
   {
@@ -355,7 +372,7 @@
       ]
      }
     ],
-    "place": "bar"
+    "place": "exit"
    }
   },
   {
@@ -374,7 +391,7 @@
       "hearts": true
      }
     ],
-    "place": "sunset"
+    "place": "exit_dusk"
    }
   }
  ]
