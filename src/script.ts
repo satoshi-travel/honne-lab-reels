@@ -14,7 +14,7 @@ export type CafePair = {
   shirtL?: string;
   shirtR?: string;
 };
-export type CafeDef = { pairs: CafePair[]; table?: boolean; place?: "cafe" | "street" | "dinner" | "bar" | "sunset" | "night" | "park" | "aquarium" | "rain" | "fireworks" };
+export type CafeDef = { pairs: CafePair[]; table?: boolean; place?: "cafe" | "street" | "dinner" | "bar" | "sunset" | "night" | "park" | "aquarium" | "rain" | "fireworks" | "coaster" | "bridge" };
 export type Bubble = { who: "L" | "R"; text: string };
 
 export type Counter = { label: string; unit: string };
@@ -48,15 +48,15 @@ export type VideoScript = {
 };
 
 export const script: VideoScript = {
-  "title": "花火の夜、「好き」を先に言うのは？",
+  "title": "ジェットコースターの後、彼が急にかっこよく見える理由",
   "fps": 30,
-  "durationSec": 58.552,
+  "durationSec": 64.158,
   "pairCount": 10,
   "matchStart": 0.2,
   "matchEnd": 2.6,
   "note": "心理学の実験の紹介です(個人差があります)",
   "sources": [
-    "Ackerman, Griskevicius & Li (2011) Let's get serious: Communicating commitment in romantic relationships. J Pers Soc Psychol, 100(6), 1079-1094(要旨で確認)"
+    "Dutton & Aron (1974) Some evidence for heightened sexual attraction under conditions of high anxiety. J Pers Soc Psychol, 30(4), 510-517(要旨で確認)"
   ],
   "cameraKeys": [
     {
@@ -74,7 +74,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 3.879,
+      "t": 4.411,
       "pos": [
         0,
         1.8,
@@ -88,7 +88,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 3.913,
+      "t": 4.445,
       "pos": [
         0,
         2.6,
@@ -102,7 +102,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 7.959,
+      "t": 7.395,
       "pos": [
         0,
         2.3,
@@ -116,7 +116,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 7.993,
+      "t": 7.429,
       "pos": [
         0,
         3.4,
@@ -130,7 +130,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 10.655,
+      "t": 9.437,
       "pos": [
         0,
         2.8,
@@ -144,7 +144,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 10.689,
+      "t": 9.471,
       "pos": [
         0,
         1.9,
@@ -158,7 +158,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 12.306,
+      "t": 12.021,
       "pos": [
         0,
         1.8,
@@ -172,35 +172,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 12.34,
-      "pos": [
-        0,
-        2.6,
-        11
-      ],
-      "look": [
-        0,
-        1.1,
-        0
-      ],
-      "fov": 46
-    },
-    {
-      "t": 15.836,
-      "pos": [
-        0,
-        2.3,
-        9.5
-      ],
-      "look": [
-        0,
-        1.1,
-        0
-      ],
-      "fov": 46
-    },
-    {
-      "t": 15.87,
+      "t": 12.055,
       "pos": [
         5.5,
         2.2,
@@ -214,7 +186,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 19.135,
+      "t": 14.606,
       "pos": [
         4.2,
         2.0,
@@ -228,7 +200,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 19.169,
+      "t": 14.64,
       "pos": [
         0,
         1.9,
@@ -242,7 +214,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 22.68,
+      "t": 16.828,
       "pos": [
         0,
         1.8,
@@ -256,7 +228,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 22.714,
+      "t": 16.862,
       "pos": [
         0,
         2.6,
@@ -270,7 +242,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 26.635,
+      "t": 20.947,
       "pos": [
         0,
         2.3,
@@ -284,35 +256,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 26.669,
-      "pos": [
-        0,
-        3.4,
-        16.5
-      ],
-      "look": [
-        0,
-        1.1,
-        0
-      ],
-      "fov": 46
-    },
-    {
-      "t": 30.08,
-      "pos": [
-        0,
-        2.8,
-        13.5
-      ],
-      "look": [
-        0,
-        1.1,
-        0
-      ],
-      "fov": 46
-    },
-    {
-      "t": 30.114,
+      "t": 20.981,
       "pos": [
         0,
         1.9,
@@ -326,7 +270,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 32.677,
+      "t": 24.514,
       "pos": [
         0,
         1.8,
@@ -340,63 +284,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 32.711,
-      "pos": [
-        0,
-        2.6,
-        11
-      ],
-      "look": [
-        0,
-        1.1,
-        0
-      ],
-      "fov": 46
-    },
-    {
-      "t": 35.241,
-      "pos": [
-        0,
-        2.3,
-        9.5
-      ],
-      "look": [
-        0,
-        1.1,
-        0
-      ],
-      "fov": 46
-    },
-    {
-      "t": 35.275,
-      "pos": [
-        0,
-        1.9,
-        8.4
-      ],
-      "look": [
-        0,
-        1.25,
-        0
-      ],
-      "fov": 42
-    },
-    {
-      "t": 37.254,
-      "pos": [
-        0,
-        1.8,
-        7.2
-      ],
-      "look": [
-        0,
-        1.25,
-        0
-      ],
-      "fov": 42
-    },
-    {
-      "t": 37.288,
+      "t": 24.548,
       "pos": [
         5.5,
         2.2,
@@ -410,7 +298,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 40.832,
+      "t": 29.194,
       "pos": [
         4.2,
         2.0,
@@ -424,7 +312,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 40.866,
+      "t": 29.228,
       "pos": [
         0,
         2.6,
@@ -438,7 +326,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 44.502,
+      "t": 33.923,
       "pos": [
         0,
         2.3,
@@ -452,7 +340,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 44.536,
+      "t": 33.957,
       "pos": [
         0,
         3.4,
@@ -466,7 +354,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 47.992,
+      "t": 37.611,
       "pos": [
         0,
         2.8,
@@ -480,7 +368,119 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 48.026,
+      "t": 37.645,
+      "pos": [
+        0,
+        1.9,
+        8.4
+      ],
+      "look": [
+        0,
+        1.25,
+        0
+      ],
+      "fov": 42
+    },
+    {
+      "t": 41.06,
+      "pos": [
+        0,
+        1.8,
+        7.2
+      ],
+      "look": [
+        0,
+        1.25,
+        0
+      ],
+      "fov": 42
+    },
+    {
+      "t": 41.094,
+      "pos": [
+        0,
+        2.6,
+        11
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "t": 44.155,
+      "pos": [
+        0,
+        2.3,
+        9.5
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "t": 44.189,
+      "pos": [
+        0,
+        3.4,
+        16.5
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "t": 47.278,
+      "pos": [
+        0,
+        2.8,
+        13.5
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "t": 47.312,
+      "pos": [
+        0,
+        1.9,
+        8.4
+      ],
+      "look": [
+        0,
+        1.25,
+        0
+      ],
+      "fov": 42
+    },
+    {
+      "t": 51.332,
+      "pos": [
+        0,
+        1.8,
+        7.2
+      ],
+      "look": [
+        0,
+        1.25,
+        0
+      ],
+      "fov": 42
+    },
+    {
+      "t": 51.366,
       "pos": [
         0,
         6.8,
@@ -494,7 +494,7 @@ export const script: VideoScript = {
       "fov": 48
     },
     {
-      "t": 51.49,
+      "t": 54.034,
       "pos": [
         0,
         5.6,
@@ -508,35 +508,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 51.524,
-      "pos": [
-        0,
-        1.9,
-        8.4
-      ],
-      "look": [
-        0,
-        1.25,
-        0
-      ],
-      "fov": 42
-    },
-    {
-      "t": 53.706,
-      "pos": [
-        0,
-        1.8,
-        7.2
-      ],
-      "look": [
-        0,
-        1.25,
-        0
-      ],
-      "fov": 42
-    },
-    {
-      "t": 53.74,
+      "t": 54.068,
       "pos": [
         0,
         2.6,
@@ -550,7 +522,63 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 58.518,
+      "t": 57.02,
+      "pos": [
+        0,
+        2.3,
+        9.5
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "t": 57.054,
+      "pos": [
+        0,
+        1.9,
+        8.4
+      ],
+      "look": [
+        0,
+        1.25,
+        0
+      ],
+      "fov": 42
+    },
+    {
+      "t": 59.586,
+      "pos": [
+        0,
+        1.8,
+        7.2
+      ],
+      "look": [
+        0,
+        1.25,
+        0
+      ],
+      "fov": 42
+    },
+    {
+      "t": 59.62,
+      "pos": [
+        0,
+        2.6,
+        11
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "t": 64.124,
       "pos": [
         0,
         2.3,
@@ -566,65 +594,112 @@ export const script: VideoScript = {
   ],
   "scenes": [
     {
-      "id": "c01",
+      "id": "d01",
       "start": 0.0,
-      "end": 3.913,
-      "caption": "花火の夜\n[[好き]]を先に言うのは？",
-      "narration": "花火の夜。「好き」って、先に言うのは、どっち？",
-      "audioSec": 3.833,
+      "end": 4.445,
+      "caption": "ジェットコースターの後\n[[彼が急にかっこいい]]",
+      "narration": "ジェットコースターの後。彼が、急にかっこよく見えたこと、ありませんか？",
+      "audioSec": 4.365,
       "cafe": {
         "pairs": [
           {
             "gap": [
               2.4,
-              2.1
+              2.2
             ]
           }
         ],
-        "place": "fireworks"
+        "place": "coaster"
       }
     },
     {
-      "id": "c02",
-      "start": 3.913,
-      "end": 7.993,
-      "caption": "[[好き]]って\n言いたいな…",
-      "narration": "彼女は、好きって言いたい。でも、先に言うのは、ちょっと怖い。",
-      "audioSec": 4.04,
+      "id": "d02",
+      "start": 4.445,
+      "end": 7.429,
+      "caption": "二人で\n[[キャー！]]",
+      "narration": "さっきまで、二人で、思いっきり叫んでいました。",
+      "audioSec": 2.944,
       "cafe": {
         "pairs": [
           {
             "gap": [
-              2.1,
-              1.9
+              2.2,
+              2.0
             ],
-            "talk": "L"
+            "talk": "both"
           }
         ],
-        "place": "fireworks"
+        "place": "coaster"
       },
       "bubbles": [
         {
           "who": "L",
-          "text": "好きって\n言いたいな…"
+          "text": "きゃー！"
         }
       ]
     },
     {
-      "id": "c03",
-      "start": 7.993,
-      "end": 10.689,
-      "caption": "やっぱり\n[[待とうかな]]",
-      "narration": "やっぱり、彼から言ってくれるのを、待とうかな。",
-      "audioSec": 2.656,
+      "id": "d03",
+      "start": 7.429,
+      "end": 9.471,
+      "caption": "降りても\n[[ドキドキ]]",
+      "narration": "降りても、まだ胸がドキドキしています。",
+      "audioSec": 2.002,
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.0,
+              1.9
+            ],
+            "hearts": true
+          }
+        ],
+        "place": "sunset"
+      }
+    },
+    {
+      "id": "d04",
+      "start": 9.471,
+      "end": 12.055,
+      "caption": "彼、今日\n[[かっこいい？]]",
+      "narration": "あれ？今日の彼、いつもよりかっこいい？",
+      "audioSec": 2.544,
       "cafe": {
         "pairs": [
           {
             "gap": [
               1.9,
-              2.0
+              1.8
             ],
             "talk": "L"
+          }
+        ],
+        "place": "sunset"
+      },
+      "bubbles": [
+        {
+          "who": "L",
+          "text": "今日の彼、\nなんか違う…"
+        }
+      ]
+    },
+    {
+      "id": "d05",
+      "start": 12.055,
+      "end": 14.64,
+      "caption": "これって\n[[恋…？]]",
+      "narration": "これって、恋なのかな？ そう思ったとき。",
+      "audioSec": 2.545,
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.8,
+              1.7
+            ],
+            "talk": "L",
+            "hearts": true
           }
         ],
         "place": "night"
@@ -632,61 +707,36 @@ export const script: VideoScript = {
       "bubbles": [
         {
           "who": "L",
-          "text": "彼から\n言ってほしいな"
+          "text": "これって\n恋…？"
         }
       ]
     },
     {
-      "id": "c04",
-      "start": 10.689,
-      "end": 12.34,
-      "caption": "でも\n[[ちょっと待って]]",
-      "narration": "でもね、ちょっと待ってください。",
-      "audioSec": 1.611,
+      "id": "d06",
+      "start": 14.64,
+      "end": 16.862,
+      "caption": "実は\n[[勘違い]]かも",
+      "narration": "実は、ドキドキの勘違いかもしれません。",
+      "audioSec": 2.182,
       "cafe": {
         "pairs": [
           {
             "gap": [
-              2.0,
-              1.8
-            ]
-          }
-        ],
-        "place": "bar"
-      }
-    },
-    {
-      "id": "c05",
-      "start": 12.34,
-      "end": 15.87,
-      "caption": "先に言うのは\n[[男性が多い]]",
-      "narration": "実は、先に好きって言っているのは、男性のほうが多いんです。",
-      "audioSec": 3.49,
-      "cafe": {
-        "pairs": [
-          {
-            "gap": [
-              1.8,
+              1.7,
               1.6
             ]
           }
         ],
-        "place": "cafe"
-      },
-      "stat": {
-        "big": "先に言うのは",
-        "lines": [
-          "男性のほうが多い"
-        ]
+        "place": "night"
       }
     },
     {
-      "id": "c06",
-      "start": 15.87,
-      "end": 19.169,
-      "caption": "みんなの予想は\n[[女性が先]]",
-      "narration": "みんなは、女性が先だと思っていたのに、意外ですよね。",
-      "audioSec": 3.259,
+      "id": "d07",
+      "start": 16.862,
+      "end": 20.981,
+      "caption": "[[ドキドキ]]を\n恋と取り違える",
+      "narration": "人は、ドキドキすると、その理由を、恋だと思いやすいと言われます。",
+      "audioSec": 4.079,
       "cafe": {
         "pairs": [
           {
@@ -696,28 +746,91 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "dinner"
-      },
-      "stat": {
-        "big": "予想: 女性が先",
-        "lines": [
-          "実際: 男性が先"
-        ]
+        "place": "bridge"
       }
     },
     {
-      "id": "c07",
-      "start": 19.169,
-      "end": 22.714,
-      "caption": "恋人たちに聞いた\n[[実験]]でわかった",
-      "narration": "恋人同士に聞いた、心理学の実験で、わかったことです。",
-      "audioSec": 3.505,
+      "id": "d08",
+      "start": 20.981,
+      "end": 24.548,
+      "caption": "有名な実験\n[[揺れる橋]]",
+      "narration": "有名な実験があります。舞台は、高くて、揺れる橋。",
+      "audioSec": 3.528,
       "cafe": {
         "pairs": [
           {
             "gap": [
               1.7,
-              1.5
+              1.8
+            ]
+          }
+        ],
+        "place": "bridge"
+      }
+    },
+    {
+      "id": "d09",
+      "start": 24.548,
+      "end": 29.228,
+      "caption": "揺れる橋 と\n[[安定した橋]]",
+      "narration": "女性に声をかけられた男性を、揺れる橋と、安定した橋で、比べました。",
+      "audioSec": 4.64,
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.8,
+              1.9
+            ]
+          }
+        ],
+        "place": "bridge"
+      },
+      "stat": {
+        "big": "橋の上で比べた",
+        "lines": [
+          "揺れる橋 と 安定した橋"
+        ]
+      }
+    },
+    {
+      "id": "d10",
+      "start": 29.228,
+      "end": 33.957,
+      "caption": "揺れる橋の男性は\n[[連絡しがち]]",
+      "narration": "すると、揺れる橋の男性のほうが、あとで彼女に連絡しようとする人が多かったんです。",
+      "audioSec": 4.689,
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.9,
+              2.0
+            ]
+          }
+        ],
+        "place": "bridge"
+      },
+      "stat": {
+        "big": "揺れる橋のほうが",
+        "lines": [
+          "あとで連絡しようとした"
+        ]
+      }
+    },
+    {
+      "id": "d11",
+      "start": 33.957,
+      "end": 37.645,
+      "caption": "安定した橋は\n[[少なめ]]",
+      "narration": "低くて安定した橋では、連絡しようとする人は、少なめでした。",
+      "audioSec": 3.648,
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.0,
+              1.6
             ]
           }
         ],
@@ -725,38 +838,72 @@ export const script: VideoScript = {
       }
     },
     {
-      "id": "c08",
-      "start": 22.714,
-      "end": 26.669,
-      "caption": "言われて\n[[嬉しい]]のも男性",
-      "narration": "しかも、好きと言われて、より嬉しいと答えたのも、男性でした。",
-      "audioSec": 3.915,
+      "id": "d12",
+      "start": 37.645,
+      "end": 41.094,
+      "caption": "怖いドキドキを\n[[恋と勘違い]]？",
+      "narration": "怖いドキドキを、恋のドキドキだと、思ったのかもしれません。",
+      "audioSec": 3.409,
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.6,
+              1.5
+            ],
+            "hearts": true
+          }
+        ],
+        "place": "park"
+      }
+    },
+    {
+      "id": "d13",
+      "start": 41.094,
+      "end": 44.189,
+      "caption": "使えるのは\n[[初デート]]",
+      "narration": "だから、初デートは、ちょっとドキドキする場所がおすすめ。",
+      "audioSec": 3.055,
       "cafe": {
         "pairs": [
           {
             "gap": [
               1.5,
+              1.4
+            ],
+            "talk": "both"
+          }
+        ],
+        "place": "street"
+      }
+    },
+    {
+      "id": "d14",
+      "start": 44.189,
+      "end": 47.312,
+      "caption": "遊園地・[[花火]]\n高い[[夜景]]",
+      "narration": "遊園地や、花火大会、高いところの夜景とか。",
+      "audioSec": 3.083,
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.4,
               1.3
             ],
             "hearts": true
           }
         ],
-        "place": "aquarium"
-      },
-      "stat": {
-        "big": "言われて嬉しい",
-        "lines": [
-          "男性のほうが高かった"
-        ]
+        "place": "fireworks"
       }
     },
     {
-      "id": "c09",
-      "start": 26.669,
-      "end": 30.114,
-      "caption": "だから\n[[先に言って]]OK",
-      "narration": "だったら、先に言っても、彼は喜ぶ可能性が高いんです。",
-      "audioSec": 3.406,
+      "id": "d15",
+      "start": 47.312,
+      "end": 51.366,
+      "caption": "彼が\n[[手を差し出す]]",
+      "narration": "絶叫のあとに、彼が、大丈夫？って、手を差し出す。",
+      "audioSec": 4.015,
       "cafe": {
         "pairs": [
           {
@@ -764,39 +911,84 @@ export const script: VideoScript = {
               1.3,
               1.4
             ],
+            "talk": "R",
             "hearts": true
           }
         ],
-        "place": "sunset"
-      }
+        "place": "coaster"
+      },
+      "bubbles": [
+        {
+          "who": "R",
+          "text": "大丈夫？\n手、つなぐ？"
+        }
+      ]
     },
     {
-      "id": "c10",
-      "start": 30.114,
-      "end": 32.711,
-      "caption": "帰り道\n[[勇気を出して]]",
-      "narration": "帰り道。彼女は、勇気を出しました。",
-      "audioSec": 2.557,
+      "id": "d16",
+      "start": 51.366,
+      "end": 54.068,
+      "caption": "男の[[あるある]]",
+      "narration": "男は、怖くても、平気なふりをしがちです。",
+      "audioSec": 2.662,
       "cafe": {
         "pairs": [
           {
             "gap": [
               1.4,
-              1.2
+              1.5
             ],
-            "talk": "L"
+            "talk": "R"
           }
         ],
-        "place": "street"
+        "place": "cafe"
       }
     },
     {
-      "id": "c11",
-      "start": 32.711,
-      "end": 35.275,
-      "caption": "今日\n[[嬉しかった]]",
-      "narration": "今日、一緒に来られて、嬉しかった。",
-      "audioSec": 2.524,
+      "id": "d17",
+      "start": 54.068,
+      "end": 57.054,
+      "caption": "ただし\n[[人それぞれ]]",
+      "narration": "ただし、同じ結果にならなかった実験もあると言われます。",
+      "audioSec": 2.946,
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.5,
+              1.5
+            ]
+          }
+        ],
+        "place": "dinner"
+      }
+    },
+    {
+      "id": "d18",
+      "start": 57.054,
+      "end": 59.62,
+      "caption": "[[無理は]]\nさせない",
+      "narration": "怖がりな相手には、無理をさせないでくださいね。",
+      "audioSec": 2.526,
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.5,
+              1.2
+            ]
+          }
+        ],
+        "place": "bar"
+      }
+    },
+    {
+      "id": "d19",
+      "start": 59.62,
+      "end": 64.158,
+      "caption": "あなたの\n[[ドキドキデート]]は？",
+      "narration": "あなたが、一番ドキドキしたデートは？ コメントで教えてください。",
+      "audioSec": 3.598,
       "cafe": {
         "pairs": [
           {
@@ -804,169 +996,11 @@ export const script: VideoScript = {
               1.2,
               1.0
             ],
-            "talk": "L"
-          }
-        ],
-        "place": "street"
-      },
-      "bubbles": [
-        {
-          "who": "L",
-          "text": "今日、一緒に来られて\n嬉しかった"
-        }
-      ]
-    },
-    {
-      "id": "c12",
-      "start": 35.275,
-      "end": 37.288,
-      "caption": "…[[好きだな]]",
-      "narration": "それから、小さく。好きだな。",
-      "audioSec": 1.973,
-      "cafe": {
-        "pairs": [
-          {
-            "gap": [
-              1.0,
-              0.9
-            ],
-            "talk": "L",
-            "hearts": true
-          }
-        ],
-        "place": "rain"
-      },
-      "bubbles": [
-        {
-          "who": "L",
-          "text": "…好きだな"
-        }
-      ]
-    },
-    {
-      "id": "c13",
-      "start": 37.288,
-      "end": 40.866,
-      "caption": "彼は\n[[にっこり]]",
-      "narration": "彼は、一瞬固まって、それから、にっこり笑いました。",
-      "audioSec": 3.538,
-      "cafe": {
-        "pairs": [
-          {
-            "gap": [
-              0.9,
-              0.8
-            ],
-            "talk": "R",
-            "hearts": true
-          }
-        ],
-        "place": "rain"
-      },
-      "bubbles": [
-        {
-          "who": "R",
-          "text": "え…\n俺も好き"
-        }
-      ]
-    },
-    {
-      "id": "c14",
-      "start": 40.866,
-      "end": 44.536,
-      "caption": "コツは\n[[軽く]]伝える",
-      "narration": "コツは、重い告白にしないこと。ひと言で、十分です。",
-      "audioSec": 3.63,
-      "cafe": {
-        "pairs": [
-          {
-            "gap": [
-              1.0,
-              1.3
-            ]
-          }
-        ],
-        "place": "park"
-      }
-    },
-    {
-      "id": "c15",
-      "start": 44.536,
-      "end": 48.026,
-      "caption": "男の[[あるある]]",
-      "narration": "男は、好きって言われると、にやけるのを隠せなかったりします。",
-      "audioSec": 3.45,
-      "cafe": {
-        "pairs": [
-          {
-            "gap": [
-              1.3,
-              1.4
-            ],
-            "talk": "R",
-            "hearts": true
-          }
-        ],
-        "place": "bar"
-      }
-    },
-    {
-      "id": "c16",
-      "start": 48.026,
-      "end": 51.524,
-      "caption": "ただし\n[[人それぞれ]]",
-      "narration": "ただし、実験の傾向なので、人によって違うと言われます。",
-      "audioSec": 3.458,
-      "cafe": {
-        "pairs": [
-          {
-            "gap": [
-              1.4,
-              1.5
-            ]
-          }
-        ],
-        "place": "night"
-      }
-    },
-    {
-      "id": "c17",
-      "start": 51.524,
-      "end": 53.74,
-      "caption": "相手の\n[[ペース]]を大切に",
-      "narration": "相手のペースを、大切にしてくださいね。",
-      "audioSec": 2.176,
-      "cafe": {
-        "pairs": [
-          {
-            "gap": [
-              1.5,
-              1.4
-            ]
-          }
-        ],
-        "place": "dinner"
-      }
-    },
-    {
-      "id": "c18",
-      "start": 53.74,
-      "end": 58.552,
-      "caption": "あなたは\n[[先に言う派？]]",
-      "narration": "あなたは、先に言う派？ 待つ派？ コメントで教えてください。",
-      "audioSec": 3.872,
-      "cafe": {
-        "pairs": [
-          {
-            "gap": [
-              1.4,
-              1.0
-            ],
             "talk": "both",
             "hearts": true
           }
         ],
-        "place": "fireworks"
+        "place": "sunset"
       }
     }
   ]
