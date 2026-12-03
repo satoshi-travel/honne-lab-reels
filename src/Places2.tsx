@@ -1120,3 +1120,7 @@ export const NEW_STAGE: Record<NewPlace, { mode: "cart" | "bench" | "front" | "w
   bridge_low: { mode: "front", y: 0.96 },
   overlook: { mode: "watch", y: 0 },
 };
+
+// 共通部品を他の場所セット(Places3.tsx など)から使えるようにする
+export { Box, Cyl, Sph, Cone, Ground, Tree, Hedge, FlowerBed, Bench, Vending, Bin, Lamp, Balloons, Kiosk, Bunting, Fence, Cloud, Crowd, sunnySky, farHills };
+export type { G };

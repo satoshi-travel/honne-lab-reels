@@ -1,0 +1,344 @@
+{
+ "title": "目が合うと、好きになる？",
+ "note": "心理学の実験の紹介です(個人差があります)",
+ "sources": [
+  "Kellerman, Lewis & Laird (1989) Looking and loving: The effects of mutual gaze on feelings of romantic love. Journal of Research in Personality, 23(2), 145-161 (要旨で確認)"
+ ],
+ "beats": [
+  {
+   "id": "g01",
+   "shot": "CF7",
+   "caption": "彼と[[目が合って]]\n[[ドキッ]]とした？",
+   "narration": "彼と、ふいに目が合って、ドキッとしたこと、ありませんか？",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.4,
+       2.1
+      ]
+     }
+    ],
+    "place": "station_gate"
+   }
+  },
+  {
+   "id": "g02",
+   "shot": "CF4",
+   "caption": "見つめ合うと\n[[好き]]になりやすい",
+   "narration": "実は、見つめ合うと、相手を好きになりやすいと言われます。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.1,
+       1.9
+      ],
+      "hearts": true
+     }
+    ],
+    "place": "train_inside"
+   }
+  },
+  {
+   "id": "g03",
+   "shot": "CF1",
+   "caption": "知らない二人に\n[[見つめ合って]]もらった",
+   "narration": "知らない男女に、ただ、見つめ合ってもらった実験があります。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.0,
+       2.0
+      ]
+     }
+    ],
+    "place": "bookstore"
+   }
+  },
+  {
+   "id": "g04",
+   "shot": "CF6",
+   "caption": "時間は\n[[2分間]]",
+   "narration": "時間は、二分間。ただ見つめ合うだけです。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.0,
+       1.9
+      ]
+     }
+    ],
+    "place": "shotengai"
+   },
+   "stat": {
+    "big": "見つめ合う時間",
+    "lines": [
+     "2分間"
+    ]
+   }
+  },
+  {
+   "id": "g05",
+   "shot": "CF7",
+   "caption": "[[目を見て]]\n相手も[[見返した]]組",
+   "narration": "目を見て、相手も、見返してくれた組。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.9,
+       1.7
+      ]
+     }
+    ],
+    "place": "bakery"
+   }
+  },
+  {
+   "id": "g06",
+   "shot": "CF4",
+   "caption": "いちばん\n[[好意が高く]]なった",
+   "narration": "その組が、いちばん、好意が高くなりました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.7,
+       1.5
+      ],
+      "hearts": true
+     }
+    ],
+    "place": "flower_shop"
+   }
+  },
+  {
+   "id": "g07",
+   "shot": "CF6",
+   "caption": "[[手]]を見た組は\n上がらなかった",
+   "narration": "相手の手を見ていた組は、そこまで、上がりませんでした。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.7,
+       1.8
+      ]
+     }
+    ],
+    "place": "cinema_lobby"
+   },
+   "stat": {
+    "big": "目を見つめ合った組が",
+    "lines": [
+     "いちばん好意が高かった"
+    ]
+   }
+  },
+  {
+   "id": "g08",
+   "shot": "CF7",
+   "caption": "見つめ合った人は\n[[好きの気持ち]]が上がった",
+   "narration": "もう一つの実験でも、見つめ合った人は、好きの気持ちが上がりました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.8,
+       1.6
+      ]
+     }
+    ],
+    "place": "crosswalk"
+   }
+  },
+  {
+   "id": "g09",
+   "shot": "CF4",
+   "caption": "話すときは\n[[ちゃんと目を見る]]",
+   "narration": "だから、話すときは、ちゃんと、目を見る。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.6,
+       1.4
+      ],
+      "talk": "both"
+     }
+    ],
+    "place": "ginkgo_path"
+   },
+   "bubbles": [
+    {
+     "who": "L",
+     "text": "それでね…"
+    }
+   ]
+  },
+  {
+   "id": "g10",
+   "shot": "CF1",
+   "caption": "目が合ったら\n[[そらさない]]",
+   "narration": "目が合っても、ぱっとそらさないで、ひと呼吸だけ。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.4,
+       1.2
+      ],
+      "hearts": true
+     }
+    ],
+    "place": "riverside"
+   }
+  },
+  {
+   "id": "g11",
+   "shot": "CF6",
+   "caption": "男の[[あるある]]",
+   "narration": "男は、照れて、目をそらしがちです。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.5,
+       1.6
+      ],
+      "talk": "R"
+     }
+    ],
+    "place": "shrine"
+   }
+  },
+  {
+   "id": "g12",
+   "shot": "CF4",
+   "caption": "目が合ったら\n[[にこっ]]と笑う",
+   "narration": "目が合ったら、にこっと笑う。それだけで、いい雰囲気かも。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.3,
+       1.1
+      ],
+      "talk": "L",
+      "hearts": true
+     }
+    ],
+    "place": "yatai"
+   }
+  },
+  {
+   "id": "g13",
+   "shot": "CF7",
+   "caption": "ただし\n[[全員]]ではない",
+   "narration": "ただし、この結果は、全員に出たわけではありません。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.5,
+       1.6
+      ]
+     }
+    ],
+    "place": "konbini"
+   }
+  },
+  {
+   "id": "g14",
+   "shot": "CF6",
+   "caption": "[[知らない人どうし]]の\n短い実験",
+   "narration": "知らない人どうしの、短い実験での話です。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.6,
+       1.6
+      ]
+     }
+    ],
+    "place": "rooftop"
+   }
+  },
+  {
+   "id": "g15",
+   "shot": "CF4",
+   "caption": "見つめすぎは\n[[NG]]",
+   "narration": "見つめすぎると、緊張する人もいます。相手のペースで。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.6,
+       1.7
+      ]
+     }
+    ],
+    "place": "planetarium"
+   }
+  },
+  {
+   "id": "g16",
+   "shot": "CF1",
+   "caption": "あなたは\n[[目を見て]]話す派？",
+   "narration": "あなたは、目を見て話す派？",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.5,
+       1.3
+      ],
+      "talk": "L"
+     }
+    ],
+    "place": "illumination"
+   }
+  },
+  {
+   "id": "g17",
+   "shot": "CF7",
+   "caption": "それとも\n[[そらしちゃう]]派？",
+   "narration": "それとも、照れて、そらしちゃう派？",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.3,
+       1.2
+      ],
+      "talk": "R"
+     }
+    ],
+    "place": "bus_stop"
+   }
+  },
+  {
+   "id": "g18",
+   "shot": "CF4",
+   "caption": "[[コメント]]で\n教えてください",
+   "narration": "コメントで、教えてください。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.2,
+       1.0
+      ],
+      "talk": "both",
+      "hearts": true
+     }
+    ],
+    "place": "apartment_gate"
+   }
+  }
+ ]
+}

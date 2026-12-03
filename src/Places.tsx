@@ -2,9 +2,10 @@ import React from "react";
 import { Doll, Heart } from "./Doll";
 import { easeInOutCubic } from "./layout";
 import type { CafePair, SceneDef } from "./script";
+import { Backdrop3, P3_LOOK, P3_PLACES, type P3Place } from "./Places3";
 import { Backdrop2, CoasterCart, NEW_LOOK, NEW_PLACES, NEW_STAGE, type NewPlace } from "./Places2";
 
-export type Place = "cafe" | "street" | "dinner" | "bar" | "sunset" | "night" | "park" | "aquarium" | "rain" | "fireworks" | NewPlace;
+export type Place = "cafe" | "street" | "dinner" | "bar" | "sunset" | "night" | "park" | "aquarium" | "rain" | "fireworks" | NewPlace | P3Place;
 
 export const PLACE_LOOK: Record<string, { bg: string; fog: string; amb: number; ambColor: string; dir: number; dirColor: string; dirPos: [number, number, number] }> = {
   cafe: { bg: "#a8d4f6", fog: "#cfe6f7", amb: 0.85, ambColor: "#ffffff", dir: 1.5, dirColor: "#ffffff", dirPos: [7, 14, 9] },
@@ -19,6 +20,7 @@ export const PLACE_LOOK: Record<string, { bg: string; fog: string; amb: number; 
   night: { bg: "#0b1030", fog: "#141b4a", amb: 1.0, ambColor: "#a8b4ff", dir: 1.3, dirColor: "#c4ccff", dirPos: [0, 6, 12] },
 };
 Object.assign(PLACE_LOOK, NEW_LOOK);
+Object.assign(PLACE_LOOK, P3_LOOK);
 
 const mod = (a: number, n: number) => ((a % n) + n) % n;
 
@@ -595,6 +597,7 @@ export const PlaceBackdrop: React.FC<{ place: Place; frame: number }> = ({ place
     case "fireworks":
       return <Fireworks frame={frame} />;
     default:
+      if ((P3_PLACES as readonly string[]).includes(place)) return <Backdrop3 place={place as P3Place} frame={frame} />;
       return (NEW_PLACES as readonly string[]).includes(place) ? <Backdrop2 place={place as NewPlace} frame={frame} /> : null;
   }
 };
@@ -611,7 +614,7 @@ export const PlaceStage: React.FC<{ scene: SceneDef; t: number; frame: number; p
   const cafe = scene.cafe!;
   const p = Math.min(1, Math.max(0, (t - scene.start) / Math.max(0.1, scene.end - scene.start)));
   const e = easeInOutCubic(p);
-  const ns = (NEW_PLACES as readonly string[]).includes(place) ? NEW_STAGE[place as NewPlace] : null;
+  const ns = (P3_PLACES as readonly string[]).includes(place) ? { mode: "front" as const, y: 0 } : (NEW_PLACES as readonly string[]).includes(place) ? NEW_STAGE[place as NewPlace] : null;
   const mode: "face" | "walk" | "watch" | "close" | "cart" | "bench" | "front" = ns
     ? ns.mode
     : place === "street" ? "walk" : place === "sunset" || place === "night" || place === "aquarium" || place === "fireworks" ? "watch" : place === "rain" ? "close" : "face";
