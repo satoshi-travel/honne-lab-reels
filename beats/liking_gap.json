@@ -1,0 +1,341 @@
+{
+ "title": "嫌われたかも…と思った帰り道",
+ "note": "心理学の実験の紹介です(個人差があります)",
+ "sources": [
+  "Boothby, Cooney, Sandstrom & Clark (2018) The Liking Gap in Conversations: Do People Like Us More Than We Think? Psychological Science, 29(11), 1742-1756 (要旨・解説記事で確認)"
+ ],
+ "beats": [
+  {
+   "id": "l01",
+   "shot": "CF7",
+   "caption": "初対面の帰り道\n[[嫌われたかも]]…",
+   "narration": "初めて会った人と話した帰り道、嫌われたかもって、反省会をしたこと、ありませんか？",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.4,
+       2.1
+      ]
+     }
+    ],
+    "place": "footbridge_night"
+   }
+  },
+  {
+   "id": "l02",
+   "shot": "CF4",
+   "caption": "でも相手は\n[[思うより好意的]]",
+   "narration": "でも実は、相手は、あなたが思うより、あなたを好きかもしれません。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.1,
+       1.9
+      ],
+      "hearts": true
+     }
+    ],
+    "place": "taxi_stand"
+   }
+  },
+  {
+   "id": "l03",
+   "shot": "CF1",
+   "caption": "知らない二人に\n[[会話]]してもらった",
+   "narration": "知らない者どうしに、ただ、おしゃべりをしてもらった実験があります。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.0,
+       2.0
+      ],
+      "talk": "both"
+     }
+    ],
+    "place": "trattoria"
+   }
+  },
+  {
+   "id": "l04",
+   "shot": "CF6",
+   "caption": "話したあとに\n[[2つ]]答えた",
+   "narration": "話したあと、二つのことを答えました。相手を、どれくらい好きか。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.0,
+       1.9
+      ]
+     }
+    ],
+    "place": "lounge"
+   }
+  },
+  {
+   "id": "l05",
+   "shot": "CF7",
+   "caption": "相手に\n[[どれくらい好かれた]]？",
+   "narration": "もう一つは、相手に、どれくらい好かれたと思うか。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.9,
+       1.7
+      ]
+     }
+    ],
+    "place": "arcade"
+   }
+  },
+  {
+   "id": "l06",
+   "shot": "CF4",
+   "caption": "自分が好かれた度合いを\n[[低く]]見積もった",
+   "narration": "すると、ほとんどの人が、好かれた度合いを、低く見積もっていました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.7,
+       1.5
+      ]
+     }
+    ],
+    "place": "bowling"
+   },
+   "stat": {
+    "big": "好かれ度の予想",
+    "lines": [
+     "実際より低かった"
+    ]
+   }
+  },
+  {
+   "id": "l07",
+   "shot": "CF6",
+   "caption": "相手は\n[[もっと楽しんでいた]]",
+   "narration": "本当は、相手のほうが、ずっと、楽しんでいたんです。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.7,
+       1.8
+      ],
+      "hearts": true
+     }
+    ],
+    "place": "pier"
+   }
+  },
+  {
+   "id": "l08",
+   "shot": "CF7",
+   "caption": "会話の[[長さ]]を\n変えても同じ",
+   "narration": "会話の長さを変えても、同じような結果でした。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.8,
+       1.6
+      ]
+     }
+    ],
+    "place": "karaoke_hall"
+   }
+  },
+  {
+   "id": "l09",
+   "shot": "CF4",
+   "caption": "同じ寮の人たちでも\n[[数か月]]続いた",
+   "narration": "同じ寮で暮らし始めた人たちでも、このズレは、数か月、続いていました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.6,
+       1.4
+      ]
+     }
+    ],
+    "place": "share_kitchen"
+   },
+   "stat": {
+    "big": "このズレは",
+    "lines": [
+     "数か月続いた"
+    ]
+   }
+  },
+  {
+   "id": "l10",
+   "shot": "CF1",
+   "caption": "[[失敗]]ばかり\n思い出す",
+   "narration": "自分の言い間違いばかり思い出して、相手の笑顔には、気づきにくいと言われます。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.4,
+       1.2
+      ]
+     }
+    ],
+    "place": "ferris_wheel"
+   }
+  },
+  {
+   "id": "l11",
+   "shot": "CF6",
+   "caption": "反省会は\n[[ほどほど]]に",
+   "narration": "だから、帰り道の反省会は、ほどほどに。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.5,
+       1.6
+      ]
+     }
+    ],
+    "place": "laundromat"
+   }
+  },
+  {
+   "id": "l12",
+   "shot": "CF7",
+   "caption": "その日のうちに\n[[ひとこと]]送る",
+   "narration": "今日はありがとう、楽しかったです。その一言だけ、送ってみましょう。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.5,
+       1.3
+      ],
+      "talk": "R"
+     }
+    ],
+    "place": "bedroom_night"
+   },
+   "bubbles": [
+    {
+     "who": "R",
+     "text": "今日はありがとう！"
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "shot": "CF4",
+   "caption": "相手も\n[[同じ]]かも",
+   "narration": "きっと相手も、嫌われたかなって、同じように、思っているかもしれません。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.3,
+       1.1
+      ],
+      "talk": "L",
+      "hearts": true
+     }
+    ],
+    "place": "balcony_morning"
+   }
+  },
+  {
+   "id": "l14",
+   "shot": "CF6",
+   "caption": "男の[[あるある]]",
+   "narration": "男は、楽しかったって、言わないまま終わりがちです。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.5,
+       1.6
+      ],
+      "talk": "R"
+     }
+    ],
+    "place": "office_pantry"
+   }
+  },
+  {
+   "id": "l15",
+   "shot": "CF7",
+   "caption": "ただし\n[[初対面の会話]]の実験",
+   "narration": "ただし、これは、初めて会う人との、会話の実験です。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.5,
+       1.6
+      ]
+     }
+    ],
+    "place": "museum_hall"
+   }
+  },
+  {
+   "id": "l16",
+   "shot": "CF4",
+   "caption": "好意の中身は\n[[人それぞれ]]",
+   "narration": "ここでの好意は、会話の相手としての好意で、恋愛とは限りません。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.6,
+       1.5
+      ]
+     }
+    ],
+    "place": "mall_atrium"
+   }
+  },
+  {
+   "id": "l17",
+   "shot": "CF1",
+   "caption": "あなたは\n[[反省会派]]？",
+   "narration": "あなたは、帰り道に反省会しちゃう派？ それとも、すぐ寝る派？",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.5,
+       1.3
+      ]
+     }
+    ],
+    "place": "hill_dusk"
+   }
+  },
+  {
+   "id": "l18",
+   "shot": "CF6",
+   "caption": "[[コメント]]で\n教えてね",
+   "narration": "コメントで、教えてくださいね。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.3,
+       1.1
+      ],
+      "hearts": true
+     }
+    ],
+    "place": "tram_stop"
+   }
+  }
+ ]
+}

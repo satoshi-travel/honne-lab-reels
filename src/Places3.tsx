@@ -800,3 +800,4 @@ export const Backdrop3: React.FC<{ place: P3Place; frame: number }> = ({ place, 
     case "apartment_gate": return <ApartmentGate frame={frame} />;
   }
 };
+export { Bld, Skyline, Stars, Moon, Lantern, Planter, Bicycle, Car, Stripe, rnd };
