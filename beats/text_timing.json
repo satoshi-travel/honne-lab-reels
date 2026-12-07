@@ -1,0 +1,334 @@
+{
+ "title": "初デートのあと、LINEはいつ送る？",
+ "note": "心理学の実験の紹介です(個人差があります)",
+ "sources": [
+  "Teichmann, Petrowsky, Boecker, Soliman & Loschelder (2026) How the timing of texting triggers romantic interest after the first date. Journal of Social and Personal Relationships, 43(2), 570-593 (要旨で確認)"
+ ],
+ "beats": [
+  {
+   "id": "e01",
+   "shot": "CF7",
+   "caption": "初デートの帰り道、\n[[お礼のLINE]]いつ送る？",
+   "narration": "初デートの帰り道。お礼のLINE、いつ送ればいいか、迷ったこと、ありませんか？",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.4,
+       2.1
+      ]
+     }
+    ],
+    "place": "plaza_clock"
+   }
+  },
+  {
+   "id": "e02",
+   "shot": "CF4",
+   "caption": "すぐ送ると[[必死？]]\n待つと[[冷める？]]",
+   "narration": "すぐ送ると、必死かな。待つと、冷めちゃうかな。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.2,
+       2.0
+      ],
+      "hearts": true
+     }
+    ],
+    "place": "door_lantern"
+   }
+  },
+  {
+   "id": "e03",
+   "shot": "CF1",
+   "caption": "いちばん好印象なのは\n[[翌朝]]",
+   "narration": "実は、いちばん好印象なのは、翌朝の連絡、という実験があります。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.0,
+       1.9
+      ],
+      "talk": "both"
+     }
+    ],
+    "place": "night_bus"
+   }
+  },
+  {
+   "id": "e04",
+   "shot": "CF6",
+   "caption": "[[想像]]の初デートの\nあとに届くLINE",
+   "narration": "こんな実験です。初デートの夜ごはんを、想像してもらいました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.0,
+       1.9
+      ]
+     }
+    ],
+    "place": "desk_night"
+   }
+  },
+  {
+   "id": "e05",
+   "shot": "CF7",
+   "caption": "参加したのは\n[[543人]]",
+   "narration": "そのあと相手からLINEが届く、というお話です。参加したのは、543人。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.9,
+       1.8
+      ]
+     }
+    ],
+    "place": "lecture_hall"
+   },
+   "stat": {
+    "big": "543人",
+    "lines": [
+     "デートを想像して答えた大人"
+    ]
+   }
+  },
+  {
+   "id": "e06",
+   "shot": "CF4",
+   "caption": "届くのは\n[[3パターン]]",
+   "narration": "LINEが届くのは、3パターン。別れてすぐ、翌朝、2日後。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.9,
+       1.7
+      ]
+     }
+    ],
+    "place": "clock_shop"
+   },
+   "stat": {
+    "big": "すぐ / 翌朝 / 2日後",
+    "lines": [
+     "LINEが届くタイミングは3つ"
+    ]
+   }
+  },
+  {
+   "id": "e07",
+   "shot": "CF6",
+   "caption": "文面は[[伏せて]]\n時間だけ変えた",
+   "narration": "文面は伏せて、届く時間だけを、変えました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.7,
+       1.6
+      ]
+     }
+    ],
+    "place": "midnight_kitchen"
+   }
+  },
+  {
+   "id": "e08",
+   "shot": "CF7",
+   "caption": "付き合いたい気持ちは\n[[翌朝]]が最高",
+   "narration": "すると、付き合いたい気持ちが、いちばん高かったのは、翌朝でした。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.7,
+       1.8
+      ],
+      "hearts": true
+     }
+    ],
+    "place": "morning_room"
+   }
+  },
+  {
+   "id": "e09",
+   "shot": "CF4",
+   "caption": "別れて[[すぐ]]は\n少し下がる",
+   "narration": "別れてすぐのLINEは、それより、少し下がります。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.8,
+       1.6
+      ]
+     }
+    ],
+    "place": "bike_path"
+   }
+  },
+  {
+   "id": "e10",
+   "shot": "CF6",
+   "caption": "[[2日後]]は\nいちばん低い",
+   "narration": "そして、2日後は、いちばん低くなりました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.6,
+       1.5
+      ]
+     }
+    ],
+    "place": "bagel_stand"
+   }
+  },
+  {
+   "id": "e11",
+   "shot": "CF1",
+   "caption": "早めの連絡は\n[[ちゃんとした人]]に見える",
+   "narration": "早めの連絡は、ちゃんとした、誠実な人に見えるからだと、考えられています。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.5,
+       1.4
+      ],
+      "talk": "R"
+     }
+    ],
+    "place": "post_office"
+   }
+  },
+  {
+   "id": "e12",
+   "shot": "CF7",
+   "caption": "待っても[[価値は上がらず]]\n信頼だけ下がる",
+   "narration": "2日待っても、魅力は上がらず、信頼だけが下がりました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.5,
+       1.4
+      ],
+      "talk": "L"
+     }
+    ],
+    "place": "sky_deck"
+   }
+  },
+  {
+   "id": "e13",
+   "shot": "CF4",
+   "caption": "翌朝\n[[昨日は楽しかった]]",
+   "narration": "だから、翌朝に、昨日は楽しかったよ、と、ひとこと送ってみましょう。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.5,
+       1.3
+      ]
+     }
+    ],
+    "place": "ferry_deck"
+   }
+  },
+  {
+   "id": "e14",
+   "shot": "CF6",
+   "caption": "[[女性]]のほうが\nタイミングに敏感",
+   "narration": "女性のほうが、タイミングに、敏感だったそうです。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.5,
+       1.6
+      ],
+      "talk": "R"
+     }
+    ],
+    "place": "stadium_stand"
+   }
+  },
+  {
+   "id": "e15",
+   "shot": "CF7",
+   "caption": "男の[[あるある]]",
+   "narration": "男は、好きな人ほど、文面で悩んで、送るのが遅くなりがちです。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.5,
+       1.6
+      ]
+     }
+    ],
+    "place": "driving_range"
+   }
+  },
+  {
+   "id": "e16",
+   "shot": "CF4",
+   "caption": "ただし\n[[想像のデート]]の実験",
+   "narration": "ただし、これは、想像のデートを読んで答えた、アメリカとイギリスの大人の実験です。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.6,
+       1.5
+      ]
+     }
+    ],
+    "place": "fountain_plaza"
+   }
+  },
+  {
+   "id": "e17",
+   "shot": "CF1",
+   "caption": "文面や相手で\n[[変わる]]と言われます",
+   "narration": "文面や、文化、相手によっても、変わるはずです。断定はできません。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.5,
+       1.3
+      ]
+     }
+    ],
+    "place": "rose_garden"
+   }
+  },
+  {
+   "id": "e18",
+   "shot": "CF6",
+   "caption": "[[何時間後]]に\n連絡する？",
+   "narration": "あなたは、デートのあと、何時間後に連絡しますか？ コメントで、教えてくださいね。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.3,
+       1.1
+      ],
+      "hearts": true
+     }
+    ],
+    "place": "dessert_bar"
+   }
+  }
+ ]
+}
