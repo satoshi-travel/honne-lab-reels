@@ -31,7 +31,9 @@ def main():
         text = b.get("tts", b["narration"])
         q = syn.create_audio_query(text, sid)
         q.speed_scale = a.speed
-        q.pause_length_scale = a.pause
+        for ap in q.accent_phrases:  # コアでは pause_length_scale が効かないため、読点の無音を直接縮める
+            if ap.pause_mora is not None:
+                ap.pause_mora["vowel_length"] = ap.pause_mora["vowel_length"] * a.pause
         q.pre_phoneme_length = 0.0
         q.post_phoneme_length = 0.05
         wav = syn.synthesis(q, sid)
