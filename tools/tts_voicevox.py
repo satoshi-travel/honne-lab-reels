@@ -15,6 +15,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("beats"); ap.add_argument("out")
     ap.add_argument("--speed", type=float, default=1.1)
+    ap.add_argument("--pause", type=float, default=1.0, help="読点などの間の長さ倍率。動画に収まらないときだけ0.5〜0.7に下げる(速度は上げない)")
     ap.add_argument("--voice", default="春日部つむぎ")
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
@@ -30,6 +31,7 @@ def main():
         text = b.get("tts", b["narration"])
         q = syn.create_audio_query(text, sid)
         q.speed_scale = a.speed
+        q.pause_length_scale = a.pause
         q.pre_phoneme_length = 0.0
         q.post_phoneme_length = 0.05
         wav = syn.synthesis(q, sid)
