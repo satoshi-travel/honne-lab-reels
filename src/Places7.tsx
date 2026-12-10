@@ -6,7 +6,7 @@ import { Bld, Skyline, Stars, Moon, Lantern, Planter, Bicycle, Car, rnd } from "
 
 type V3 = [number, number, number];
 
-const Room: React.FC<{ wall: string; floor: string; trim?: string; z?: number }> = ({ wall, floor, trim = "#8a6a4a", z = -9 }) => (
+export const Room: React.FC<{ wall: string; floor: string; trim?: string; z?: number }> = ({ wall, floor, trim = "#8a6a4a", z = -9 }) => (
   <group>
     <Ground c={floor} />
     <Box p={[0, 4, z]} s={[40, 8, 0.4]} c={wall} />
@@ -14,7 +14,7 @@ const Room: React.FC<{ wall: string; floor: string; trim?: string; z?: number }>
     <Box p={[0, 8.05, z + 2]} s={[40, 0.2, 6]} c={trim} />
   </group>
 );
-const Win: React.FC<{ x: number; y: number; z: number; w: number; h: number; c?: string; e?: number; fr?: string }> = ({ x, y, z, w, h, c = "#bfe0f5", e = 0.4, fr = "#5a4a3a" }) => (
+export const Win: React.FC<{ x: number; y: number; z: number; w: number; h: number; c?: string; e?: number; fr?: string }> = ({ x, y, z, w, h, c = "#bfe0f5", e = 0.4, fr = "#5a4a3a" }) => (
   <group>
     <Box p={[x, y, z]} s={[w + 0.24, h + 0.24, 0.08]} c={fr} />
     <Box p={[x, y, z + 0.03]} s={[w, h, 0.05]} c={c} e={c} ei={e} />
@@ -22,20 +22,20 @@ const Win: React.FC<{ x: number; y: number; z: number; w: number; h: number; c?:
     <Box p={[x, y, z + 0.07]} s={[w, 0.06, 0.03]} c={fr} />
   </group>
 );
-const Pend: React.FC<{ x: number; y?: number; z: number; c?: string }> = ({ x, y = 4.6, z, c = "#e2a23a" }) => (
+export const Pend: React.FC<{ x: number; y?: number; z: number; c?: string }> = ({ x, y = 4.6, z, c = "#e2a23a" }) => (
   <group>
     <Cyl p={[x, y + 1.6, z]} rt={0.01} h={3.2} c="#444" seg={4} />
     <Cone p={[x, y, z]} r={0.5} h={0.4} c={c} />
     <Sph p={[x, y - 0.15, z]} r={0.18} c="#fff2c2" e="#ffd37a" ei={2.4} />
   </group>
 );
-const Ceil: React.FC<{ xs?: number[] }> = ({ xs = [-8, -2, 4, 10] }) => (
+export const Ceil: React.FC<{ xs?: number[] }> = ({ xs = [-8, -2, 4, 10] }) => (
   <group>{xs.map((x) => <Box key={x} p={[x, 7.7, -4]} s={[3, 0.1, 0.5]} c="#ffffff" e="#fff6e0" ei={1.2} />)}</group>
 );
 const Stripes: React.FC<{ c: string; z?: number }> = ({ c, z = -3 }) => (
   <group>{Array.from({ length: 12 }).map((_, i) => <Box key={i} p={[-16 + i * 2.9, 0.02, z]} s={[0.05, 0.02, 14]} c={c} />)}</group>
 );
-const Steam: React.FC<{ x: number; y: number; z: number; frame: number; n?: number }> = ({ x, y, z, frame, n = 3 }) => (
+export const Steam: React.FC<{ x: number; y: number; z: number; frame: number; n?: number }> = ({ x, y, z, frame, n = 3 }) => (
   <group>
     {Array.from({ length: n }).map((_, i) => {
       const u = (frame * 0.012 + i / n) % 1;

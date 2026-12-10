@@ -1,0 +1,338 @@
+{
+ "title": "好きな人の「いいことあった！」、どう返す？",
+ "note": "心理学の実験の紹介です(個人差があります)",
+ "sources": [
+  "Gable, Reis, Impett & Asher (2004) What do you do when things go right? The intrapersonal and interpersonal benefits of sharing positive events. Journal of Personality and Social Psychology, 87(2), 228-245 (要旨・本文で確認)"
+ ],
+ "beats": [
+  {
+   "id": "e01",
+   "shot": "CF7",
+   "caption": "好きな人から\n[[いいことあった！]]",
+   "narration": "仕事帰りの夕方、好きな人から、いいことあったんだ！と、報告が来ました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.4,
+       2.3
+      ],
+      "hearts": true
+     }
+    ],
+    "place": "footbridge_dusk"
+   }
+  },
+  {
+   "id": "e02",
+   "shot": "CF4",
+   "caption": "あなたの返事は？\n[[「へえ、よかったね」]]",
+   "narration": "あなたは、なんて返しますか？ へえ、よかったね、で終わらせていませんか？",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.33,
+       2.23
+      ]
+     }
+    ],
+    "place": "laundromat"
+   }
+  },
+  {
+   "id": "e03",
+   "shot": "CF1",
+   "caption": "仲が深まる返事は\n[[ひとつ]]だけ",
+   "narration": "実は、仲が深まる返事は、ひとつだけ、という研究があります。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.26,
+       2.16
+      ]
+     }
+    ],
+    "place": "engawa"
+   }
+  },
+  {
+   "id": "e04",
+   "shot": "CF6",
+   "caption": "[[カップル]]を\n調べた研究",
+   "narration": "交際中のカップル59組と、夫婦89組を、調べた研究です。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.19,
+       2.09
+      ]
+     }
+    ],
+    "place": "library_room"
+   },
+   "stat": {
+    "big": "59組 + 89組",
+    "lines": [
+     "交際中のカップルと夫婦"
+    ]
+   }
+  },
+  {
+   "id": "e05",
+   "shot": "CF7",
+   "caption": "いいことを話した時\n[[どう返してくれる？]]",
+   "narration": "いいことを話したとき、相手がどう返してくれるか、答えてもらいました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.12,
+       2.02
+      ]
+     }
+    ],
+    "place": "ice_rink"
+   }
+  },
+  {
+   "id": "e06",
+   "shot": "CF4",
+   "caption": "返事は[[4タイプ]]",
+   "narration": "返事は、大きく4タイプに分かれます。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.05,
+       1.95
+      ]
+     }
+    ],
+    "place": "tram_stop"
+   },
+   "stat": {
+    "big": "4タイプ",
+    "lines": [
+     "明るい / 静か / 水を差す / 無視"
+    ]
+   }
+  },
+  {
+   "id": "e07",
+   "shot": "CF6",
+   "caption": "① [[明るく質問]]\n「すごい！どうだった？」",
+   "narration": "ひとつ目は、明るく、質問する人。すごい！ どうだったの？ と、聞いてくれます。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.98,
+       1.88
+      ],
+      "talk": "both",
+      "hearts": true
+     }
+    ],
+    "place": "picnic_hill"
+   }
+  },
+  {
+   "id": "e08",
+   "shot": "CF7",
+   "caption": "② [[静かに]]\n「そっか」",
+   "narration": "ふたつ目は、静かに、そっか、と言うだけの人。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.91,
+       1.81
+      ],
+      "talk": "R"
+     }
+    ],
+    "place": "snow_night"
+   }
+  },
+  {
+   "id": "e09",
+   "shot": "CF4",
+   "caption": "③ [[水を差す]]\n「でも大変じゃない？」",
+   "narration": "3つ目は、でも大変じゃない？ と、水を差す人。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.84,
+       1.74
+      ],
+      "talk": "R"
+     }
+    ],
+    "place": "foggy_pier"
+   }
+  },
+  {
+   "id": "e10",
+   "shot": "CF6",
+   "caption": "④ [[無視]]\nスマホを見たまま",
+   "narration": "4つ目は、スマホを見たまま、聞き流す人です。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.77,
+       1.67
+      ],
+      "talk": "R"
+     }
+    ],
+    "place": "arcade"
+   }
+  },
+  {
+   "id": "e11",
+   "shot": "CF7",
+   "caption": "仲が良いのは\n[[①だけ]]",
+   "narration": "すると、親密さや信頼、満足度が高かったのは、1つ目の、明るく質問する人だけでした。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.7,
+       1.6
+      ],
+      "hearts": true
+     }
+    ],
+    "place": "greenhouse"
+   }
+  },
+  {
+   "id": "e12",
+   "shot": "CF4",
+   "caption": "話した日は\n[[気分も上がる]]",
+   "narration": "別の調査では、いいことを誰かに話した日は、その日の気分も、満足感も、高めでした。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.63,
+       1.53
+      ]
+     }
+    ],
+    "place": "balcony_morning"
+   }
+  },
+  {
+   "id": "e13",
+   "shot": "CF6",
+   "caption": "[[「えっ、すごい！]]\n[[どんな感じだった？」]]",
+   "narration": "だから、えっ、すごい！ どんな感じだった？ と、返してみましょう。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.56,
+       1.46
+      ],
+      "talk": "both",
+      "hearts": true
+     }
+    ],
+    "place": "izakaya"
+   }
+  },
+  {
+   "id": "e14",
+   "shot": "CF7",
+   "caption": "ポイントは\n[[笑顔]]と[[質問]]",
+   "narration": "ポイントは、うれしそうな顔と、ひとつの質問です。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.49,
+       1.39
+      ]
+     }
+    ],
+    "place": "bowling_alley"
+   }
+  },
+  {
+   "id": "e15",
+   "shot": "CF4",
+   "caption": "男の[[あるある]]",
+   "narration": "男は、すごいなと思っても、よかったじゃん、のひとことで、終わらせがちです。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.42,
+       1.32
+      ],
+      "talk": "L"
+     }
+    ],
+    "place": "barber_shop"
+   }
+  },
+  {
+   "id": "e16",
+   "shot": "CF1",
+   "caption": "ただし\n[[相手の返事の感じ方]]",
+   "narration": "ただし、これは、相手の返事を、どう感じたか、答えてもらった調査です。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.35,
+       1.25
+      ]
+     }
+    ],
+    "place": "museum_hall"
+   }
+  },
+  {
+   "id": "e17",
+   "shot": "CF6",
+   "caption": "原因は\n[[断定できません]]",
+   "narration": "仲がいいから、明るく返せる、という逆の見方もあり、原因は断定できません。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.28,
+       1.18
+      ]
+     }
+    ],
+    "place": "lighthouse_cliff"
+   }
+  },
+  {
+   "id": "e18",
+   "shot": "CF7",
+   "caption": "あなたなら\n[[なんて返す？]]",
+   "narration": "あなたは、うれしい報告に、なんて返しますか？ コメントで、教えてくださいね。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.21,
+       1.11
+      ],
+      "hearts": true
+     }
+    ],
+    "place": "bonfire_beach"
+   }
+  }
+ ]
+}
