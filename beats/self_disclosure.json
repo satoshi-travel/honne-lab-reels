@@ -1,0 +1,329 @@
+{
+ "title": "好きな人に、本音を少し話すと？",
+ "note": "心理学の実験の紹介です(個人差があります)",
+ "sources": [
+  "Collins & Miller (1994) Self-disclosure and liking: a meta-analytic review. Psychological Bulletin, 116(3) (PubMed要旨で確認)"
+ ],
+ "beats": [
+  {
+   "id": "e01",
+   "shot": "CF7",
+   "caption": "初めて二人で行った夜\n[[自分の話]]、どこまで？",
+   "narration": "初めて二人で、ごはんに行った夜。あなたは、自分の話を、どこまでしますか？",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.4,
+       2.3
+      ],
+      "hearts": true
+     }
+    ],
+    "place": "yatai"
+   }
+  },
+  {
+   "id": "e02",
+   "shot": "CF4",
+   "caption": "[[天気]]や[[仕事]]の話だけ？",
+   "narration": "天気や、仕事の話だけで、終わっていませんか？",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.33,
+       2.23
+      ]
+     }
+    ],
+    "place": "used_books"
+   }
+  },
+  {
+   "id": "e03",
+   "shot": "CF1",
+   "caption": "少しの[[本音]]を話す人が\n好かれやすい？",
+   "narration": "実は、少しだけ本音を話す人のほうが、好かれやすい、という研究があります。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.27,
+       2.17
+      ]
+     }
+    ],
+    "place": "sento_front"
+   }
+  },
+  {
+   "id": "e04",
+   "shot": "CF6",
+   "caption": "たくさんの研究を\n[[まとめて分析]]",
+   "narration": "たくさんの研究を、まとめて分析した結果です。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.21,
+       2.11
+      ]
+     }
+    ],
+    "place": "gondola"
+   },
+   "stat": {
+    "big": "まとめて分析",
+    "lines": [
+     "自己開示と好意の研究"
+    ]
+   }
+  },
+  {
+   "id": "e05",
+   "shot": "CF7",
+   "caption": "分かったのは\n[[3つ]]の傾向",
+   "narration": "分かったのは、3つの傾向です。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.14,
+       2.04
+      ]
+     }
+    ],
+    "place": "observatory"
+   },
+   "stat": {
+    "big": "3つの傾向",
+    "lines": [
+     "話す人・聞く人・その関係"
+    ]
+   }
+  },
+  {
+   "id": "e06",
+   "shot": "CF4",
+   "caption": "①少し深い話をする人は\n[[好かれやすい]]",
+   "narration": "ひとつ目。少し踏み込んだ話をする人は、好かれやすい。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.07,
+       1.97
+      ]
+     }
+    ],
+    "place": "sushi_belt"
+   }
+  },
+  {
+   "id": "e07",
+   "shot": "CF6",
+   "caption": "②好きな相手ほど\n[[話しやすい]]",
+   "narration": "ふたつ目。人は、好きな相手ほど、自分のことを話しやすい。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.01,
+       1.91
+      ]
+     }
+    ],
+    "place": "ferris_wheel"
+   }
+  },
+  {
+   "id": "e08",
+   "shot": "CF7",
+   "caption": "話してくれる男は\n[[気を許している]]サイン？",
+   "narration": "つまり、自分の話をしてくれる男は、あなたに、気を許しているサインかもしれません。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.94,
+       1.84
+      ]
+     }
+    ],
+    "place": "record_shop"
+   }
+  },
+  {
+   "id": "e09",
+   "shot": "CF4",
+   "caption": "③話した人も\n[[相手を好きに]]なりやすい",
+   "narration": "3つ目。話した人は、聞いてくれた相手を、好きになりやすい。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.88,
+       1.78
+      ]
+     }
+    ],
+    "place": "ginkgo_road"
+   }
+  },
+  {
+   "id": "e10",
+   "shot": "CF6",
+   "caption": "話すから好きになる\n[[好きだから話せる]]",
+   "narration": "話すから、好きになる。好きだから、話せる。この流れが、研究で確認されました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.81,
+       1.71
+      ]
+     }
+    ],
+    "place": "karaoke_hall"
+   }
+  },
+  {
+   "id": "e11",
+   "shot": "CF7",
+   "caption": "次のデートで\n[[ひとつだけ]]本音を",
+   "narration": "だから、次のデートでは、最近ちょっと緊張したこと、をひとつ、話してみましょう。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.75,
+       1.65
+      ]
+     }
+    ],
+    "place": "flower_shop"
+   }
+  },
+  {
+   "id": "e12",
+   "shot": "CF4",
+   "caption": "重い話ではなく\n[[小さな本音]]を少し",
+   "narration": "ポイントは、重い話ではなく、小さな本音を、少しだけ、です。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.68,
+       1.58
+      ]
+     }
+    ],
+    "place": "rooftop_beer"
+   }
+  },
+  {
+   "id": "e13",
+   "shot": "CF6",
+   "caption": "男の[[あるある]]",
+   "narration": "男は、照れくさくて、仕事の話でごまかしがちです。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.62,
+       1.52
+      ],
+      "talk": "L"
+     }
+    ],
+    "place": "shrine_steps"
+   }
+  },
+  {
+   "id": "e14",
+   "shot": "CF1",
+   "caption": "ただし、これは\n[[全体の傾向]]",
+   "narration": "ただし、これは、全体の平均的な傾向です。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.55,
+       1.45
+      ]
+     }
+    ],
+    "place": "planetarium"
+   }
+  },
+  {
+   "id": "e15",
+   "shot": "CF4",
+   "caption": "方法・内容・性別で\n[[強さは変わる]]",
+   "narration": "研究の方法や、話す内容、話す人の性別で、結果の強さは変わります。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.49,
+       1.39
+      ]
+     }
+    ],
+    "place": "harbor_dusk"
+   }
+  },
+  {
+   "id": "e16",
+   "shot": "CF7",
+   "caption": "どんな話でも\n好かれるわけでは[[ない]]",
+   "narration": "どんな話でも好かれる、という意味では、ありません。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.42,
+       1.32
+      ]
+     }
+    ],
+    "place": "boat_pond"
+   }
+  },
+  {
+   "id": "e17",
+   "shot": "CF6",
+   "caption": "あなたの[[小さな本音]]は？",
+   "narration": "あなたが、好きな人に話した、小さな本音は、なんですか？",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.36,
+       1.26
+      ]
+     }
+    ],
+    "place": "dawn_platform"
+   }
+  },
+  {
+   "id": "e18",
+   "shot": "CF7",
+   "caption": "[[コメント]]で教えてね",
+   "narration": "コメントで、教えてくださいね。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.29,
+       1.19
+      ]
+     }
+    ],
+    "place": "wet_alley"
+   }
+  }
+ ]
+}
