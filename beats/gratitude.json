@@ -1,0 +1,329 @@
+{
+ "title": "恋人の「ありがとう」は、伝わってる？",
+ "note": "心理学の研究の紹介です(個人差があります)",
+ "sources": [
+  "Tissera, Visserman, Impett, Muise & Lydon (2023) Understanding the Links Between Perceiving Gratitude and Romantic Relationship Satisfaction Using an Accuracy and Bias Framework. Social Psychological and Personality Science, 14(8), 900-910 (PMC掲載の要旨・本文で確認)"
+ ],
+ "beats": [
+  {
+   "id": "e01",
+   "shot": "CF7",
+   "caption": "彼の[[ありがとう]]、\nどれくらい？",
+   "narration": "雨の日、あなたが、駅まで傘を届けた夜。彼は、どれくらい、感謝していると思いますか？",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.4,
+       2.3
+      ],
+      "hearts": true
+     }
+    ],
+    "place": "station_rain_exit"
+   }
+  },
+  {
+   "id": "e02",
+   "shot": "CF4",
+   "caption": "[[少なめ]]に\n見積もっていない？",
+   "narration": "たぶん、あなたは、少なめに、見積もっています。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.33,
+       2.23
+      ]
+     }
+    ],
+    "place": "bike_parking"
+   }
+  },
+  {
+   "id": "e03",
+   "shot": "CF1",
+   "caption": "恋人の感謝は\n[[低く見られがち]]",
+   "narration": "実は、恋人の感謝の気持ちは、実際より、低く見られがち、という研究があります。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.26,
+       2.16
+      ]
+     }
+    ],
+    "place": "cake_shop"
+   }
+  },
+  {
+   "id": "e04",
+   "shot": "CF6",
+   "caption": "調べたのは\n[[交際中]]の恋人",
+   "narration": "調べたのは、交際中の、恋人どうしです。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.19,
+       2.09
+      ]
+     }
+    ],
+    "place": "zoo_gate"
+   },
+   "stat": {
+    "big": "交際中の恋人",
+    "lines": [
+     "205組と309組を調査"
+    ]
+   }
+  },
+  {
+   "id": "e05",
+   "shot": "CF7",
+   "caption": "相手の感謝を\n[[当ててもらう]]",
+   "narration": "相手が、どれくらい感謝しているか、当ててもらいました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.12,
+       2.02
+      ]
+     }
+    ],
+    "place": "strawberry_house"
+   }
+  },
+  {
+   "id": "e06",
+   "shot": "CF4",
+   "caption": "結果は\n[[実際より少なめ]]",
+   "narration": "結果は、実際よりも、少なく見積もる人が、多かったのです。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.05,
+       1.95
+      ]
+     }
+    ],
+    "place": "bamboo_path"
+   },
+   "stat": {
+    "big": "少なく見積もる",
+    "lines": [
+     "相手の感謝の気持ち"
+    ]
+   }
+  },
+  {
+   "id": "e07",
+   "shot": "CF6",
+   "caption": "伝わってないと感じる人ほど\n[[満足度は低め]]",
+   "narration": "しかも、感謝が伝わっていないと感じる人ほど、関係の満足度は、低めでした。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.98,
+       1.88
+      ]
+     }
+    ],
+    "place": "hotpot_room"
+   }
+  },
+  {
+   "id": "e08",
+   "shot": "CF7",
+   "caption": "男の[[あるある]]",
+   "narration": "男は、ありがとうと思っても、照れて、口に出さないことが、多いと言われます。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.91,
+       1.81
+      ],
+      "talk": "L"
+     }
+    ],
+    "place": "ryokan_room"
+   }
+  },
+  {
+   "id": "e09",
+   "shot": "CF4",
+   "caption": "ありがとうの[[言葉]]も\n少なく見積もると",
+   "narration": "さらに、相手の、ありがとうの言葉を、少なく見積もると、",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.85,
+       1.75
+      ]
+     }
+    ],
+    "place": "castle_moat"
+   }
+  },
+  {
+   "id": "e10",
+   "shot": "CF6",
+   "caption": "言った側の\n[[満足度も低め]]",
+   "narration": "言った側の満足度も、低めでした。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.78,
+       1.68
+      ]
+     }
+    ],
+    "place": "theater_foyer"
+   }
+  },
+  {
+   "id": "e11",
+   "shot": "CF7",
+   "caption": "思うだけだと\n[[届きにくい]]かも",
+   "narration": "つまり、ありがとうは、思っているだけだと、届きにくいのかもしれません。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.71,
+       1.61
+      ]
+     }
+    ],
+    "place": "cat_cafe"
+   }
+  },
+  {
+   "id": "e12",
+   "shot": "CF4",
+   "caption": "次は[[具体的]]に\nひとこと",
+   "narration": "だから、次は、具体的に、ひとこと。傘を届けてくれて、助かった、と伝えてみましょう。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.64,
+       1.54
+      ]
+     }
+    ],
+    "place": "stationery_shop"
+   }
+  },
+  {
+   "id": "e13",
+   "shot": "CF6",
+   "caption": "[[小さなこと]]でも\n声に出す",
+   "narration": "大きなことでなくて、いいです。小さなことを、声に出してみましょう。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.57,
+       1.47
+      ]
+     }
+    ],
+    "place": "overlook_parking"
+   }
+  },
+  {
+   "id": "e14",
+   "shot": "CF1",
+   "caption": "ただし\n[[全体の傾向]]",
+   "narration": "ただし、これは、全体の傾向です。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.5,
+       1.4
+      ]
+     }
+    ],
+    "place": "windmill_field"
+   }
+  },
+  {
+   "id": "e15",
+   "shot": "CF4",
+   "caption": "若い恋人が中心\n[[本人の回答]]",
+   "narration": "対象は、若いカップルが中心で、本人たちの回答です。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.43,
+       1.33
+      ]
+     }
+    ],
+    "place": "kakigori_stall"
+   }
+  },
+  {
+   "id": "e16",
+   "shot": "CF7",
+   "caption": "[[原因]]までは\n断定できない",
+   "narration": "感謝が届くから満足するのか、満足しているから届くのか、までは、分かりません。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.36,
+       1.26
+      ]
+     }
+    ],
+    "place": "tanabata_street"
+   }
+  },
+  {
+   "id": "e17",
+   "shot": "CF6",
+   "caption": "最近の[[ありがとう]]は？",
+   "narration": "あなたが、最近、伝えた、ありがとうは、なんですか？",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.29,
+       1.19
+      ]
+     }
+    ],
+    "place": "card_shop"
+   }
+  },
+  {
+   "id": "e18",
+   "shot": "CF7",
+   "caption": "[[コメント]]で教えてね",
+   "narration": "コメントで、教えてくださいね。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.22,
+       1.12
+      ]
+     }
+    ],
+    "place": "lakeside_dock"
+   }
+  }
+ ]
+}

@@ -48,15 +48,15 @@ export type VideoScript = {
 };
 
 export const script: VideoScript = {
-  "title": "好きな人に、本音を少し話すと？",
+  "title": "恋人の「ありがとう」は、伝わってる？",
   "fps": 30,
-  "durationSec": 79.748,
+  "durationSec": 83.137,
   "pairCount": 10,
   "matchStart": 0.2,
   "matchEnd": 2.6,
-  "note": "心理学の実験の紹介です(個人差があります)",
+  "note": "心理学の研究の紹介です(個人差があります)",
   "sources": [
-    "Collins & Miller (1994) Self-disclosure and liking: a meta-analytic review. Psychological Bulletin, 116(3) (PubMed要旨で確認)"
+    "Tissera, Visserman, Impett, Muise & Lydon (2023) Understanding the Links Between Perceiving Gratitude and Romantic Relationship Satisfaction Using an Accuracy and Bias Framework. Social Psychological and Personality Science, 14(8), 900-910 (PMC掲載の要旨・本文で確認)"
   ],
   "cameraKeys": [
     {
@@ -74,7 +74,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 5.828,
+      "t": 6.86,
       "pos": [
         0,
         2.3,
@@ -88,7 +88,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 5.862,
+      "t": 6.894,
       "pos": [
         0,
         1.9,
@@ -102,7 +102,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 9.575,
+      "t": 10.378,
       "pos": [
         0,
         1.8,
@@ -116,7 +116,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 9.609,
+      "t": 10.412,
       "pos": [
         0,
         3.4,
@@ -130,7 +130,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 15.03,
+      "t": 16.753,
       "pos": [
         0,
         2.8,
@@ -144,7 +144,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 15.064,
+      "t": 16.787,
       "pos": [
         5.5,
         2.2,
@@ -158,7 +158,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 18.103,
+      "t": 20.047,
       "pos": [
         4.2,
         2.0,
@@ -172,7 +172,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 18.137,
+      "t": 20.081,
       "pos": [
         0,
         2.6,
@@ -186,7 +186,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 20.292,
+      "t": 23.718,
       "pos": [
         0,
         2.3,
@@ -200,7 +200,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 20.326,
+      "t": 23.752,
       "pos": [
         0,
         1.9,
@@ -214,7 +214,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 24.185,
+      "t": 28.288,
       "pos": [
         0,
         1.8,
@@ -228,7 +228,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 24.219,
+      "t": 28.322,
       "pos": [
         5.5,
         2.2,
@@ -242,7 +242,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 28.526,
+      "t": 33.903,
       "pos": [
         4.2,
         2.0,
@@ -256,7 +256,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 28.56,
+      "t": 33.937,
       "pos": [
         0,
         2.6,
@@ -270,7 +270,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 34.302,
+      "t": 39.645,
       "pos": [
         0,
         2.3,
@@ -284,7 +284,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 34.336,
+      "t": 39.679,
       "pos": [
         0,
         1.9,
@@ -298,7 +298,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 38.591,
+      "t": 43.8,
       "pos": [
         0,
         1.8,
@@ -312,7 +312,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 38.625,
+      "t": 43.834,
       "pos": [
         5.5,
         2.2,
@@ -326,7 +326,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 44.951,
+      "t": 46.222,
       "pos": [
         4.2,
         2.0,
@@ -340,7 +340,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 44.985,
+      "t": 46.256,
       "pos": [
         0,
         2.6,
@@ -354,7 +354,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 50.782,
+      "t": 51.117,
       "pos": [
         0,
         2.3,
@@ -368,7 +368,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 50.816,
+      "t": 51.151,
       "pos": [
         0,
         1.9,
@@ -382,7 +382,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 55.932,
+      "t": 58.11,
       "pos": [
         0,
         1.8,
@@ -396,7 +396,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 55.966,
+      "t": 58.144,
       "pos": [
         5.5,
         2.2,
@@ -410,7 +410,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 59.619,
+      "t": 62.81,
       "pos": [
         4.2,
         2.0,
@@ -424,7 +424,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 59.653,
+      "t": 62.844,
       "pos": [
         0,
         3.4,
@@ -438,7 +438,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 63.157,
+      "t": 65.666,
       "pos": [
         0,
         2.8,
@@ -452,7 +452,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 63.191,
+      "t": 65.7,
       "pos": [
         0,
         1.9,
@@ -466,7 +466,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 68.926,
+      "t": 69.824,
       "pos": [
         0,
         1.8,
@@ -480,7 +480,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 68.96,
+      "t": 69.858,
       "pos": [
         0,
         2.6,
@@ -494,7 +494,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 72.317,
+      "t": 75.572,
       "pos": [
         0,
         2.3,
@@ -508,7 +508,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 72.351,
+      "t": 75.606,
       "pos": [
         5.5,
         2.2,
@@ -522,7 +522,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 76.659,
+      "t": 80.048,
       "pos": [
         4.2,
         2.0,
@@ -536,7 +536,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 76.693,
+      "t": 80.082,
       "pos": [
         0,
         2.6,
@@ -550,7 +550,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 79.714,
+      "t": 83.103,
       "pos": [
         0,
         2.3,
@@ -568,10 +568,10 @@ export const script: VideoScript = {
     {
       "id": "e01",
       "start": 0.0,
-      "end": 5.862,
-      "caption": "初めて二人で行った夜\n[[自分の話]]、どこまで？",
-      "narration": "初めて二人で、ごはんに行った夜。あなたは、自分の話を、どこまでしますか？",
-      "audioSec": 5.782,
+      "end": 6.894,
+      "caption": "彼の[[ありがとう]]、\nどれくらい？",
+      "narration": "雨の日、あなたが、駅まで傘を届けた夜。彼は、どれくらい、感謝していると思いますか？",
+      "audioSec": 6.814,
       "cafe": {
         "pairs": [
           {
@@ -582,16 +582,16 @@ export const script: VideoScript = {
             "hearts": true
           }
         ],
-        "place": "yatai"
+        "place": "station_rain_exit"
       }
     },
     {
       "id": "e02",
-      "start": 5.862,
-      "end": 9.609,
-      "caption": "[[天気]]や[[仕事]]の話だけ？",
-      "narration": "天気や、仕事の話だけで、終わっていませんか？",
-      "audioSec": 3.706,
+      "start": 6.894,
+      "end": 10.412,
+      "caption": "[[少なめ]]に\n見積もっていない？",
+      "narration": "たぶん、あなたは、少なめに、見積もっています。",
+      "audioSec": 3.478,
       "cafe": {
         "pairs": [
           {
@@ -601,295 +601,276 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "used_books"
+        "place": "bike_parking"
       }
     },
     {
       "id": "e03",
-      "start": 9.609,
-      "end": 15.064,
-      "caption": "少しの[[本音]]を話す人が\n好かれやすい？",
-      "narration": "実は、少しだけ本音を話す人のほうが、好かれやすい、という研究があります。",
-      "audioSec": 5.415,
+      "start": 10.412,
+      "end": 16.787,
+      "caption": "恋人の感謝は\n[[低く見られがち]]",
+      "narration": "実は、恋人の感謝の気持ちは、実際より、低く見られがち、という研究があります。",
+      "audioSec": 6.335,
       "cafe": {
         "pairs": [
           {
             "gap": [
-              2.27,
-              2.17
+              2.26,
+              2.16
             ]
           }
         ],
-        "place": "sento_front"
+        "place": "cake_shop"
       }
     },
     {
       "id": "e04",
-      "start": 15.064,
-      "end": 18.137,
-      "caption": "たくさんの研究を\n[[まとめて分析]]",
-      "narration": "たくさんの研究を、まとめて分析した結果です。",
-      "audioSec": 3.033,
+      "start": 16.787,
+      "end": 20.081,
+      "caption": "調べたのは\n[[交際中]]の恋人",
+      "narration": "調べたのは、交際中の、恋人どうしです。",
+      "audioSec": 3.254,
       "cafe": {
         "pairs": [
           {
             "gap": [
-              2.21,
-              2.11
+              2.19,
+              2.09
             ]
           }
         ],
-        "place": "gondola"
+        "place": "zoo_gate"
       },
       "stat": {
-        "big": "まとめて分析",
+        "big": "交際中の恋人",
         "lines": [
-          "自己開示と好意の研究"
+          "205組と309組を調査"
         ]
       }
     },
     {
       "id": "e05",
-      "start": 18.137,
-      "end": 20.326,
-      "caption": "分かったのは\n[[3つ]]の傾向",
-      "narration": "分かったのは、3つの傾向です。",
-      "audioSec": 2.149,
+      "start": 20.081,
+      "end": 23.752,
+      "caption": "相手の感謝を\n[[当ててもらう]]",
+      "narration": "相手が、どれくらい感謝しているか、当ててもらいました。",
+      "audioSec": 3.631,
       "cafe": {
         "pairs": [
           {
             "gap": [
-              2.14,
-              2.04
+              2.12,
+              2.02
             ]
           }
         ],
-        "place": "observatory"
-      },
-      "stat": {
-        "big": "3つの傾向",
-        "lines": [
-          "話す人・聞く人・その関係"
-        ]
+        "place": "strawberry_house"
       }
     },
     {
       "id": "e06",
-      "start": 20.326,
-      "end": 24.219,
-      "caption": "①少し深い話をする人は\n[[好かれやすい]]",
-      "narration": "ひとつ目。少し踏み込んだ話をする人は、好かれやすい。",
-      "audioSec": 3.853,
+      "start": 23.752,
+      "end": 28.322,
+      "caption": "結果は\n[[実際より少なめ]]",
+      "narration": "結果は、実際よりも、少なく見積もる人が、多かったのです。",
+      "audioSec": 4.53,
       "cafe": {
         "pairs": [
           {
             "gap": [
-              2.07,
-              1.97
+              2.05,
+              1.95
             ]
           }
         ],
-        "place": "sushi_belt"
+        "place": "bamboo_path"
+      },
+      "stat": {
+        "big": "少なく見積もる",
+        "lines": [
+          "相手の感謝の気持ち"
+        ]
       }
     },
     {
       "id": "e07",
-      "start": 24.219,
-      "end": 28.56,
-      "caption": "②好きな相手ほど\n[[話しやすい]]",
-      "narration": "ふたつ目。人は、好きな相手ほど、自分のことを話しやすい。",
-      "audioSec": 4.301,
+      "start": 28.322,
+      "end": 33.937,
+      "caption": "伝わってないと感じる人ほど\n[[満足度は低め]]",
+      "narration": "しかも、感謝が伝わっていないと感じる人ほど、関係の満足度は、低めでした。",
+      "audioSec": 5.575,
       "cafe": {
         "pairs": [
           {
             "gap": [
-              2.01,
-              1.91
+              1.98,
+              1.88
             ]
           }
         ],
-        "place": "ferris_wheel"
+        "place": "hotpot_room"
       }
     },
     {
       "id": "e08",
-      "start": 28.56,
-      "end": 34.336,
-      "caption": "話してくれる男は\n[[気を許している]]サイン？",
-      "narration": "つまり、自分の話をしてくれる男は、あなたに、気を許しているサインかもしれません。",
-      "audioSec": 5.736,
-      "cafe": {
-        "pairs": [
-          {
-            "gap": [
-              1.94,
-              1.84
-            ]
-          }
-        ],
-        "place": "record_shop"
-      }
-    },
-    {
-      "id": "e09",
-      "start": 34.336,
-      "end": 38.625,
-      "caption": "③話した人も\n[[相手を好きに]]なりやすい",
-      "narration": "3つ目。話した人は、聞いてくれた相手を、好きになりやすい。",
-      "audioSec": 4.249,
-      "cafe": {
-        "pairs": [
-          {
-            "gap": [
-              1.88,
-              1.78
-            ]
-          }
-        ],
-        "place": "ginkgo_road"
-      }
-    },
-    {
-      "id": "e10",
-      "start": 38.625,
-      "end": 44.985,
-      "caption": "話すから好きになる\n[[好きだから話せる]]",
-      "narration": "話すから、好きになる。好きだから、話せる。この流れが、研究で確認されました。",
-      "audioSec": 6.32,
-      "cafe": {
-        "pairs": [
-          {
-            "gap": [
-              1.81,
-              1.71
-            ]
-          }
-        ],
-        "place": "karaoke_hall"
-      }
-    },
-    {
-      "id": "e11",
-      "start": 44.985,
-      "end": 50.816,
-      "caption": "次のデートで\n[[ひとつだけ]]本音を",
-      "narration": "だから、次のデートでは、最近ちょっと緊張したこと、をひとつ、話してみましょう。",
-      "audioSec": 5.792,
-      "cafe": {
-        "pairs": [
-          {
-            "gap": [
-              1.75,
-              1.65
-            ]
-          }
-        ],
-        "place": "flower_shop"
-      }
-    },
-    {
-      "id": "e12",
-      "start": 50.816,
-      "end": 55.966,
-      "caption": "重い話ではなく\n[[小さな本音]]を少し",
-      "narration": "ポイントは、重い話ではなく、小さな本音を、少しだけ、です。",
-      "audioSec": 5.11,
-      "cafe": {
-        "pairs": [
-          {
-            "gap": [
-              1.68,
-              1.58
-            ]
-          }
-        ],
-        "place": "rooftop_beer"
-      }
-    },
-    {
-      "id": "e13",
-      "start": 55.966,
-      "end": 59.653,
+      "start": 33.937,
+      "end": 39.679,
       "caption": "男の[[あるある]]",
-      "narration": "男は、照れくさくて、仕事の話でごまかしがちです。",
-      "audioSec": 3.646,
+      "narration": "男は、ありがとうと思っても、照れて、口に出さないことが、多いと言われます。",
+      "audioSec": 5.702,
       "cafe": {
         "pairs": [
           {
             "gap": [
-              1.62,
-              1.52
+              1.91,
+              1.81
             ],
             "talk": "L"
           }
         ],
-        "place": "shrine_steps"
+        "place": "ryokan_room"
+      }
+    },
+    {
+      "id": "e09",
+      "start": 39.679,
+      "end": 43.834,
+      "caption": "ありがとうの[[言葉]]も\n少なく見積もると",
+      "narration": "さらに、相手の、ありがとうの言葉を、少なく見積もると、",
+      "audioSec": 4.115,
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.85,
+              1.75
+            ]
+          }
+        ],
+        "place": "castle_moat"
+      }
+    },
+    {
+      "id": "e10",
+      "start": 43.834,
+      "end": 46.256,
+      "caption": "言った側の\n[[満足度も低め]]",
+      "narration": "言った側の満足度も、低めでした。",
+      "audioSec": 2.382,
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.78,
+              1.68
+            ]
+          }
+        ],
+        "place": "theater_foyer"
+      }
+    },
+    {
+      "id": "e11",
+      "start": 46.256,
+      "end": 51.151,
+      "caption": "思うだけだと\n[[届きにくい]]かも",
+      "narration": "つまり、ありがとうは、思っているだけだと、届きにくいのかもしれません。",
+      "audioSec": 4.854,
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.71,
+              1.61
+            ]
+          }
+        ],
+        "place": "cat_cafe"
+      }
+    },
+    {
+      "id": "e12",
+      "start": 51.151,
+      "end": 58.144,
+      "caption": "次は[[具体的]]に\nひとこと",
+      "narration": "だから、次は、具体的に、ひとこと。傘を届けてくれて、助かった、と伝えてみましょう。",
+      "audioSec": 6.954,
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.64,
+              1.54
+            ]
+          }
+        ],
+        "place": "stationery_shop"
+      }
+    },
+    {
+      "id": "e13",
+      "start": 58.144,
+      "end": 62.844,
+      "caption": "[[小さなこと]]でも\n声に出す",
+      "narration": "大きなことでなくて、いいです。小さなことを、声に出してみましょう。",
+      "audioSec": 4.66,
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.57,
+              1.47
+            ]
+          }
+        ],
+        "place": "overlook_parking"
       }
     },
     {
       "id": "e14",
-      "start": 59.653,
-      "end": 63.191,
-      "caption": "ただし、これは\n[[全体の傾向]]",
-      "narration": "ただし、これは、全体の平均的な傾向です。",
-      "audioSec": 3.498,
+      "start": 62.844,
+      "end": 65.7,
+      "caption": "ただし\n[[全体の傾向]]",
+      "narration": "ただし、これは、全体の傾向です。",
+      "audioSec": 2.816,
       "cafe": {
         "pairs": [
           {
             "gap": [
-              1.55,
-              1.45
+              1.5,
+              1.4
             ]
           }
         ],
-        "place": "planetarium"
+        "place": "windmill_field"
       }
     },
     {
       "id": "e15",
-      "start": 63.191,
-      "end": 68.96,
-      "caption": "方法・内容・性別で\n[[強さは変わる]]",
-      "narration": "研究の方法や、話す内容、話す人の性別で、結果の強さは変わります。",
-      "audioSec": 5.73,
+      "start": 65.7,
+      "end": 69.858,
+      "caption": "若い恋人が中心\n[[本人の回答]]",
+      "narration": "対象は、若いカップルが中心で、本人たちの回答です。",
+      "audioSec": 4.118,
       "cafe": {
         "pairs": [
           {
             "gap": [
-              1.49,
-              1.39
+              1.43,
+              1.33
             ]
           }
         ],
-        "place": "harbor_dusk"
+        "place": "kakigori_stall"
       }
     },
     {
       "id": "e16",
-      "start": 68.96,
-      "end": 72.351,
-      "caption": "どんな話でも\n好かれるわけでは[[ない]]",
-      "narration": "どんな話でも好かれる、という意味では、ありません。",
-      "audioSec": 3.35,
-      "cafe": {
-        "pairs": [
-          {
-            "gap": [
-              1.42,
-              1.32
-            ]
-          }
-        ],
-        "place": "boat_pond"
-      }
-    },
-    {
-      "id": "e17",
-      "start": 72.351,
-      "end": 76.693,
-      "caption": "あなたの[[小さな本音]]は？",
-      "narration": "あなたが、好きな人に話した、小さな本音は、なんですか？",
-      "audioSec": 4.303,
+      "start": 69.858,
+      "end": 75.606,
+      "caption": "[[原因]]までは\n断定できない",
+      "narration": "感謝が届くから満足するのか、満足しているから届くのか、までは、分かりません。",
+      "audioSec": 5.708,
       "cafe": {
         "pairs": [
           {
@@ -899,16 +880,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "dawn_platform"
+        "place": "tanabata_street"
       }
     },
     {
-      "id": "e18",
-      "start": 76.693,
-      "end": 79.748,
-      "caption": "[[コメント]]で教えてね",
-      "narration": "コメントで、教えてくださいね。",
-      "audioSec": 2.114,
+      "id": "e17",
+      "start": 75.606,
+      "end": 80.082,
+      "caption": "最近の[[ありがとう]]は？",
+      "narration": "あなたが、最近、伝えた、ありがとうは、なんですか？",
+      "audioSec": 4.436,
       "cafe": {
         "pairs": [
           {
@@ -918,7 +899,26 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "wet_alley"
+        "place": "card_shop"
+      }
+    },
+    {
+      "id": "e18",
+      "start": 80.082,
+      "end": 83.137,
+      "caption": "[[コメント]]で教えてね",
+      "narration": "コメントで、教えてくださいね。",
+      "audioSec": 2.114,
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.22,
+              1.12
+            ]
+          }
+        ],
+        "place": "lakeside_dock"
       }
     }
   ]
