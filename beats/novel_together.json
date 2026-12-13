@@ -1,0 +1,329 @@
+{
+ "title": "二人で新しいことをすると、どうなる？",
+ "note": "心理学の研究の紹介です(個人差があります)",
+ "sources": [
+  "Aron, Norman, Aron, McKenna & Heyman (2000) Couples' shared participation in novel and arousing activities and experienced relationship quality. Journal of Personality and Social Psychology, 78(2), 273-284 (PubMed要旨・本文で確認)"
+ ],
+ "beats": [
+  {
+   "id": "e01",
+   "shot": "CF7",
+   "caption": "デートが\n[[いつも同じ]]店？",
+   "narration": "付き合って、しばらく。デートが、いつも同じお店に、なっていませんか？",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.4,
+       2.3
+      ],
+      "hearts": true
+     }
+    ],
+    "place": "familiar_ramen"
+   }
+  },
+  {
+   "id": "e02",
+   "shot": "CF4",
+   "caption": "実は\n[[新しいこと]]が効く？",
+   "narration": "実は、二人で、新しいことをすると、関係の満足度が、上がりやすい、という研究があります。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.33,
+       2.23
+      ]
+     }
+    ],
+    "place": "climbing_gym"
+   }
+  },
+  {
+   "id": "e03",
+   "shot": "CF1",
+   "caption": "まずは\n[[アンケート]]",
+   "narration": "まずは、パートナーがいる人への、アンケートです。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.26,
+       2.16
+      ]
+     }
+    ],
+    "place": "street_survey"
+   },
+   "stat": {
+    "big": "アンケート",
+    "lines": [
+     "パートナーがいる人が対象"
+    ]
+   }
+  },
+  {
+   "id": "e04",
+   "shot": "CF6",
+   "caption": "二人の活動が\n[[ワクワク]]するほど",
+   "narration": "二人でする活動が、ワクワクするほど、",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.19,
+       2.09
+      ]
+     }
+    ],
+    "place": "bowling_alley"
+   }
+  },
+  {
+   "id": "e05",
+   "shot": "CF7",
+   "caption": "関係の\n[[満足度]]が高め",
+   "narration": "関係の満足度は、高めでした。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.12,
+       2.02
+      ]
+     }
+    ],
+    "place": "market_alley"
+   }
+  },
+  {
+   "id": "e06",
+   "shot": "CF4",
+   "caption": "[[退屈]]さが\n少ないことも関係",
+   "narration": "ワクワクが多いと、退屈さが少なく、それも、関係していました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.05,
+       1.95
+      ]
+     }
+    ],
+    "place": "cooking_class"
+   }
+  },
+  {
+   "id": "e07",
+   "shot": "CF6",
+   "caption": "次は[[実験]]",
+   "narration": "次は、実験です。交際中の二人を、くじ引きで、二つに分けました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.97,
+       1.87
+      ]
+     }
+    ],
+    "place": "gym_hall"
+   },
+   "stat": {
+    "big": "くじ引きで分ける",
+    "lines": [
+     "交際中の二人が対象"
+    ]
+   }
+  },
+  {
+   "id": "e08",
+   "shot": "CF7",
+   "caption": "[[手足をつないで]]\nマットの上を進む",
+   "narration": "一方は、手足をつないで、マットの上を、一緒に進む、ちょっと変わったゲーム。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.9,
+       1.8
+      ]
+     }
+    ],
+    "place": "mat_course"
+   }
+  },
+  {
+   "id": "e09",
+   "shot": "CF4",
+   "caption": "もう一方は\n[[ボール]]を転がす",
+   "narration": "もう一方は、ボールを、ゆっくり転がし合う、ふつうの作業です。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.83,
+       1.73
+      ]
+     }
+    ],
+    "place": "lab_room"
+   }
+  },
+  {
+   "id": "e10",
+   "shot": "CF6",
+   "caption": "終わったあと\n[[満足度]]を比べる",
+   "narration": "終わったあとに、二人の関係の満足度を、比べました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.76,
+       1.66
+      ]
+     }
+    ],
+    "place": "picnic_lawn"
+   }
+  },
+  {
+   "id": "e11",
+   "shot": "CF7",
+   "caption": "変わったゲームの\n二人が[[上がった]]",
+   "narration": "すると、変わったゲームをした二人のほうが、満足度の上がり方が、大きかったのです。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.69,
+       1.59
+      ]
+     }
+    ],
+    "place": "sunrise_hill"
+   }
+  },
+  {
+   "id": "e12",
+   "shot": "CF4",
+   "caption": "男の[[あるある]]",
+   "narration": "男は、いつもの店のほうが、安心して、選びがちと言われます。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.62,
+       1.52
+      ],
+      "talk": "L"
+     }
+    ],
+    "place": "izakaya_counter"
+   }
+  },
+  {
+   "id": "e13",
+   "shot": "CF6",
+   "caption": "次の休みは\n[[初めて]]をひとつ",
+   "narration": "だから、次の休みは、初めてを、ひとつ。行ったことのない道を、二人で、歩いてみましょう。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.55,
+       1.45
+      ]
+     }
+    ],
+    "place": "hiking_trail"
+   }
+  },
+  {
+   "id": "e14",
+   "shot": "CF1",
+   "caption": "ただし\n[[全体の傾向]]",
+   "narration": "ただし、これは、全体の傾向です。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.48,
+       1.38
+      ]
+     }
+    ],
+    "place": "planetarium"
+   }
+  },
+  {
+   "id": "e15",
+   "shot": "CF4",
+   "caption": "実験は[[少人数]]\nアメリカが対象",
+   "narration": "実験は、少ない人数で、アメリカの、大学生が中心でした。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.41,
+       1.31
+      ]
+     }
+    ],
+    "place": "campus_lawn"
+   }
+  },
+  {
+   "id": "e16",
+   "shot": "CF7",
+   "caption": "アンケートは\n[[原因]]まで不明",
+   "narration": "アンケートは、ワクワクするから満足するのか、満足しているからワクワクするのか、までは、分かりません。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.34,
+       1.24
+      ]
+     }
+    ],
+    "place": "boat_pond"
+   }
+  },
+  {
+   "id": "e17",
+   "shot": "CF6",
+   "caption": "二人で[[やってみたい]]\nことは？",
+   "narration": "あなたが、二人で、やってみたいことは、なんですか？",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.27,
+       1.17
+      ]
+     }
+    ],
+    "place": "wish_board_cafe"
+   }
+  },
+  {
+   "id": "e18",
+   "shot": "CF7",
+   "caption": "[[コメント]]で教えてね",
+   "narration": "コメントで、教えてくださいね。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.19,
+       1.09
+      ]
+     }
+    ],
+    "place": "ferris_plaza"
+   }
+  }
+ ]
+}
