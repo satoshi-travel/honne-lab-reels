@@ -48,15 +48,15 @@ export type VideoScript = {
 };
 
 export const script: VideoScript = {
-  "title": "二人で新しいことをすると、どうなる？",
+  "title": "手をつなぐと、痛みはやわらぐ？",
   "fps": 30,
-  "durationSec": 84.865,
+  "durationSec": 78.265,
   "pairCount": 10,
   "matchStart": 0.2,
   "matchEnd": 2.6,
   "note": "心理学の研究の紹介です(個人差があります)",
   "sources": [
-    "Aron, Norman, Aron, McKenna & Heyman (2000) Couples' shared participation in novel and arousing activities and experienced relationship quality. Journal of Personality and Social Psychology, 78(2), 273-284 (PubMed要旨・本文で確認)"
+    "Goldstein, Weissman-Fogel, Dumas & Shamay-Tsoory (2018) Brain-to-brain coupling during handholding is associated with pain reduction. PNAS, 115(11), E2528-E2537 (PMC掲載の要旨・本文で確認)"
   ],
   "cameraKeys": [
     {
@@ -74,7 +74,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 5.366,
+      "t": 6.124,
       "pos": [
         0,
         2.3,
@@ -88,7 +88,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 5.4,
+      "t": 6.158,
       "pos": [
         0,
         1.9,
@@ -102,7 +102,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 12.549,
+      "t": 12.146,
       "pos": [
         0,
         1.8,
@@ -116,7 +116,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 12.583,
+      "t": 12.18,
       "pos": [
         0,
         3.4,
@@ -130,7 +130,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 15.803,
+      "t": 15.751,
       "pos": [
         0,
         2.8,
@@ -144,7 +144,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 15.837,
+      "t": 15.785,
       "pos": [
         5.5,
         2.2,
@@ -158,7 +158,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 18.304,
+      "t": 20.377,
       "pos": [
         4.2,
         2.0,
@@ -172,7 +172,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 18.338,
+      "t": 20.411,
       "pos": [
         0,
         2.6,
@@ -186,7 +186,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 20.625,
+      "t": 22.195,
       "pos": [
         0,
         2.3,
@@ -200,7 +200,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 20.659,
+      "t": 22.229,
       "pos": [
         0,
         1.9,
@@ -214,7 +214,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 25.439,
+      "t": 24.288,
       "pos": [
         0,
         1.8,
@@ -228,7 +228,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 25.473,
+      "t": 24.322,
       "pos": [
         5.5,
         2.2,
@@ -242,7 +242,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 31.053,
+      "t": 32.939,
       "pos": [
         4.2,
         2.0,
@@ -256,7 +256,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 31.087,
+      "t": 32.973,
       "pos": [
         0,
         2.6,
@@ -270,7 +270,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 37.059,
+      "t": 36.081,
       "pos": [
         0,
         2.3,
@@ -284,7 +284,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 37.093,
+      "t": 36.115,
       "pos": [
         0,
         1.9,
@@ -298,7 +298,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 41.64,
+      "t": 41.051,
       "pos": [
         0,
         1.8,
@@ -312,7 +312,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 41.674,
+      "t": 41.085,
       "pos": [
         5.5,
         2.2,
@@ -326,7 +326,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 45.594,
+      "t": 45.682,
       "pos": [
         4.2,
         2.0,
@@ -340,7 +340,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 45.628,
+      "t": 45.716,
       "pos": [
         0,
         2.6,
@@ -354,7 +354,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 51.294,
+      "t": 51.112,
       "pos": [
         0,
         2.3,
@@ -368,7 +368,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 51.328,
+      "t": 51.146,
       "pos": [
         0,
         1.9,
@@ -382,7 +382,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 55.875,
+      "t": 55.161,
       "pos": [
         0,
         1.8,
@@ -396,35 +396,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 55.909,
-      "pos": [
-        5.5,
-        2.2,
-        9.5
-      ],
-      "look": [
-        0,
-        1.1,
-        0
-      ],
-      "fov": 46
-    },
-    {
-      "t": 62.924,
-      "pos": [
-        4.2,
-        2.0,
-        8.2
-      ],
-      "look": [
-        0,
-        1.1,
-        0
-      ],
-      "fov": 44
-    },
-    {
-      "t": 62.958,
+      "t": 55.195,
       "pos": [
         0,
         3.4,
@@ -438,7 +410,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 65.78,
+      "t": 58.017,
       "pos": [
         0,
         2.8,
@@ -452,63 +424,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 65.814,
-      "pos": [
-        0,
-        1.9,
-        8.4
-      ],
-      "look": [
-        0,
-        1.25,
-        0
-      ],
-      "fov": 42
-    },
-    {
-      "t": 70.823,
-      "pos": [
-        0,
-        1.8,
-        7.2
-      ],
-      "look": [
-        0,
-        1.25,
-        0
-      ],
-      "fov": 42
-    },
-    {
-      "t": 70.857,
-      "pos": [
-        0,
-        2.6,
-        11
-      ],
-      "look": [
-        0,
-        1.1,
-        0
-      ],
-      "fov": 46
-    },
-    {
-      "t": 77.869,
-      "pos": [
-        0,
-        2.3,
-        9.5
-      ],
-      "look": [
-        0,
-        1.1,
-        0
-      ],
-      "fov": 46
-    },
-    {
-      "t": 77.903,
+      "t": 58.051,
       "pos": [
         5.5,
         2.2,
@@ -522,7 +438,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 81.777,
+      "t": 63.431,
       "pos": [
         4.2,
         2.0,
@@ -536,7 +452,35 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 81.811,
+      "t": 63.465,
+      "pos": [
+        0,
+        1.9,
+        8.4
+      ],
+      "look": [
+        0,
+        1.25,
+        0
+      ],
+      "fov": 42
+    },
+    {
+      "t": 65.616,
+      "pos": [
+        0,
+        1.8,
+        7.2
+      ],
+      "look": [
+        0,
+        1.25,
+        0
+      ],
+      "fov": 42
+    },
+    {
+      "t": 65.65,
       "pos": [
         0,
         2.6,
@@ -550,7 +494,63 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 84.831,
+      "t": 71.772,
+      "pos": [
+        0,
+        2.3,
+        9.5
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "t": 71.806,
+      "pos": [
+        5.5,
+        2.2,
+        9.5
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "t": 75.177,
+      "pos": [
+        4.2,
+        2.0,
+        8.2
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 44
+    },
+    {
+      "t": 75.211,
+      "pos": [
+        0,
+        2.6,
+        11
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "t": 78.231,
       "pos": [
         0,
         2.3,
@@ -568,10 +568,10 @@ export const script: VideoScript = {
     {
       "id": "e01",
       "start": 0.0,
-      "end": 5.4,
-      "caption": "デートが\n[[いつも同じ]]店？",
-      "narration": "付き合って、しばらく。デートが、いつも同じお店に、なっていませんか？",
-      "audioSec": 5.32,
+      "end": 6.158,
+      "caption": "体調がつらい夜\n[[手を握られたら]]？",
+      "narration": "体調がつらい夜、彼に、そっと手を握られたら。痛みって、やわらぐと思いますか？",
+      "audioSec": 6.078,
       "cafe": {
         "pairs": [
           {
@@ -582,16 +582,16 @@ export const script: VideoScript = {
             "hearts": true
           }
         ],
-        "place": "familiar_ramen"
+        "place": "sofa_evening"
       }
     },
     {
       "id": "e02",
-      "start": 5.4,
-      "end": 12.583,
-      "caption": "実は\n[[新しいこと]]が効く？",
-      "narration": "実は、二人で、新しいことをすると、関係の満足度が、上がりやすい、という研究があります。",
-      "audioSec": 7.144,
+      "start": 6.158,
+      "end": 12.18,
+      "caption": "実は\n[[やわらぎやすい]]？",
+      "narration": "実は、手をつなぐだけで、痛みの感じ方が、やわらぎやすい、という研究があります。",
+      "audioSec": 5.981,
       "cafe": {
         "pairs": [
           {
@@ -601,16 +601,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "climbing_gym"
+        "place": "dental_waiting"
       }
     },
     {
       "id": "e03",
-      "start": 12.583,
-      "end": 15.837,
-      "caption": "まずは\n[[アンケート]]",
-      "narration": "まずは、パートナーがいる人への、アンケートです。",
-      "audioSec": 3.213,
+      "start": 12.18,
+      "end": 15.785,
+      "caption": "対象は\n[[交際中の二人]]",
+      "narration": "調べたのは、交際中の、20組のカップルです。",
+      "audioSec": 3.566,
       "cafe": {
         "pairs": [
           {
@@ -620,22 +620,22 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "street_survey"
+        "place": "lab_corridor"
       },
       "stat": {
-        "big": "アンケート",
+        "big": "20組",
         "lines": [
-          "パートナーがいる人が対象"
+          "交際中のカップルが対象"
         ]
       }
     },
     {
       "id": "e04",
-      "start": 15.837,
-      "end": 18.338,
-      "caption": "二人の活動が\n[[ワクワク]]するほど",
-      "narration": "二人でする活動が、ワクワクするほど、",
-      "audioSec": 2.461,
+      "start": 15.785,
+      "end": 20.411,
+      "caption": "彼女の腕に\n[[熱い刺激]]",
+      "narration": "彼女の腕に、少し熱い、痛みを感じる刺激を、あてました。",
+      "audioSec": 4.586,
       "cafe": {
         "pairs": [
           {
@@ -645,16 +645,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "bowling_alley"
+        "place": "heat_lab"
       }
     },
     {
       "id": "e05",
-      "start": 18.338,
-      "end": 20.659,
-      "caption": "関係の\n[[満足度]]が高め",
-      "narration": "関係の満足度は、高めでした。",
-      "audioSec": 2.281,
+      "start": 20.411,
+      "end": 22.229,
+      "caption": "彼が\n[[となりに座る]]だけ",
+      "narration": "彼がとなりに座るだけの時と、",
+      "audioSec": 1.778,
       "cafe": {
         "pairs": [
           {
@@ -664,35 +664,35 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "market_alley"
+        "place": "hospital_garden"
       }
     },
     {
       "id": "e06",
-      "start": 20.659,
-      "end": 25.473,
-      "caption": "[[退屈]]さが\n少ないことも関係",
-      "narration": "ワクワクが多いと、退屈さが少なく、それも、関係していました。",
-      "audioSec": 4.774,
+      "start": 22.229,
+      "end": 24.322,
+      "caption": "[[手をつなぐ]]時を\n比べる",
+      "narration": "手をつなぐ時を、比べました。",
+      "audioSec": 2.053,
       "cafe": {
         "pairs": [
           {
             "gap": [
-              2.05,
-              1.95
+              2.04,
+              1.94
             ]
           }
         ],
-        "place": "cooking_class"
+        "place": "riverbank_dusk"
       }
     },
     {
       "id": "e07",
-      "start": 25.473,
-      "end": 31.087,
-      "caption": "次は[[実験]]",
-      "narration": "次は、実験です。交際中の二人を、くじ引きで、二つに分けました。",
-      "audioSec": 5.574,
+      "start": 24.322,
+      "end": 32.973,
+      "caption": "痛みの点数\n[[約52→約38→約25]]",
+      "narration": "痛みの点数は、ひとりだと、約52。となりに座ると、約38。手をつなぐと、約25でした。",
+      "audioSec": 8.611,
       "cafe": {
         "pairs": [
           {
@@ -702,22 +702,23 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "gym_hall"
+        "place": "reception_desk"
       },
       "stat": {
-        "big": "くじ引きで分ける",
+        "big": "52 → 38 → 25",
         "lines": [
-          "交際中の二人が対象"
+          "痛みの点数(0〜100・おおよそ)",
+          "ひとり → となり → 手をつなぐ"
         ]
       }
     },
     {
       "id": "e08",
-      "start": 31.087,
-      "end": 37.093,
-      "caption": "[[手足をつないで]]\nマットの上を進む",
-      "narration": "一方は、手足をつないで、マットの上を、一緒に進む、ちょっと変わったゲーム。",
-      "audioSec": 5.966,
+      "start": 32.973,
+      "end": 36.115,
+      "caption": "手をつなぐ時が\n[[いちばん低い]]",
+      "narration": "手をつないだ時が、いちばん、低かったのです。",
+      "audioSec": 3.101,
       "cafe": {
         "pairs": [
           {
@@ -727,16 +728,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "mat_course"
+        "place": "pharmacy_front"
       }
     },
     {
       "id": "e09",
-      "start": 37.093,
-      "end": 41.674,
-      "caption": "もう一方は\n[[ボール]]を転がす",
-      "narration": "もう一方は、ボールを、ゆっくり転がし合う、ふつうの作業です。",
-      "audioSec": 4.541,
+      "start": 36.115,
+      "end": 41.085,
+      "caption": "二人の脳の動きが\n[[そろいやすい]]",
+      "narration": "さらに、手をつなぐと、二人の脳の動きが、そろいやすくなっていました。",
+      "audioSec": 4.931,
       "cafe": {
         "pairs": [
           {
@@ -746,16 +747,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "lab_room"
+        "place": "twin_lights_street"
       }
     },
     {
       "id": "e10",
-      "start": 41.674,
-      "end": 45.628,
-      "caption": "終わったあと\n[[満足度]]を比べる",
-      "narration": "終わったあとに、二人の関係の満足度を、比べました。",
-      "audioSec": 3.913,
+      "start": 41.085,
+      "end": 45.716,
+      "caption": "そろうほど\n痛みが[[やわらぐ傾向]]",
+      "narration": "そのそろい方が大きい人ほど、痛みがやわらぐ、傾向も見られました。",
+      "audioSec": 4.59,
       "cafe": {
         "pairs": [
           {
@@ -765,55 +766,55 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "picnic_lawn"
+        "place": "rainy_bus_stop"
       }
     },
     {
       "id": "e11",
-      "start": 45.628,
-      "end": 51.328,
-      "caption": "変わったゲームの\n二人が[[上がった]]",
-      "narration": "すると、変わったゲームをした二人のほうが、満足度の上がり方が、大きかったのです。",
-      "audioSec": 5.66,
+      "start": 45.716,
+      "end": 51.146,
+      "caption": "男の[[あるある]]",
+      "narration": "男は、つらそうな彼女に、何と言えばいいか迷って、黙りがちと言われます。",
+      "audioSec": 5.391,
       "cafe": {
         "pairs": [
           {
             "gap": [
               1.69,
               1.59
-            ]
+            ],
+            "talk": "L"
           }
         ],
-        "place": "sunrise_hill"
+        "place": "night_kitchen"
       }
     },
     {
       "id": "e12",
-      "start": 51.328,
-      "end": 55.909,
-      "caption": "男の[[あるある]]",
-      "narration": "男は、いつもの店のほうが、安心して、選びがちと言われます。",
-      "audioSec": 4.54,
+      "start": 51.146,
+      "end": 55.195,
+      "caption": "言葉の前に\n[[そっと手を重ねる]]",
+      "narration": "だから、言葉の前に、そっと、手を重ねてみましょう。",
+      "audioSec": 4.009,
       "cafe": {
         "pairs": [
           {
             "gap": [
               1.62,
               1.52
-            ],
-            "talk": "L"
+            ]
           }
         ],
-        "place": "izakaya_counter"
+        "place": "conbini_night"
       }
     },
     {
       "id": "e13",
-      "start": 55.909,
-      "end": 62.958,
-      "caption": "次の休みは\n[[初めて]]をひとつ",
-      "narration": "だから、次の休みは、初めてを、ひとつ。行ったことのない道を、二人で、歩いてみましょう。",
-      "audioSec": 7.01,
+      "start": 55.195,
+      "end": 58.051,
+      "caption": "ただし\n[[全体の傾向]]",
+      "narration": "ただし、これは、全体の傾向です。",
+      "audioSec": 2.816,
       "cafe": {
         "pairs": [
           {
@@ -823,89 +824,89 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "hiking_trail"
+        "place": "bedside_room"
       }
     },
     {
       "id": "e14",
-      "start": 62.958,
-      "end": 65.814,
-      "caption": "ただし\n[[全体の傾向]]",
-      "narration": "ただし、これは、全体の傾向です。",
-      "audioSec": 2.816,
+      "start": 58.051,
+      "end": 63.465,
+      "caption": "対象は[[20代〜30代前半]]\n痛みは[[実験用]]",
+      "narration": "対象は、二十代から三十代前半で、痛みは、実験用の熱でした。",
+      "audioSec": 5.374,
       "cafe": {
         "pairs": [
           {
             "gap": [
-              1.48,
-              1.38
+              1.47,
+              1.37
             ]
           }
         ],
-        "place": "planetarium"
+        "place": "platform_evening"
       }
     },
     {
       "id": "e15",
-      "start": 65.814,
-      "end": 70.857,
-      "caption": "実験は[[少人数]]\nアメリカが対象",
-      "narration": "実験は、少ない人数で、アメリカの、大学生が中心でした。",
-      "audioSec": 5.003,
+      "start": 63.465,
+      "end": 65.65,
+      "caption": "痛みを受けたのは\n[[女性だけ]]",
+      "narration": "痛みを受けたのは、女性だけです。",
+      "audioSec": 2.145,
       "cafe": {
         "pairs": [
           {
             "gap": [
-              1.41,
-              1.31
+              1.4,
+              1.3
             ]
           }
         ],
-        "place": "campus_lawn"
+        "place": "library_lounge"
       }
     },
     {
       "id": "e16",
-      "start": 70.857,
-      "end": 77.903,
-      "caption": "アンケートは\n[[原因]]まで不明",
-      "narration": "アンケートは、ワクワクするから満足するのか、満足しているからワクワクするのか、までは、分かりません。",
-      "audioSec": 7.007,
+      "start": 65.65,
+      "end": 71.806,
+      "caption": "脳が原因かは\n[[分からない]]",
+      "narration": "脳の動きがそろうから、やわらぐのかまでは、分かりません。病気の痛みの代わりにもなりません。",
+      "audioSec": 6.116,
       "cafe": {
         "pairs": [
           {
             "gap": [
-              1.34,
-              1.24
+              1.33,
+              1.23
             ]
           }
         ],
-        "place": "boat_pond"
+        "place": "shrine_stairs"
       }
     },
     {
       "id": "e17",
-      "start": 77.903,
-      "end": 81.811,
-      "caption": "二人で[[やってみたい]]\nことは？",
-      "narration": "あなたが、二人で、やってみたいことは、なんですか？",
-      "audioSec": 3.867,
+      "start": 71.806,
+      "end": 75.211,
+      "caption": "手を握られて\n[[ほっとした]]経験は？",
+      "narration": "手を握ってもらって、ほっとしたことは、ありますか？",
+      "audioSec": 3.365,
       "cafe": {
         "pairs": [
           {
             "gap": [
-              1.27,
-              1.17
+              1.26,
+              1.16
             ]
           }
         ],
-        "place": "wish_board_cafe"
+        "place": "tea_house"
       }
     },
     {
       "id": "e18",
-      "start": 81.811,
-      "end": 84.865,
+      "start": 75.211,
+      "end": 78.265,
       "caption": "[[コメント]]で教えてね",
       "narration": "コメントで、教えてくださいね。",
       "audioSec": 2.114,
@@ -918,7 +919,7 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "ferris_plaza"
+        "place": "balcony_evening"
       }
     }
   ]

@@ -1,0 +1,330 @@
+{
+ "title": "手をつなぐと、痛みはやわらぐ？",
+ "note": "心理学の研究の紹介です(個人差があります)",
+ "sources": [
+  "Goldstein, Weissman-Fogel, Dumas & Shamay-Tsoory (2018) Brain-to-brain coupling during handholding is associated with pain reduction. PNAS, 115(11), E2528-E2537 (PMC掲載の要旨・本文で確認)"
+ ],
+ "beats": [
+  {
+   "id": "e01",
+   "shot": "CF7",
+   "caption": "体調がつらい夜\n[[手を握られたら]]？",
+   "narration": "体調がつらい夜、彼に、そっと手を握られたら。痛みって、やわらぐと思いますか？",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.4,
+       2.3
+      ],
+      "hearts": true
+     }
+    ],
+    "place": "sofa_evening"
+   }
+  },
+  {
+   "id": "e02",
+   "shot": "CF4",
+   "caption": "実は\n[[やわらぎやすい]]？",
+   "narration": "実は、手をつなぐだけで、痛みの感じ方が、やわらぎやすい、という研究があります。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.33,
+       2.23
+      ]
+     }
+    ],
+    "place": "dental_waiting"
+   }
+  },
+  {
+   "id": "e03",
+   "shot": "CF1",
+   "caption": "対象は\n[[交際中の二人]]",
+   "narration": "調べたのは、交際中の、20組のカップルです。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.26,
+       2.16
+      ]
+     }
+    ],
+    "place": "lab_corridor"
+   },
+   "stat": {
+    "big": "20組",
+    "lines": [
+     "交際中のカップルが対象"
+    ]
+   }
+  },
+  {
+   "id": "e04",
+   "shot": "CF6",
+   "caption": "彼女の腕に\n[[熱い刺激]]",
+   "narration": "彼女の腕に、少し熱い、痛みを感じる刺激を、あてました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.19,
+       2.09
+      ]
+     }
+    ],
+    "place": "heat_lab"
+   }
+  },
+  {
+   "id": "e05",
+   "shot": "CF7",
+   "caption": "彼が\n[[となりに座る]]だけ",
+   "narration": "彼がとなりに座るだけの時と、",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.12,
+       2.02
+      ]
+     }
+    ],
+    "place": "hospital_garden"
+   }
+  },
+  {
+   "id": "e06",
+   "shot": "CF4",
+   "caption": "[[手をつなぐ]]時を\n比べる",
+   "narration": "手をつなぐ時を、比べました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.04,
+       1.94
+      ]
+     }
+    ],
+    "place": "riverbank_dusk"
+   }
+  },
+  {
+   "id": "e07",
+   "shot": "CF6",
+   "caption": "痛みの点数\n[[約52→約38→約25]]",
+   "narration": "痛みの点数は、ひとりだと、約52。となりに座ると、約38。手をつなぐと、約25でした。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.97,
+       1.87
+      ]
+     }
+    ],
+    "place": "reception_desk"
+   },
+   "stat": {
+    "big": "52 → 38 → 25",
+    "lines": [
+     "痛みの点数(0〜100・おおよそ)",
+     "ひとり → となり → 手をつなぐ"
+    ]
+   }
+  },
+  {
+   "id": "e08",
+   "shot": "CF7",
+   "caption": "手をつなぐ時が\n[[いちばん低い]]",
+   "narration": "手をつないだ時が、いちばん、低かったのです。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.9,
+       1.8
+      ]
+     }
+    ],
+    "place": "pharmacy_front"
+   }
+  },
+  {
+   "id": "e09",
+   "shot": "CF4",
+   "caption": "二人の脳の動きが\n[[そろいやすい]]",
+   "narration": "さらに、手をつなぐと、二人の脳の動きが、そろいやすくなっていました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.83,
+       1.73
+      ]
+     }
+    ],
+    "place": "twin_lights_street"
+   }
+  },
+  {
+   "id": "e10",
+   "shot": "CF6",
+   "caption": "そろうほど\n痛みが[[やわらぐ傾向]]",
+   "narration": "そのそろい方が大きい人ほど、痛みがやわらぐ、傾向も見られました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.76,
+       1.66
+      ]
+     }
+    ],
+    "place": "rainy_bus_stop"
+   }
+  },
+  {
+   "id": "e11",
+   "shot": "CF7",
+   "caption": "男の[[あるある]]",
+   "narration": "男は、つらそうな彼女に、何と言えばいいか迷って、黙りがちと言われます。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.69,
+       1.59
+      ],
+      "talk": "L"
+     }
+    ],
+    "place": "night_kitchen"
+   }
+  },
+  {
+   "id": "e12",
+   "shot": "CF4",
+   "caption": "言葉の前に\n[[そっと手を重ねる]]",
+   "narration": "だから、言葉の前に、そっと、手を重ねてみましょう。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.62,
+       1.52
+      ]
+     }
+    ],
+    "place": "conbini_night"
+   }
+  },
+  {
+   "id": "e13",
+   "shot": "CF1",
+   "caption": "ただし\n[[全体の傾向]]",
+   "narration": "ただし、これは、全体の傾向です。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.55,
+       1.45
+      ]
+     }
+    ],
+    "place": "bedside_room"
+   }
+  },
+  {
+   "id": "e14",
+   "shot": "CF6",
+   "caption": "対象は[[20代〜30代前半]]\n痛みは[[実験用]]",
+   "narration": "対象は、二十代から三十代前半で、痛みは、実験用の熱でした。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.47,
+       1.37
+      ]
+     }
+    ],
+    "place": "platform_evening"
+   }
+  },
+  {
+   "id": "e15",
+   "shot": "CF4",
+   "caption": "痛みを受けたのは\n[[女性だけ]]",
+   "narration": "痛みを受けたのは、女性だけです。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.4,
+       1.3
+      ]
+     }
+    ],
+    "place": "library_lounge"
+   }
+  },
+  {
+   "id": "e16",
+   "shot": "CF7",
+   "caption": "脳が原因かは\n[[分からない]]",
+   "narration": "脳の動きがそろうから、やわらぐのかまでは、分かりません。病気の痛みの代わりにもなりません。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.33,
+       1.23
+      ]
+     }
+    ],
+    "place": "shrine_stairs"
+   }
+  },
+  {
+   "id": "e17",
+   "shot": "CF6",
+   "caption": "手を握られて\n[[ほっとした]]経験は？",
+   "narration": "手を握ってもらって、ほっとしたことは、ありますか？",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.26,
+       1.16
+      ]
+     }
+    ],
+    "place": "tea_house"
+   }
+  },
+  {
+   "id": "e18",
+   "shot": "CF7",
+   "caption": "[[コメント]]で教えてね",
+   "narration": "コメントで、教えてくださいね。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.19,
+       1.09
+      ]
+     }
+    ],
+    "place": "balcony_evening"
+   }
+  }
+ ]
+}
