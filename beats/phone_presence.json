@@ -1,0 +1,323 @@
+{
+ "title": "スマホを机に置くと、どうなる？",
+ "note": "心理学の研究の紹介です(個人差があります)",
+ "sources": [
+  "Przybylski & Weinstein (2013) Can you connect with me now? How the presence of mobile communication technology influences face-to-face conversation quality. Journal of Social and Personal Relationships, 30(3), 237-246 (論文本文で確認)"
+ ],
+ "beats": [
+  {
+   "id": "e01",
+   "shot": "CF7",
+   "caption": "デート中、スマホを\n[[机に置いて]]いない？",
+   "narration": "デート中、スマホを、テーブルに置いたままにしていませんか？",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.4,
+       2.3
+      ],
+      "hearts": true
+     }
+    ],
+    "place": "window_table_cafe"
+   }
+  },
+  {
+   "id": "e02",
+   "shot": "CF4",
+   "caption": "置くだけで\n[[親密さが下がる]]？",
+   "narration": "実は、置いてあるだけで、相手との親密さが下がりやすい、という研究があります。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.33,
+       2.23
+      ]
+     }
+    ],
+    "place": "diner_booth_night"
+   }
+  },
+  {
+   "id": "e03",
+   "shot": "CF1",
+   "caption": "対象は\n[[初対面の二人組]]",
+   "narration": "調べたのは、初めて会った二人組です。実験は、二つ行われました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.26,
+       2.16
+      ]
+     }
+    ],
+    "place": "candle_bistro_corner"
+   },
+   "stat": {
+    "big": "74人・68人",
+    "lines": [
+     "初対面の二人組(2つの実験)"
+    ]
+   }
+  },
+  {
+   "id": "e04",
+   "shot": "CF6",
+   "caption": "二人に\n[[話してもらう]]",
+   "narration": "二人に、個室で、話してもらいました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.19,
+       2.09
+      ]
+     }
+    ],
+    "place": "ramen_shop_counter"
+   }
+  },
+  {
+   "id": "e05",
+   "shot": "CF7",
+   "caption": "近くの机に\n[[スマホ]]を置く組",
+   "narration": "近くの机に、スマホを置いた組と、",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.12,
+       2.02
+      ]
+     }
+    ],
+    "place": "pancake_parlor"
+   }
+  },
+  {
+   "id": "e06",
+   "shot": "CF4",
+   "caption": "[[ノート]]を置く組を\n比べる",
+   "narration": "ノートを置いた組を、比べました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.05,
+       1.95
+      ]
+     }
+    ],
+    "place": "gallery_bench_quiet"
+   }
+  },
+  {
+   "id": "e07",
+   "shot": "CF6",
+   "caption": "スマホがある組は\n[[親密さが低め]]",
+   "narration": "結果、スマホがあった組のほうが、相手との親密さを、低く感じていました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.98,
+       1.88
+      ]
+     }
+    ],
+    "place": "giraffe_path"
+   }
+  },
+  {
+   "id": "e08",
+   "shot": "CF7",
+   "caption": "大事な話ほど\n[[差が出た]]",
+   "narration": "とくに、この一年で、いちばん大事だった出来事を話す時に、差が出ました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.91,
+       1.81
+      ]
+     }
+    ],
+    "place": "sea_wall_sunset"
+   }
+  },
+  {
+   "id": "e09",
+   "shot": "CF4",
+   "caption": "軽い雑談では\n[[差なし]]",
+   "narration": "軽い雑談では、差は見られませんでした。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.84,
+       1.74
+      ]
+     }
+    ],
+    "place": "lantern_alley_night"
+   }
+  },
+  {
+   "id": "e10",
+   "shot": "CF6",
+   "caption": "[[信頼]]や[[共感]]も\n低め",
+   "narration": "大事な話では、信頼や、わかってもらえた感覚も、低めでした。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.77,
+       1.67
+      ]
+     }
+    ],
+    "place": "greenhouse_cafe"
+   }
+  },
+  {
+   "id": "e11",
+   "shot": "CF7",
+   "caption": "男の[[あるある]]",
+   "narration": "男は、つい、スマホを、手元に置きがちと言われます。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.7,
+       1.6
+      ],
+      "talk": "L"
+     }
+    ],
+    "place": "hotel_lobby_sofa"
+   }
+  },
+  {
+   "id": "e12",
+   "shot": "CF4",
+   "caption": "大事な話の時は\n[[カバンにしまう]]",
+   "narration": "だから、大事な話をする時は、スマホを、カバンにしまってみましょう。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.63,
+       1.53
+      ]
+     }
+    ],
+    "place": "bookcafe_loft"
+   }
+  },
+  {
+   "id": "e13",
+   "shot": "CF1",
+   "caption": "ただし\n[[全体の傾向]]",
+   "narration": "ただし、これは、全体の傾向です。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.56,
+       1.46
+      ]
+     }
+    ],
+    "place": "tram_stop_dusk"
+   }
+  },
+  {
+   "id": "e14",
+   "shot": "CF6",
+   "caption": "恋人どうしでは\n[[ありません]]",
+   "narration": "対象は、初対面どうしで、恋人どうしではありません。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.49,
+       1.39
+      ]
+     }
+    ],
+    "place": "canal_walk_evening"
+   }
+  },
+  {
+   "id": "e15",
+   "shot": "CF4",
+   "caption": "なぜ下がるかは\n[[分からない]]",
+   "narration": "なぜ下がるのかまでは、分かっていません。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.42,
+       1.32
+      ]
+     }
+    ],
+    "place": "dessert_bar_neon"
+   }
+  },
+  {
+   "id": "e16",
+   "shot": "CF7",
+   "caption": "測ったのは\n本人の[[感じ方]]",
+   "narration": "測ったのは、行動ではなく、本人の感じ方です。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.35,
+       1.25
+      ]
+     }
+    ],
+    "place": "mountain_hut_terrace"
+   }
+  },
+  {
+   "id": "e17",
+   "shot": "CF6",
+   "caption": "デート中、スマホは\n[[どこに置く]]？",
+   "narration": "あなたは、デート中、スマホをどこに置きますか？",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.28,
+       1.18
+      ]
+     }
+    ],
+    "place": "snow_lodge_window"
+   }
+  },
+  {
+   "id": "e18",
+   "shot": "CF7",
+   "caption": "[[コメント]]で教えてね",
+   "narration": "コメントで、教えてくださいね。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.21,
+       1.11
+      ]
+     }
+    ],
+    "place": "night_market_stall"
+   }
+  }
+ ]
+}

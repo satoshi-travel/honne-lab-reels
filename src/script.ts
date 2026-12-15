@@ -48,15 +48,15 @@ export type VideoScript = {
 };
 
 export const script: VideoScript = {
-  "title": "手をつなぐと、痛みはやわらぐ？",
+  "title": "スマホを机に置くと、どうなる？",
   "fps": 30,
-  "durationSec": 78.265,
+  "durationSec": 69.217,
   "pairCount": 10,
   "matchStart": 0.2,
   "matchEnd": 2.6,
   "note": "心理学の研究の紹介です(個人差があります)",
   "sources": [
-    "Goldstein, Weissman-Fogel, Dumas & Shamay-Tsoory (2018) Brain-to-brain coupling during handholding is associated with pain reduction. PNAS, 115(11), E2528-E2537 (PMC掲載の要旨・本文で確認)"
+    "Przybylski & Weinstein (2013) Can you connect with me now? How the presence of mobile communication technology influences face-to-face conversation quality. Journal of Social and Personal Relationships, 30(3), 237-246 (論文本文で確認)"
   ],
   "cameraKeys": [
     {
@@ -74,7 +74,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 6.124,
+      "t": 4.053,
       "pos": [
         0,
         2.3,
@@ -88,7 +88,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 6.158,
+      "t": 4.087,
       "pos": [
         0,
         1.9,
@@ -102,7 +102,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 12.146,
+      "t": 9.626,
       "pos": [
         0,
         1.8,
@@ -116,7 +116,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 12.18,
+      "t": 9.66,
       "pos": [
         0,
         3.4,
@@ -130,7 +130,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 15.751,
+      "t": 14.913,
       "pos": [
         0,
         2.8,
@@ -144,7 +144,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 15.785,
+      "t": 14.947,
       "pos": [
         5.5,
         2.2,
@@ -158,7 +158,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 20.377,
+      "t": 17.667,
       "pos": [
         4.2,
         2.0,
@@ -172,7 +172,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 20.411,
+      "t": 17.701,
       "pos": [
         0,
         2.6,
@@ -186,7 +186,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 22.195,
+      "t": 20.211,
       "pos": [
         0,
         2.3,
@@ -200,7 +200,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 22.229,
+      "t": 20.245,
       "pos": [
         0,
         1.9,
@@ -214,7 +214,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 24.288,
+      "t": 22.394,
       "pos": [
         0,
         1.8,
@@ -228,7 +228,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 24.322,
+      "t": 22.428,
       "pos": [
         5.5,
         2.2,
@@ -242,7 +242,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 32.939,
+      "t": 27.817,
       "pos": [
         4.2,
         2.0,
@@ -256,7 +256,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 32.973,
+      "t": 27.851,
       "pos": [
         0,
         2.6,
@@ -270,7 +270,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 36.081,
+      "t": 33.292,
       "pos": [
         0,
         2.3,
@@ -284,7 +284,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 36.115,
+      "t": 33.326,
       "pos": [
         0,
         1.9,
@@ -298,7 +298,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 41.051,
+      "t": 35.993,
       "pos": [
         0,
         1.8,
@@ -312,7 +312,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 41.085,
+      "t": 36.027,
       "pos": [
         5.5,
         2.2,
@@ -326,7 +326,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 45.682,
+      "t": 40.931,
       "pos": [
         4.2,
         2.0,
@@ -340,7 +340,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 45.716,
+      "t": 40.965,
       "pos": [
         0,
         2.6,
@@ -354,7 +354,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 51.112,
+      "t": 45.09,
       "pos": [
         0,
         2.3,
@@ -368,7 +368,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 51.146,
+      "t": 45.124,
       "pos": [
         0,
         1.9,
@@ -382,7 +382,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 55.161,
+      "t": 50.046,
       "pos": [
         0,
         1.8,
@@ -396,7 +396,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 55.195,
+      "t": 50.08,
       "pos": [
         0,
         3.4,
@@ -410,7 +410,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 58.017,
+      "t": 52.902,
       "pos": [
         0,
         2.8,
@@ -424,7 +424,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 58.051,
+      "t": 52.936,
       "pos": [
         5.5,
         2.2,
@@ -438,7 +438,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 63.431,
+      "t": 56.67,
       "pos": [
         4.2,
         2.0,
@@ -452,7 +452,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 63.465,
+      "t": 56.704,
       "pos": [
         0,
         1.9,
@@ -466,7 +466,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 65.616,
+      "t": 59.123,
       "pos": [
         0,
         1.8,
@@ -480,7 +480,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 65.65,
+      "t": 59.157,
       "pos": [
         0,
         2.6,
@@ -494,7 +494,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 71.772,
+      "t": 62.701,
       "pos": [
         0,
         2.3,
@@ -508,7 +508,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 71.806,
+      "t": 62.735,
       "pos": [
         5.5,
         2.2,
@@ -522,7 +522,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 75.177,
+      "t": 66.129,
       "pos": [
         4.2,
         2.0,
@@ -536,7 +536,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 75.211,
+      "t": 66.163,
       "pos": [
         0,
         2.6,
@@ -550,7 +550,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 78.231,
+      "t": 69.183,
       "pos": [
         0,
         2.3,
@@ -568,10 +568,10 @@ export const script: VideoScript = {
     {
       "id": "e01",
       "start": 0.0,
-      "end": 6.158,
-      "caption": "体調がつらい夜\n[[手を握られたら]]？",
-      "narration": "体調がつらい夜、彼に、そっと手を握られたら。痛みって、やわらぐと思いますか？",
-      "audioSec": 6.078,
+      "end": 4.087,
+      "caption": "デート中、スマホを\n[[机に置いて]]いない？",
+      "narration": "デート中、スマホを、テーブルに置いたままにしていませんか？",
+      "audioSec": 4.007,
       "cafe": {
         "pairs": [
           {
@@ -582,16 +582,16 @@ export const script: VideoScript = {
             "hearts": true
           }
         ],
-        "place": "sofa_evening"
+        "place": "window_table_cafe"
       }
     },
     {
       "id": "e02",
-      "start": 6.158,
-      "end": 12.18,
-      "caption": "実は\n[[やわらぎやすい]]？",
-      "narration": "実は、手をつなぐだけで、痛みの感じ方が、やわらぎやすい、という研究があります。",
-      "audioSec": 5.981,
+      "start": 4.087,
+      "end": 9.66,
+      "caption": "置くだけで\n[[親密さが下がる]]？",
+      "narration": "実は、置いてあるだけで、相手との親密さが下がりやすい、という研究があります。",
+      "audioSec": 5.533,
       "cafe": {
         "pairs": [
           {
@@ -601,16 +601,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "dental_waiting"
+        "place": "diner_booth_night"
       }
     },
     {
       "id": "e03",
-      "start": 12.18,
-      "end": 15.785,
-      "caption": "対象は\n[[交際中の二人]]",
-      "narration": "調べたのは、交際中の、20組のカップルです。",
-      "audioSec": 3.566,
+      "start": 9.66,
+      "end": 14.947,
+      "caption": "対象は\n[[初対面の二人組]]",
+      "narration": "調べたのは、初めて会った二人組です。実験は、二つ行われました。",
+      "audioSec": 5.247,
       "cafe": {
         "pairs": [
           {
@@ -620,22 +620,22 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "lab_corridor"
+        "place": "candle_bistro_corner"
       },
       "stat": {
-        "big": "20組",
+        "big": "74人・68人",
         "lines": [
-          "交際中のカップルが対象"
+          "初対面の二人組(2つの実験)"
         ]
       }
     },
     {
       "id": "e04",
-      "start": 15.785,
-      "end": 20.411,
-      "caption": "彼女の腕に\n[[熱い刺激]]",
-      "narration": "彼女の腕に、少し熱い、痛みを感じる刺激を、あてました。",
-      "audioSec": 4.586,
+      "start": 14.947,
+      "end": 17.701,
+      "caption": "二人に\n[[話してもらう]]",
+      "narration": "二人に、個室で、話してもらいました。",
+      "audioSec": 2.714,
       "cafe": {
         "pairs": [
           {
@@ -645,16 +645,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "heat_lab"
+        "place": "ramen_shop_counter"
       }
     },
     {
       "id": "e05",
-      "start": 20.411,
-      "end": 22.229,
-      "caption": "彼が\n[[となりに座る]]だけ",
-      "narration": "彼がとなりに座るだけの時と、",
-      "audioSec": 1.778,
+      "start": 17.701,
+      "end": 20.245,
+      "caption": "近くの机に\n[[スマホ]]を置く組",
+      "narration": "近くの机に、スマホを置いた組と、",
+      "audioSec": 2.504,
       "cafe": {
         "pairs": [
           {
@@ -664,154 +664,147 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "hospital_garden"
+        "place": "pancake_parlor"
       }
     },
     {
       "id": "e06",
-      "start": 22.229,
-      "end": 24.322,
-      "caption": "[[手をつなぐ]]時を\n比べる",
-      "narration": "手をつなぐ時を、比べました。",
-      "audioSec": 2.053,
+      "start": 20.245,
+      "end": 22.428,
+      "caption": "[[ノート]]を置く組を\n比べる",
+      "narration": "ノートを置いた組を、比べました。",
+      "audioSec": 2.144,
       "cafe": {
         "pairs": [
           {
             "gap": [
-              2.04,
-              1.94
+              2.05,
+              1.95
             ]
           }
         ],
-        "place": "riverbank_dusk"
+        "place": "gallery_bench_quiet"
       }
     },
     {
       "id": "e07",
-      "start": 24.322,
-      "end": 32.973,
-      "caption": "痛みの点数\n[[約52→約38→約25]]",
-      "narration": "痛みの点数は、ひとりだと、約52。となりに座ると、約38。手をつなぐと、約25でした。",
-      "audioSec": 8.611,
+      "start": 22.428,
+      "end": 27.851,
+      "caption": "スマホがある組は\n[[親密さが低め]]",
+      "narration": "結果、スマホがあった組のほうが、相手との親密さを、低く感じていました。",
+      "audioSec": 5.383,
       "cafe": {
         "pairs": [
           {
             "gap": [
-              1.97,
-              1.87
+              1.98,
+              1.88
             ]
           }
         ],
-        "place": "reception_desk"
-      },
-      "stat": {
-        "big": "52 → 38 → 25",
-        "lines": [
-          "痛みの点数(0〜100・おおよそ)",
-          "ひとり → となり → 手をつなぐ"
-        ]
+        "place": "giraffe_path"
       }
     },
     {
       "id": "e08",
-      "start": 32.973,
-      "end": 36.115,
-      "caption": "手をつなぐ時が\n[[いちばん低い]]",
-      "narration": "手をつないだ時が、いちばん、低かったのです。",
-      "audioSec": 3.101,
+      "start": 27.851,
+      "end": 33.326,
+      "caption": "大事な話ほど\n[[差が出た]]",
+      "narration": "とくに、この一年で、いちばん大事だった出来事を話す時に、差が出ました。",
+      "audioSec": 5.435,
       "cafe": {
         "pairs": [
           {
             "gap": [
-              1.9,
-              1.8
+              1.91,
+              1.81
             ]
           }
         ],
-        "place": "pharmacy_front"
+        "place": "sea_wall_sunset"
       }
     },
     {
       "id": "e09",
-      "start": 36.115,
-      "end": 41.085,
-      "caption": "二人の脳の動きが\n[[そろいやすい]]",
-      "narration": "さらに、手をつなぐと、二人の脳の動きが、そろいやすくなっていました。",
-      "audioSec": 4.931,
+      "start": 33.326,
+      "end": 36.027,
+      "caption": "軽い雑談では\n[[差なし]]",
+      "narration": "軽い雑談では、差は見られませんでした。",
+      "audioSec": 2.661,
       "cafe": {
         "pairs": [
           {
             "gap": [
-              1.83,
-              1.73
+              1.84,
+              1.74
             ]
           }
         ],
-        "place": "twin_lights_street"
+        "place": "lantern_alley_night"
       }
     },
     {
       "id": "e10",
-      "start": 41.085,
-      "end": 45.716,
-      "caption": "そろうほど\n痛みが[[やわらぐ傾向]]",
-      "narration": "そのそろい方が大きい人ほど、痛みがやわらぐ、傾向も見られました。",
-      "audioSec": 4.59,
+      "start": 36.027,
+      "end": 40.965,
+      "caption": "[[信頼]]や[[共感]]も\n低め",
+      "narration": "大事な話では、信頼や、わかってもらえた感覚も、低めでした。",
+      "audioSec": 4.898,
       "cafe": {
         "pairs": [
           {
             "gap": [
-              1.76,
-              1.66
+              1.77,
+              1.67
             ]
           }
         ],
-        "place": "rainy_bus_stop"
+        "place": "greenhouse_cafe"
       }
     },
     {
       "id": "e11",
-      "start": 45.716,
-      "end": 51.146,
+      "start": 40.965,
+      "end": 45.124,
       "caption": "男の[[あるある]]",
-      "narration": "男は、つらそうな彼女に、何と言えばいいか迷って、黙りがちと言われます。",
-      "audioSec": 5.391,
+      "narration": "男は、つい、スマホを、手元に置きがちと言われます。",
+      "audioSec": 4.118,
       "cafe": {
         "pairs": [
           {
             "gap": [
-              1.69,
-              1.59
+              1.7,
+              1.6
             ],
             "talk": "L"
           }
         ],
-        "place": "night_kitchen"
+        "place": "hotel_lobby_sofa"
       }
     },
     {
       "id": "e12",
-      "start": 51.146,
-      "end": 55.195,
-      "caption": "言葉の前に\n[[そっと手を重ねる]]",
-      "narration": "だから、言葉の前に、そっと、手を重ねてみましょう。",
-      "audioSec": 4.009,
+      "start": 45.124,
+      "end": 50.08,
+      "caption": "大事な話の時は\n[[カバンにしまう]]",
+      "narration": "だから、大事な話をする時は、スマホを、カバンにしまってみましょう。",
+      "audioSec": 4.917,
       "cafe": {
         "pairs": [
           {
             "gap": [
-              1.62,
-              1.52
+              1.63,
+              1.53
             ]
           }
         ],
-        "place": "conbini_night"
+        "place": "bookcafe_loft"
       }
     },
     {
       "id": "e13",
-      "start": 55.195,
-      "end": 58.051,
+      "start": 50.08,
+      "end": 52.936,
       "caption": "ただし\n[[全体の傾向]]",
       "narration": "ただし、これは、全体の傾向です。",
       "audioSec": 2.816,
@@ -819,94 +812,94 @@ export const script: VideoScript = {
         "pairs": [
           {
             "gap": [
-              1.55,
-              1.45
+              1.56,
+              1.46
             ]
           }
         ],
-        "place": "bedside_room"
+        "place": "tram_stop_dusk"
       }
     },
     {
       "id": "e14",
-      "start": 58.051,
-      "end": 63.465,
-      "caption": "対象は[[20代〜30代前半]]\n痛みは[[実験用]]",
-      "narration": "対象は、二十代から三十代前半で、痛みは、実験用の熱でした。",
-      "audioSec": 5.374,
+      "start": 52.936,
+      "end": 56.704,
+      "caption": "恋人どうしでは\n[[ありません]]",
+      "narration": "対象は、初対面どうしで、恋人どうしではありません。",
+      "audioSec": 3.728,
       "cafe": {
         "pairs": [
           {
             "gap": [
-              1.47,
-              1.37
+              1.49,
+              1.39
             ]
           }
         ],
-        "place": "platform_evening"
+        "place": "canal_walk_evening"
       }
     },
     {
       "id": "e15",
-      "start": 63.465,
-      "end": 65.65,
-      "caption": "痛みを受けたのは\n[[女性だけ]]",
-      "narration": "痛みを受けたのは、女性だけです。",
-      "audioSec": 2.145,
+      "start": 56.704,
+      "end": 59.157,
+      "caption": "なぜ下がるかは\n[[分からない]]",
+      "narration": "なぜ下がるのかまでは、分かっていません。",
+      "audioSec": 2.412,
       "cafe": {
         "pairs": [
           {
             "gap": [
-              1.4,
-              1.3
+              1.42,
+              1.32
             ]
           }
         ],
-        "place": "library_lounge"
+        "place": "dessert_bar_neon"
       }
     },
     {
       "id": "e16",
-      "start": 65.65,
-      "end": 71.806,
-      "caption": "脳が原因かは\n[[分からない]]",
-      "narration": "脳の動きがそろうから、やわらぐのかまでは、分かりません。病気の痛みの代わりにもなりません。",
-      "audioSec": 6.116,
+      "start": 59.157,
+      "end": 62.735,
+      "caption": "測ったのは\n本人の[[感じ方]]",
+      "narration": "測ったのは、行動ではなく、本人の感じ方です。",
+      "audioSec": 3.539,
       "cafe": {
         "pairs": [
           {
             "gap": [
-              1.33,
-              1.23
+              1.35,
+              1.25
             ]
           }
         ],
-        "place": "shrine_stairs"
+        "place": "mountain_hut_terrace"
       }
     },
     {
       "id": "e17",
-      "start": 71.806,
-      "end": 75.211,
-      "caption": "手を握られて\n[[ほっとした]]経験は？",
-      "narration": "手を握ってもらって、ほっとしたことは、ありますか？",
-      "audioSec": 3.365,
+      "start": 62.735,
+      "end": 66.163,
+      "caption": "デート中、スマホは\n[[どこに置く]]？",
+      "narration": "あなたは、デート中、スマホをどこに置きますか？",
+      "audioSec": 3.387,
       "cafe": {
         "pairs": [
           {
             "gap": [
-              1.26,
-              1.16
+              1.28,
+              1.18
             ]
           }
         ],
-        "place": "tea_house"
+        "place": "snow_lodge_window"
       }
     },
     {
       "id": "e18",
-      "start": 75.211,
-      "end": 78.265,
+      "start": 66.163,
+      "end": 69.217,
       "caption": "[[コメント]]で教えてね",
       "narration": "コメントで、教えてくださいね。",
       "audioSec": 2.114,
@@ -914,12 +907,12 @@ export const script: VideoScript = {
         "pairs": [
           {
             "gap": [
-              1.19,
-              1.09
+              1.21,
+              1.11
             ]
           }
         ],
-        "place": "balcony_evening"
+        "place": "night_market_stall"
       }
     }
   ]
