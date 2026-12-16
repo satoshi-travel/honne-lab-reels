@@ -1,0 +1,323 @@
+{
+ "title": "一緒に笑うと、どうなる？",
+ "note": "心理学の研究の紹介です(個人差があります)",
+ "sources": [
+  "Kurtz & Algoe (2015) Putting laughter in context: Shared laughter as behavioral indicator of relationship well-being. Personal Relationships, 22(4), 573-590 (PMC本文で確認)"
+ ],
+ "beats": [
+  {
+   "id": "e01",
+   "shot": "CF7",
+   "caption": "二人で[[一緒に笑う]]\nって、大事？",
+   "narration": "二人で、一緒に笑う時間って、関係に大事だと思いますか？",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.4,
+       2.3
+      ],
+      "hearts": true
+     }
+    ],
+    "place": "comedy_theater_seats"
+   }
+  },
+  {
+   "id": "e02",
+   "shot": "CF4",
+   "caption": "[[同時に笑う]]ほど\n親密？",
+   "narration": "実は、二人が同時に笑うほど、親密さを強く感じやすい、という研究があります。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.33,
+       2.23
+      ]
+     }
+    ],
+    "place": "blanket_fort_room"
+   }
+  },
+  {
+   "id": "e03",
+   "shot": "CF1",
+   "caption": "対象は[[71組]]の\nカップル",
+   "narration": "調べたのは、七十一組の、カップルです。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.26,
+       2.16
+      ]
+     }
+    ],
+    "place": "takoyaki_stand"
+   },
+   "stat": {
+    "big": "71組",
+    "lines": [
+     "男女のカップル(20〜30代が中心)"
+    ]
+   }
+  },
+  {
+   "id": "e04",
+   "shot": "CF6",
+   "caption": "出会いの話を\n[[約4分]]",
+   "narration": "二人に、出会った頃の話を、四分ほど、してもらいました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.19,
+       2.09
+      ]
+     }
+    ],
+    "place": "gelato_shop"
+   }
+  },
+  {
+   "id": "e05",
+   "shot": "CF7",
+   "caption": "その様子を\n[[録画]]",
+   "narration": "その様子を、録画して、",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.12,
+       2.02
+      ]
+     }
+    ],
+    "place": "photo_booth_row"
+   }
+  },
+  {
+   "id": "e06",
+   "shot": "CF4",
+   "caption": "二人が[[同時]]に\n笑った場面と",
+   "narration": "二人が同時に笑った場面と、",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.05,
+       1.95
+      ]
+     }
+    ],
+    "place": "mini_golf_course"
+   }
+  },
+  {
+   "id": "e07",
+   "shot": "CF6",
+   "caption": "[[片方だけ]]が\n笑った場面を",
+   "narration": "片方だけが笑った場面を、分けて数えました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.98,
+       1.88
+      ]
+     }
+    ],
+    "place": "busker_corner"
+   }
+  },
+  {
+   "id": "e08",
+   "shot": "CF7",
+   "caption": "同時に笑う組ほど\n[[親密さが高め]]",
+   "narration": "結果、同時に笑う場面が多い組ほど、親密さが高めでした。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.91,
+       1.81
+      ]
+     }
+    ],
+    "place": "kotatsu_room"
+   }
+  },
+  {
+   "id": "e09",
+   "shot": "CF4",
+   "caption": "[[支えてもらえる]]\n感覚も高め",
+   "narration": "パートナーに、支えてもらえている感覚も、高めでした。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.84,
+       1.74
+      ]
+     }
+    ],
+    "place": "udon_shop"
+   }
+  },
+  {
+   "id": "e10",
+   "shot": "CF6",
+   "caption": "片方だけの笑いが多いと\n[[親密さ低め]]",
+   "narration": "逆に、片方だけが笑う場面が多い組は、親密さが低めでした。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.77,
+       1.67
+      ]
+     }
+    ],
+    "place": "capsule_toy_row"
+   }
+  },
+  {
+   "id": "e11",
+   "shot": "CF7",
+   "caption": "[[男性]]では\n満足度とも関連",
+   "narration": "男性では、一緒に笑うほど、関係の満足度や、続けたい気持ちも、高めでした。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.7,
+       1.6
+      ],
+      "talk": "L"
+     }
+    ],
+    "place": "trampoline_park"
+   }
+  },
+  {
+   "id": "e12",
+   "shot": "CF4",
+   "caption": "出会った頃の話を\n[[振り返る]]",
+   "narration": "ひとつの提案として、二人が出会った頃の話を、振り返ってみましょう。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.63,
+       1.53
+      ]
+     }
+    ],
+    "place": "ropeway_cabin"
+   }
+  },
+  {
+   "id": "e13",
+   "shot": "CF1",
+   "caption": "ただし\n[[全体の傾向]]",
+   "narration": "ただし、これは、全体の傾向です。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.56,
+       1.46
+      ]
+     }
+    ],
+    "place": "stargazing_hill"
+   }
+  },
+  {
+   "id": "e14",
+   "shot": "CF6",
+   "caption": "原因までは\n[[分からない]]",
+   "narration": "笑うから良くなるのか、仲が良いから笑うのか、までは、分かっていません。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.49,
+       1.39
+      ]
+     }
+    ],
+    "place": "breakfast_nook"
+   }
+  },
+  {
+   "id": "e15",
+   "shot": "CF7",
+   "caption": "話題は\n[[楽しい話]]だけ",
+   "narration": "話題は、楽しい出会いの話だけで、ケンカの場面は、調べていません。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.42,
+       1.32
+      ]
+     }
+    ],
+    "place": "carousel_plaza"
+   }
+  },
+  {
+   "id": "e16",
+   "shot": "CF4",
+   "caption": "対象は\n[[20〜30代]]が中心",
+   "narration": "対象は、二十代から三十代が中心の、男女のカップルです。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.35,
+       1.25
+      ]
+     }
+    ],
+    "place": "river_cruise"
+   }
+  },
+  {
+   "id": "e17",
+   "shot": "CF6",
+   "caption": "最近\n[[一緒に笑った話]]は？",
+   "narration": "あなたが二人で、最近いちばん笑った話は、何ですか？",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.28,
+       1.18
+      ]
+     }
+    ],
+    "place": "apartment_stairs_night"
+   }
+  },
+  {
+   "id": "e18",
+   "shot": "CF7",
+   "caption": "[[コメント]]で教えてね",
+   "narration": "コメントで、教えてくださいね。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.21,
+       1.11
+      ]
+     }
+    ],
+    "place": "drive_in_lot"
+   }
+  }
+ ]
+}

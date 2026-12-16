@@ -48,15 +48,15 @@ export type VideoScript = {
 };
 
 export const script: VideoScript = {
-  "title": "スマホを机に置くと、どうなる？",
+  "title": "一緒に笑うと、どうなる？",
   "fps": 30,
-  "durationSec": 69.217,
+  "durationSec": 72.91,
   "pairCount": 10,
   "matchStart": 0.2,
   "matchEnd": 2.6,
   "note": "心理学の研究の紹介です(個人差があります)",
   "sources": [
-    "Przybylski & Weinstein (2013) Can you connect with me now? How the presence of mobile communication technology influences face-to-face conversation quality. Journal of Social and Personal Relationships, 30(3), 237-246 (論文本文で確認)"
+    "Kurtz & Algoe (2015) Putting laughter in context: Shared laughter as behavioral indicator of relationship well-being. Personal Relationships, 22(4), 573-590 (PMC本文で確認)"
   ],
   "cameraKeys": [
     {
@@ -74,7 +74,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 4.053,
+      "t": 4.358,
       "pos": [
         0,
         2.3,
@@ -88,7 +88,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 4.087,
+      "t": 4.392,
       "pos": [
         0,
         1.9,
@@ -102,7 +102,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 9.626,
+      "t": 10.221,
       "pos": [
         0,
         1.8,
@@ -116,7 +116,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 9.66,
+      "t": 10.255,
       "pos": [
         0,
         3.4,
@@ -130,7 +130,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 14.913,
+      "t": 13.49,
       "pos": [
         0,
         2.8,
@@ -144,7 +144,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 14.947,
+      "t": 13.524,
       "pos": [
         5.5,
         2.2,
@@ -158,7 +158,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 17.667,
+      "t": 17.96,
       "pos": [
         4.2,
         2.0,
@@ -172,7 +172,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 17.701,
+      "t": 17.994,
       "pos": [
         0,
         2.6,
@@ -186,7 +186,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 20.211,
+      "t": 19.738,
       "pos": [
         0,
         2.3,
@@ -200,7 +200,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 20.245,
+      "t": 19.772,
       "pos": [
         0,
         1.9,
@@ -214,7 +214,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 22.394,
+      "t": 21.453,
       "pos": [
         0,
         1.8,
@@ -228,7 +228,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 22.428,
+      "t": 21.487,
       "pos": [
         5.5,
         2.2,
@@ -242,7 +242,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 27.817,
+      "t": 24.486,
       "pos": [
         4.2,
         2.0,
@@ -256,7 +256,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 27.851,
+      "t": 24.52,
       "pos": [
         0,
         2.6,
@@ -270,7 +270,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 33.292,
+      "t": 29.023,
       "pos": [
         0,
         2.3,
@@ -284,7 +284,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 33.326,
+      "t": 29.057,
       "pos": [
         0,
         1.9,
@@ -298,7 +298,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 35.993,
+      "t": 32.796,
       "pos": [
         0,
         1.8,
@@ -312,7 +312,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 36.027,
+      "t": 32.83,
       "pos": [
         5.5,
         2.2,
@@ -326,7 +326,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 40.931,
+      "t": 37.469,
       "pos": [
         4.2,
         2.0,
@@ -340,7 +340,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 40.965,
+      "t": 37.503,
       "pos": [
         0,
         2.6,
@@ -354,7 +354,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 45.09,
+      "t": 43.685,
       "pos": [
         0,
         2.3,
@@ -368,7 +368,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 45.124,
+      "t": 43.719,
       "pos": [
         0,
         1.9,
@@ -382,7 +382,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 50.046,
+      "t": 48.378,
       "pos": [
         0,
         1.8,
@@ -396,7 +396,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 50.08,
+      "t": 48.412,
       "pos": [
         0,
         3.4,
@@ -410,7 +410,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 52.902,
+      "t": 51.234,
       "pos": [
         0,
         2.8,
@@ -424,7 +424,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 52.936,
+      "t": 51.268,
       "pos": [
         5.5,
         2.2,
@@ -438,7 +438,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 56.67,
+      "t": 56.238,
       "pos": [
         4.2,
         2.0,
@@ -452,35 +452,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 56.704,
-      "pos": [
-        0,
-        1.9,
-        8.4
-      ],
-      "look": [
-        0,
-        1.25,
-        0
-      ],
-      "fov": 42
-    },
-    {
-      "t": 59.123,
-      "pos": [
-        0,
-        1.8,
-        7.2
-      ],
-      "look": [
-        0,
-        1.25,
-        0
-      ],
-      "fov": 42
-    },
-    {
-      "t": 59.157,
+      "t": 56.272,
       "pos": [
         0,
         2.6,
@@ -494,7 +466,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 62.701,
+      "t": 61.222,
       "pos": [
         0,
         2.3,
@@ -508,7 +480,35 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 62.735,
+      "t": 61.256,
+      "pos": [
+        0,
+        1.9,
+        8.4
+      ],
+      "look": [
+        0,
+        1.25,
+        0
+      ],
+      "fov": 42
+    },
+    {
+      "t": 65.647,
+      "pos": [
+        0,
+        1.8,
+        7.2
+      ],
+      "look": [
+        0,
+        1.25,
+        0
+      ],
+      "fov": 42
+    },
+    {
+      "t": 65.681,
       "pos": [
         5.5,
         2.2,
@@ -522,7 +522,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 66.129,
+      "t": 69.822,
       "pos": [
         4.2,
         2.0,
@@ -536,7 +536,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 66.163,
+      "t": 69.856,
       "pos": [
         0,
         2.6,
@@ -550,7 +550,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 69.183,
+      "t": 72.876,
       "pos": [
         0,
         2.3,
@@ -568,10 +568,10 @@ export const script: VideoScript = {
     {
       "id": "e01",
       "start": 0.0,
-      "end": 4.087,
-      "caption": "デート中、スマホを\n[[机に置いて]]いない？",
-      "narration": "デート中、スマホを、テーブルに置いたままにしていませんか？",
-      "audioSec": 4.007,
+      "end": 4.392,
+      "caption": "二人で[[一緒に笑う]]\nって、大事？",
+      "narration": "二人で、一緒に笑う時間って、関係に大事だと思いますか？",
+      "audioSec": 4.312,
       "cafe": {
         "pairs": [
           {
@@ -582,16 +582,16 @@ export const script: VideoScript = {
             "hearts": true
           }
         ],
-        "place": "window_table_cafe"
+        "place": "comedy_theater_seats"
       }
     },
     {
       "id": "e02",
-      "start": 4.087,
-      "end": 9.66,
-      "caption": "置くだけで\n[[親密さが下がる]]？",
-      "narration": "実は、置いてあるだけで、相手との親密さが下がりやすい、という研究があります。",
-      "audioSec": 5.533,
+      "start": 4.392,
+      "end": 10.255,
+      "caption": "[[同時に笑う]]ほど\n親密？",
+      "narration": "実は、二人が同時に笑うほど、親密さを強く感じやすい、という研究があります。",
+      "audioSec": 5.822,
       "cafe": {
         "pairs": [
           {
@@ -601,16 +601,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "diner_booth_night"
+        "place": "blanket_fort_room"
       }
     },
     {
       "id": "e03",
-      "start": 9.66,
-      "end": 14.947,
-      "caption": "対象は\n[[初対面の二人組]]",
-      "narration": "調べたのは、初めて会った二人組です。実験は、二つ行われました。",
-      "audioSec": 5.247,
+      "start": 10.255,
+      "end": 13.524,
+      "caption": "対象は[[71組]]の\nカップル",
+      "narration": "調べたのは、七十一組の、カップルです。",
+      "audioSec": 3.229,
       "cafe": {
         "pairs": [
           {
@@ -620,22 +620,22 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "candle_bistro_corner"
+        "place": "takoyaki_stand"
       },
       "stat": {
-        "big": "74人・68人",
+        "big": "71組",
         "lines": [
-          "初対面の二人組(2つの実験)"
+          "男女のカップル(20〜30代が中心)"
         ]
       }
     },
     {
       "id": "e04",
-      "start": 14.947,
-      "end": 17.701,
-      "caption": "二人に\n[[話してもらう]]",
-      "narration": "二人に、個室で、話してもらいました。",
-      "audioSec": 2.714,
+      "start": 13.524,
+      "end": 17.994,
+      "caption": "出会いの話を\n[[約4分]]",
+      "narration": "二人に、出会った頃の話を、四分ほど、してもらいました。",
+      "audioSec": 4.431,
       "cafe": {
         "pairs": [
           {
@@ -645,16 +645,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "ramen_shop_counter"
+        "place": "gelato_shop"
       }
     },
     {
       "id": "e05",
-      "start": 17.701,
-      "end": 20.245,
-      "caption": "近くの机に\n[[スマホ]]を置く組",
-      "narration": "近くの机に、スマホを置いた組と、",
-      "audioSec": 2.504,
+      "start": 17.994,
+      "end": 19.772,
+      "caption": "その様子を\n[[録画]]",
+      "narration": "その様子を、録画して、",
+      "audioSec": 1.738,
       "cafe": {
         "pairs": [
           {
@@ -664,16 +664,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "pancake_parlor"
+        "place": "photo_booth_row"
       }
     },
     {
       "id": "e06",
-      "start": 20.245,
-      "end": 22.428,
-      "caption": "[[ノート]]を置く組を\n比べる",
-      "narration": "ノートを置いた組を、比べました。",
-      "audioSec": 2.144,
+      "start": 19.772,
+      "end": 21.487,
+      "caption": "二人が[[同時]]に\n笑った場面と",
+      "narration": "二人が同時に笑った場面と、",
+      "audioSec": 1.675,
       "cafe": {
         "pairs": [
           {
@@ -683,16 +683,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "gallery_bench_quiet"
+        "place": "mini_golf_course"
       }
     },
     {
       "id": "e07",
-      "start": 22.428,
-      "end": 27.851,
-      "caption": "スマホがある組は\n[[親密さが低め]]",
-      "narration": "結果、スマホがあった組のほうが、相手との親密さを、低く感じていました。",
-      "audioSec": 5.383,
+      "start": 21.487,
+      "end": 24.52,
+      "caption": "[[片方だけ]]が\n笑った場面を",
+      "narration": "片方だけが笑った場面を、分けて数えました。",
+      "audioSec": 2.993,
       "cafe": {
         "pairs": [
           {
@@ -702,16 +702,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "giraffe_path"
+        "place": "busker_corner"
       }
     },
     {
       "id": "e08",
-      "start": 27.851,
-      "end": 33.326,
-      "caption": "大事な話ほど\n[[差が出た]]",
-      "narration": "とくに、この一年で、いちばん大事だった出来事を話す時に、差が出ました。",
-      "audioSec": 5.435,
+      "start": 24.52,
+      "end": 29.057,
+      "caption": "同時に笑う組ほど\n[[親密さが高め]]",
+      "narration": "結果、同時に笑う場面が多い組ほど、親密さが高めでした。",
+      "audioSec": 4.498,
       "cafe": {
         "pairs": [
           {
@@ -721,16 +721,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "sea_wall_sunset"
+        "place": "kotatsu_room"
       }
     },
     {
       "id": "e09",
-      "start": 33.326,
-      "end": 36.027,
-      "caption": "軽い雑談では\n[[差なし]]",
-      "narration": "軽い雑談では、差は見られませんでした。",
-      "audioSec": 2.661,
+      "start": 29.057,
+      "end": 32.83,
+      "caption": "[[支えてもらえる]]\n感覚も高め",
+      "narration": "パートナーに、支えてもらえている感覚も、高めでした。",
+      "audioSec": 3.732,
       "cafe": {
         "pairs": [
           {
@@ -740,16 +740,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "lantern_alley_night"
+        "place": "udon_shop"
       }
     },
     {
       "id": "e10",
-      "start": 36.027,
-      "end": 40.965,
-      "caption": "[[信頼]]や[[共感]]も\n低め",
-      "narration": "大事な話では、信頼や、わかってもらえた感覚も、低めでした。",
-      "audioSec": 4.898,
+      "start": 32.83,
+      "end": 37.503,
+      "caption": "片方だけの笑いが多いと\n[[親密さ低め]]",
+      "narration": "逆に、片方だけが笑う場面が多い組は、親密さが低めでした。",
+      "audioSec": 4.633,
       "cafe": {
         "pairs": [
           {
@@ -759,16 +759,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "greenhouse_cafe"
+        "place": "capsule_toy_row"
       }
     },
     {
       "id": "e11",
-      "start": 40.965,
-      "end": 45.124,
-      "caption": "男の[[あるある]]",
-      "narration": "男は、つい、スマホを、手元に置きがちと言われます。",
-      "audioSec": 4.118,
+      "start": 37.503,
+      "end": 43.719,
+      "caption": "[[男性]]では\n満足度とも関連",
+      "narration": "男性では、一緒に笑うほど、関係の満足度や、続けたい気持ちも、高めでした。",
+      "audioSec": 6.176,
       "cafe": {
         "pairs": [
           {
@@ -779,16 +779,16 @@ export const script: VideoScript = {
             "talk": "L"
           }
         ],
-        "place": "hotel_lobby_sofa"
+        "place": "trampoline_park"
       }
     },
     {
       "id": "e12",
-      "start": 45.124,
-      "end": 50.08,
-      "caption": "大事な話の時は\n[[カバンにしまう]]",
-      "narration": "だから、大事な話をする時は、スマホを、カバンにしまってみましょう。",
-      "audioSec": 4.917,
+      "start": 43.719,
+      "end": 48.412,
+      "caption": "出会った頃の話を\n[[振り返る]]",
+      "narration": "ひとつの提案として、二人が出会った頃の話を、振り返ってみましょう。",
+      "audioSec": 4.653,
       "cafe": {
         "pairs": [
           {
@@ -798,13 +798,13 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "bookcafe_loft"
+        "place": "ropeway_cabin"
       }
     },
     {
       "id": "e13",
-      "start": 50.08,
-      "end": 52.936,
+      "start": 48.412,
+      "end": 51.268,
       "caption": "ただし\n[[全体の傾向]]",
       "narration": "ただし、これは、全体の傾向です。",
       "audioSec": 2.816,
@@ -817,16 +817,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "tram_stop_dusk"
+        "place": "stargazing_hill"
       }
     },
     {
       "id": "e14",
-      "start": 52.936,
-      "end": 56.704,
-      "caption": "恋人どうしでは\n[[ありません]]",
-      "narration": "対象は、初対面どうしで、恋人どうしではありません。",
-      "audioSec": 3.728,
+      "start": 51.268,
+      "end": 56.272,
+      "caption": "原因までは\n[[分からない]]",
+      "narration": "笑うから良くなるのか、仲が良いから笑うのか、までは、分かっていません。",
+      "audioSec": 4.964,
       "cafe": {
         "pairs": [
           {
@@ -836,16 +836,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "canal_walk_evening"
+        "place": "breakfast_nook"
       }
     },
     {
       "id": "e15",
-      "start": 56.704,
-      "end": 59.157,
-      "caption": "なぜ下がるかは\n[[分からない]]",
-      "narration": "なぜ下がるのかまでは、分かっていません。",
-      "audioSec": 2.412,
+      "start": 56.272,
+      "end": 61.256,
+      "caption": "話題は\n[[楽しい話]]だけ",
+      "narration": "話題は、楽しい出会いの話だけで、ケンカの場面は、調べていません。",
+      "audioSec": 4.944,
       "cafe": {
         "pairs": [
           {
@@ -855,16 +855,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "dessert_bar_neon"
+        "place": "carousel_plaza"
       }
     },
     {
       "id": "e16",
-      "start": 59.157,
-      "end": 62.735,
-      "caption": "測ったのは\n本人の[[感じ方]]",
-      "narration": "測ったのは、行動ではなく、本人の感じ方です。",
-      "audioSec": 3.539,
+      "start": 61.256,
+      "end": 65.681,
+      "caption": "対象は\n[[20〜30代]]が中心",
+      "narration": "対象は、二十代から三十代が中心の、男女のカップルです。",
+      "audioSec": 4.385,
       "cafe": {
         "pairs": [
           {
@@ -874,16 +874,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "mountain_hut_terrace"
+        "place": "river_cruise"
       }
     },
     {
       "id": "e17",
-      "start": 62.735,
-      "end": 66.163,
-      "caption": "デート中、スマホは\n[[どこに置く]]？",
-      "narration": "あなたは、デート中、スマホをどこに置きますか？",
-      "audioSec": 3.387,
+      "start": 65.681,
+      "end": 69.856,
+      "caption": "最近\n[[一緒に笑った話]]は？",
+      "narration": "あなたが二人で、最近いちばん笑った話は、何ですか？",
+      "audioSec": 4.135,
       "cafe": {
         "pairs": [
           {
@@ -893,13 +893,13 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "snow_lodge_window"
+        "place": "apartment_stairs_night"
       }
     },
     {
       "id": "e18",
-      "start": 66.163,
-      "end": 69.217,
+      "start": 69.856,
+      "end": 72.91,
       "caption": "[[コメント]]で教えてね",
       "narration": "コメントで、教えてくださいね。",
       "audioSec": 2.114,
@@ -912,7 +912,7 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "night_market_stall"
+        "place": "drive_in_lot"
       }
     }
   ]
