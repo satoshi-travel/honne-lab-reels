@@ -1,0 +1,328 @@
+{
+  "title": "同じものを食べると、どうなる？",
+  "note": "心理学の研究の紹介です(個人差があります)",
+  "sources": [
+    "Woolley & Fishbach (2017) A recipe for friendship: Similar food consumption promotes trust and cooperation. Journal of Consumer Psychology, 27(1), 1-10 (採録原稿の本文で確認)"
+  ],
+  "beats": [
+    {
+      "id": "e01",
+      "shot": "CF7",
+      "caption": "デートのごはん\n[[同じもの]]を頼む？",
+      "narration": "デートのごはん、相手と同じものを頼むと、距離は縮まると思いますか？",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.4,
+              2.3
+            ],
+            "hearts": true
+          }
+        ],
+        "place": "curry_shop_counter"
+      }
+    },
+    {
+      "id": "e02",
+      "shot": "CF4",
+      "caption": "[[同じもの]]を食べた相手は\n信頼しやすい？",
+      "narration": "実は、同じものを食べた相手のほうを、信頼しやすい、という研究があります。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.33,
+              2.23
+            ]
+          }
+        ],
+        "place": "crepe_truck"
+      }
+    },
+    {
+      "id": "e03",
+      "shot": "CF1",
+      "caption": "対象は[[176人]]\n初対面どうし",
+      "narration": "調べたのは、百七十六人。初対面どうしの、二人組です。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.26,
+              2.16
+            ]
+          }
+        ],
+        "place": "lab_snack_table"
+      },
+      "stat": {
+        "big": "176人",
+        "lines": [
+          "初対面どうしの二人組(キャンパスで募集)"
+        ]
+      }
+    },
+    {
+      "id": "e04",
+      "shot": "CF6",
+      "caption": "[[同じお菓子]]か\n[[違うお菓子]]か",
+      "narration": "二人が、同じお菓子を食べるか、違うお菓子を食べるかは、決められていました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.19,
+              2.09
+            ]
+          }
+        ],
+        "place": "candy_shop_row"
+      }
+    },
+    {
+      "id": "e05",
+      "shot": "CF7",
+      "caption": "そのあと\n[[お金を預ける]]ゲーム",
+      "narration": "そのあと、相手にお金を預ける、ゲームをしてもらいました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.12,
+              2.02
+            ]
+          }
+        ],
+        "place": "festival_game_stall"
+      }
+    },
+    {
+      "id": "e06",
+      "shot": "CF4",
+      "caption": "預けた額が\n[[多い]]のは？",
+      "narration": "預けたお金が多かったのは、どちらの組でしょう。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.05,
+              1.95
+            ]
+          }
+        ],
+        "place": "okonomiyaki_grill"
+      }
+    },
+    {
+      "id": "e07",
+      "shot": "CF6",
+      "caption": "同じお菓子の相手に\n[[多く預けた]]",
+      "narration": "結果、同じお菓子を食べた相手には、より多くのお金を預けていました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.98,
+              1.88
+            ]
+          }
+        ],
+        "place": "onigiri_shop"
+      },
+      "stat": {
+        "big": "2.4 vs 1.9",
+        "lines": [
+          "預けた額の平均(ゲーム内のドル)・同じ vs 違う"
+        ]
+      }
+    },
+    {
+      "id": "e08",
+      "shot": "CF7",
+      "caption": "相手を\n[[近く]]に感じた",
+      "narration": "同じものを食べると、相手を近くに感じやすく、それが信頼につながったと考えられています。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.91,
+              1.81
+            ]
+          }
+        ],
+        "place": "soba_shop"
+      }
+    },
+    {
+      "id": "e09",
+      "shot": "CF4",
+      "caption": "[[交渉]]の実験でも\n差が出た",
+      "narration": "別の実験でも、同じおやつを食べた組のほうが、交渉ゲームで、ストライキの日数が少なめでした。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.84,
+              1.74
+            ]
+          }
+        ],
+        "place": "tempura_counter"
+      }
+    },
+    {
+      "id": "e10",
+      "shot": "CF6",
+      "caption": "メニューに迷ったら\n[[同じもの]]を",
+      "narration": "ひとつの提案として、メニューに迷ったら、相手と同じものにしてみましょう。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.77,
+              1.67
+            ]
+          }
+        ],
+        "place": "dim_sum_table"
+      }
+    },
+    {
+      "id": "e11",
+      "shot": "CF7",
+      "caption": "[[一品だけ]]\n同じでもOK",
+      "narration": "好みが違うなら、一品だけ同じものを頼む、でもいいと思います。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.7,
+              1.6
+            ]
+          }
+        ],
+        "place": "bubble_tea_stand"
+      }
+    },
+    {
+      "id": "e12",
+      "shot": "CF1",
+      "caption": "ただし\n[[全体の傾向]]",
+      "narration": "ただし、これは、全体の傾向です。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.63,
+              1.53
+            ]
+          }
+        ],
+        "place": "pizza_oven_shop"
+      }
+    },
+    {
+      "id": "e13",
+      "shot": "CF4",
+      "caption": "対象は\n[[初対面]]どうし",
+      "narration": "調べたのは、初対面の二人で、恋人どうしではありません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.56,
+              1.46
+            ]
+          }
+        ],
+        "place": "oden_cart"
+      }
+    },
+    {
+      "id": "e14",
+      "shot": "CF6",
+      "caption": "食べたのは\n[[お菓子]]やおやつ",
+      "narration": "食べたのも、ごはんではなく、お菓子やおやつでした。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.49,
+              1.39
+            ]
+          }
+        ],
+        "place": "festival_food_row"
+      }
+    },
+    {
+      "id": "e15",
+      "shot": "CF7",
+      "caption": "[[実験]]での結果",
+      "narration": "実験での結果なので、実際のデートで同じになるかは、分かっていません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.42,
+              1.32
+            ]
+          }
+        ],
+        "place": "donut_shop"
+      }
+    },
+    {
+      "id": "e16",
+      "shot": "CF4",
+      "caption": "[[自分で選んだ]]場合は\n調べていない",
+      "narration": "また、二人が自分で同じものを選んだ場合は、調べていません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.35,
+              1.25
+            ]
+          }
+        ],
+        "place": "rooftop_bbq"
+      }
+    },
+    {
+      "id": "e17",
+      "shot": "CF6",
+      "caption": "最近、二人で\n[[同じもの]]を食べた？",
+      "narration": "あなたが、最近、二人で同じものを食べて、おいしかったのは、何ですか？",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.28,
+              1.18
+            ]
+          }
+        ],
+        "place": "popcorn_cart_cinema"
+      }
+    },
+    {
+      "id": "e18",
+      "shot": "CF7",
+      "caption": "[[コメント]]で教えてね",
+      "narration": "コメントで、教えてくださいね。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.21,
+              1.11
+            ]
+          }
+        ],
+        "place": "ice_cream_truck_beach"
+      }
+    }
+  ]
+}

@@ -48,15 +48,15 @@ export type VideoScript = {
 };
 
 export const script: VideoScript = {
-  "title": "一緒に笑うと、どうなる？",
+  "title": "同じものを食べると、どうなる？",
   "fps": 30,
-  "durationSec": 72.91,
+  "durationSec": 82.366,
   "pairCount": 10,
   "matchStart": 0.2,
   "matchEnd": 2.6,
   "note": "心理学の研究の紹介です(個人差があります)",
   "sources": [
-    "Kurtz & Algoe (2015) Putting laughter in context: Shared laughter as behavioral indicator of relationship well-being. Personal Relationships, 22(4), 573-590 (PMC本文で確認)"
+    "Woolley & Fishbach (2017) A recipe for friendship: Similar food consumption promotes trust and cooperation. Journal of Consumer Psychology, 27(1), 1-10 (採録原稿の本文で確認)"
   ],
   "cameraKeys": [
     {
@@ -74,7 +74,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 4.358,
+      "t": 4.713,
       "pos": [
         0,
         2.3,
@@ -88,7 +88,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 4.392,
+      "t": 4.747,
       "pos": [
         0,
         1.9,
@@ -102,7 +102,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 10.221,
+      "t": 10.096,
       "pos": [
         0,
         1.8,
@@ -116,7 +116,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 10.255,
+      "t": 10.13,
       "pos": [
         0,
         3.4,
@@ -130,7 +130,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 13.49,
+      "t": 14.952,
       "pos": [
         0,
         2.8,
@@ -144,7 +144,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 13.524,
+      "t": 14.986,
       "pos": [
         5.5,
         2.2,
@@ -158,7 +158,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 17.96,
+      "t": 20.425,
       "pos": [
         4.2,
         2.0,
@@ -172,7 +172,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 17.994,
+      "t": 20.459,
       "pos": [
         0,
         2.6,
@@ -186,7 +186,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 19.738,
+      "t": 24.5,
       "pos": [
         0,
         2.3,
@@ -200,7 +200,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 19.772,
+      "t": 24.534,
       "pos": [
         0,
         1.9,
@@ -214,7 +214,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 21.453,
+      "t": 27.54,
       "pos": [
         0,
         1.8,
@@ -228,7 +228,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 21.487,
+      "t": 27.574,
       "pos": [
         5.5,
         2.2,
@@ -242,7 +242,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 24.486,
+      "t": 32.503,
       "pos": [
         4.2,
         2.0,
@@ -256,7 +256,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 24.52,
+      "t": 32.537,
       "pos": [
         0,
         2.6,
@@ -270,7 +270,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 29.023,
+      "t": 38.443,
       "pos": [
         0,
         2.3,
@@ -284,7 +284,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 29.057,
+      "t": 38.477,
       "pos": [
         0,
         1.9,
@@ -298,7 +298,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 32.796,
+      "t": 45.089,
       "pos": [
         0,
         1.8,
@@ -312,7 +312,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 32.83,
+      "t": 45.123,
       "pos": [
         5.5,
         2.2,
@@ -326,7 +326,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 37.469,
+      "t": 49.751,
       "pos": [
         4.2,
         2.0,
@@ -340,7 +340,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 37.503,
+      "t": 49.785,
       "pos": [
         0,
         2.6,
@@ -354,7 +354,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 43.685,
+      "t": 54.302,
       "pos": [
         0,
         2.3,
@@ -368,35 +368,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 43.719,
-      "pos": [
-        0,
-        1.9,
-        8.4
-      ],
-      "look": [
-        0,
-        1.25,
-        0
-      ],
-      "fov": 42
-    },
-    {
-      "t": 48.378,
-      "pos": [
-        0,
-        1.8,
-        7.2
-      ],
-      "look": [
-        0,
-        1.25,
-        0
-      ],
-      "fov": 42
-    },
-    {
-      "t": 48.412,
+      "t": 54.336,
       "pos": [
         0,
         3.4,
@@ -410,7 +382,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 51.234,
+      "t": 57.158,
       "pos": [
         0,
         2.8,
@@ -424,63 +396,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 51.268,
-      "pos": [
-        5.5,
-        2.2,
-        9.5
-      ],
-      "look": [
-        0,
-        1.1,
-        0
-      ],
-      "fov": 46
-    },
-    {
-      "t": 56.238,
-      "pos": [
-        4.2,
-        2.0,
-        8.2
-      ],
-      "look": [
-        0,
-        1.1,
-        0
-      ],
-      "fov": 44
-    },
-    {
-      "t": 56.272,
-      "pos": [
-        0,
-        2.6,
-        11
-      ],
-      "look": [
-        0,
-        1.1,
-        0
-      ],
-      "fov": 46
-    },
-    {
-      "t": 61.222,
-      "pos": [
-        0,
-        2.3,
-        9.5
-      ],
-      "look": [
-        0,
-        1.1,
-        0
-      ],
-      "fov": 46
-    },
-    {
-      "t": 61.256,
+      "t": 57.192,
       "pos": [
         0,
         1.9,
@@ -494,7 +410,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 65.647,
+      "t": 61.191,
       "pos": [
         0,
         1.8,
@@ -508,7 +424,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 65.681,
+      "t": 61.225,
       "pos": [
         5.5,
         2.2,
@@ -522,7 +438,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 69.822,
+      "t": 64.543,
       "pos": [
         4.2,
         2.0,
@@ -536,7 +452,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 69.856,
+      "t": 64.577,
       "pos": [
         0,
         2.6,
@@ -550,7 +466,91 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 72.876,
+      "t": 69.425,
+      "pos": [
+        0,
+        2.3,
+        9.5
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "t": 69.459,
+      "pos": [
+        0,
+        1.9,
+        8.4
+      ],
+      "look": [
+        0,
+        1.25,
+        0
+      ],
+      "fov": 42
+    },
+    {
+      "t": 73.673,
+      "pos": [
+        0,
+        1.8,
+        7.2
+      ],
+      "look": [
+        0,
+        1.25,
+        0
+      ],
+      "fov": 42
+    },
+    {
+      "t": 73.707,
+      "pos": [
+        5.5,
+        2.2,
+        9.5
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "t": 79.277,
+      "pos": [
+        4.2,
+        2.0,
+        8.2
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 44
+    },
+    {
+      "t": 79.311,
+      "pos": [
+        0,
+        2.6,
+        11
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "t": 82.332,
       "pos": [
         0,
         2.3,
@@ -568,10 +568,10 @@ export const script: VideoScript = {
     {
       "id": "e01",
       "start": 0.0,
-      "end": 4.392,
-      "caption": "二人で[[一緒に笑う]]\nって、大事？",
-      "narration": "二人で、一緒に笑う時間って、関係に大事だと思いますか？",
-      "audioSec": 4.312,
+      "end": 4.747,
+      "caption": "デートのごはん\n[[同じもの]]を頼む？",
+      "narration": "デートのごはん、相手と同じものを頼むと、距離は縮まると思いますか？",
+      "audioSec": 4.667,
       "cafe": {
         "pairs": [
           {
@@ -582,16 +582,16 @@ export const script: VideoScript = {
             "hearts": true
           }
         ],
-        "place": "comedy_theater_seats"
+        "place": "curry_shop_counter"
       }
     },
     {
       "id": "e02",
-      "start": 4.392,
-      "end": 10.255,
-      "caption": "[[同時に笑う]]ほど\n親密？",
-      "narration": "実は、二人が同時に笑うほど、親密さを強く感じやすい、という研究があります。",
-      "audioSec": 5.822,
+      "start": 4.747,
+      "end": 10.13,
+      "caption": "[[同じもの]]を食べた相手は\n信頼しやすい？",
+      "narration": "実は、同じものを食べた相手のほうを、信頼しやすい、という研究があります。",
+      "audioSec": 5.343,
       "cafe": {
         "pairs": [
           {
@@ -601,16 +601,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "blanket_fort_room"
+        "place": "crepe_truck"
       }
     },
     {
       "id": "e03",
-      "start": 10.255,
-      "end": 13.524,
-      "caption": "対象は[[71組]]の\nカップル",
-      "narration": "調べたのは、七十一組の、カップルです。",
-      "audioSec": 3.229,
+      "start": 10.13,
+      "end": 14.986,
+      "caption": "対象は[[176人]]\n初対面どうし",
+      "narration": "調べたのは、百七十六人。初対面どうしの、二人組です。",
+      "audioSec": 4.816,
       "cafe": {
         "pairs": [
           {
@@ -620,22 +620,22 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "takoyaki_stand"
+        "place": "lab_snack_table"
       },
       "stat": {
-        "big": "71組",
+        "big": "176人",
         "lines": [
-          "男女のカップル(20〜30代が中心)"
+          "初対面どうしの二人組(キャンパスで募集)"
         ]
       }
     },
     {
       "id": "e04",
-      "start": 13.524,
-      "end": 17.994,
-      "caption": "出会いの話を\n[[約4分]]",
-      "narration": "二人に、出会った頃の話を、四分ほど、してもらいました。",
-      "audioSec": 4.431,
+      "start": 14.986,
+      "end": 20.459,
+      "caption": "[[同じお菓子]]か\n[[違うお菓子]]か",
+      "narration": "二人が、同じお菓子を食べるか、違うお菓子を食べるかは、決められていました。",
+      "audioSec": 5.434,
       "cafe": {
         "pairs": [
           {
@@ -645,16 +645,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "gelato_shop"
+        "place": "candy_shop_row"
       }
     },
     {
       "id": "e05",
-      "start": 17.994,
-      "end": 19.772,
-      "caption": "その様子を\n[[録画]]",
-      "narration": "その様子を、録画して、",
-      "audioSec": 1.738,
+      "start": 20.459,
+      "end": 24.534,
+      "caption": "そのあと\n[[お金を預ける]]ゲーム",
+      "narration": "そのあと、相手にお金を預ける、ゲームをしてもらいました。",
+      "audioSec": 4.034,
       "cafe": {
         "pairs": [
           {
@@ -664,16 +664,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "photo_booth_row"
+        "place": "festival_game_stall"
       }
     },
     {
       "id": "e06",
-      "start": 19.772,
-      "end": 21.487,
-      "caption": "二人が[[同時]]に\n笑った場面と",
-      "narration": "二人が同時に笑った場面と、",
-      "audioSec": 1.675,
+      "start": 24.534,
+      "end": 27.574,
+      "caption": "預けた額が\n[[多い]]のは？",
+      "narration": "預けたお金が多かったのは、どちらの組でしょう。",
+      "audioSec": 3.0,
       "cafe": {
         "pairs": [
           {
@@ -683,16 +683,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "mini_golf_course"
+        "place": "okonomiyaki_grill"
       }
     },
     {
       "id": "e07",
-      "start": 21.487,
-      "end": 24.52,
-      "caption": "[[片方だけ]]が\n笑った場面を",
-      "narration": "片方だけが笑った場面を、分けて数えました。",
-      "audioSec": 2.993,
+      "start": 27.574,
+      "end": 32.537,
+      "caption": "同じお菓子の相手に\n[[多く預けた]]",
+      "narration": "結果、同じお菓子を食べた相手には、より多くのお金を預けていました。",
+      "audioSec": 4.923,
       "cafe": {
         "pairs": [
           {
@@ -702,16 +702,22 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "busker_corner"
+        "place": "onigiri_shop"
+      },
+      "stat": {
+        "big": "2.4 vs 1.9",
+        "lines": [
+          "預けた額の平均(ゲーム内のドル)・同じ vs 違う"
+        ]
       }
     },
     {
       "id": "e08",
-      "start": 24.52,
-      "end": 29.057,
-      "caption": "同時に笑う組ほど\n[[親密さが高め]]",
-      "narration": "結果、同時に笑う場面が多い組ほど、親密さが高めでした。",
-      "audioSec": 4.498,
+      "start": 32.537,
+      "end": 38.477,
+      "caption": "相手を\n[[近く]]に感じた",
+      "narration": "同じものを食べると、相手を近くに感じやすく、それが信頼につながったと考えられています。",
+      "audioSec": 5.901,
       "cafe": {
         "pairs": [
           {
@@ -721,16 +727,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "kotatsu_room"
+        "place": "soba_shop"
       }
     },
     {
       "id": "e09",
-      "start": 29.057,
-      "end": 32.83,
-      "caption": "[[支えてもらえる]]\n感覚も高め",
-      "narration": "パートナーに、支えてもらえている感覚も、高めでした。",
-      "audioSec": 3.732,
+      "start": 38.477,
+      "end": 45.123,
+      "caption": "[[交渉]]の実験でも\n差が出た",
+      "narration": "別の実験でも、同じおやつを食べた組のほうが、交渉ゲームで、ストライキの日数が少なめでした。",
+      "audioSec": 6.606,
       "cafe": {
         "pairs": [
           {
@@ -740,16 +746,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "udon_shop"
+        "place": "tempura_counter"
       }
     },
     {
       "id": "e10",
-      "start": 32.83,
-      "end": 37.503,
-      "caption": "片方だけの笑いが多いと\n[[親密さ低め]]",
-      "narration": "逆に、片方だけが笑う場面が多い組は、親密さが低めでした。",
-      "audioSec": 4.633,
+      "start": 45.123,
+      "end": 49.785,
+      "caption": "メニューに迷ったら\n[[同じもの]]を",
+      "narration": "ひとつの提案として、メニューに迷ったら、相手と同じものにしてみましょう。",
+      "audioSec": 4.622,
       "cafe": {
         "pairs": [
           {
@@ -759,36 +765,35 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "capsule_toy_row"
+        "place": "dim_sum_table"
       }
     },
     {
       "id": "e11",
-      "start": 37.503,
-      "end": 43.719,
-      "caption": "[[男性]]では\n満足度とも関連",
-      "narration": "男性では、一緒に笑うほど、関係の満足度や、続けたい気持ちも、高めでした。",
-      "audioSec": 6.176,
+      "start": 49.785,
+      "end": 54.336,
+      "caption": "[[一品だけ]]\n同じでもOK",
+      "narration": "好みが違うなら、一品だけ同じものを頼む、でもいいと思います。",
+      "audioSec": 4.511,
       "cafe": {
         "pairs": [
           {
             "gap": [
               1.7,
               1.6
-            ],
-            "talk": "L"
+            ]
           }
         ],
-        "place": "trampoline_park"
+        "place": "bubble_tea_stand"
       }
     },
     {
       "id": "e12",
-      "start": 43.719,
-      "end": 48.412,
-      "caption": "出会った頃の話を\n[[振り返る]]",
-      "narration": "ひとつの提案として、二人が出会った頃の話を、振り返ってみましょう。",
-      "audioSec": 4.653,
+      "start": 54.336,
+      "end": 57.192,
+      "caption": "ただし\n[[全体の傾向]]",
+      "narration": "ただし、これは、全体の傾向です。",
+      "audioSec": 2.816,
       "cafe": {
         "pairs": [
           {
@@ -798,16 +803,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "ropeway_cabin"
+        "place": "pizza_oven_shop"
       }
     },
     {
       "id": "e13",
-      "start": 48.412,
-      "end": 51.268,
-      "caption": "ただし\n[[全体の傾向]]",
-      "narration": "ただし、これは、全体の傾向です。",
-      "audioSec": 2.816,
+      "start": 57.192,
+      "end": 61.225,
+      "caption": "対象は\n[[初対面]]どうし",
+      "narration": "調べたのは、初対面の二人で、恋人どうしではありません。",
+      "audioSec": 3.993,
       "cafe": {
         "pairs": [
           {
@@ -817,16 +822,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "stargazing_hill"
+        "place": "oden_cart"
       }
     },
     {
       "id": "e14",
-      "start": 51.268,
-      "end": 56.272,
-      "caption": "原因までは\n[[分からない]]",
-      "narration": "笑うから良くなるのか、仲が良いから笑うのか、までは、分かっていません。",
-      "audioSec": 4.964,
+      "start": 61.225,
+      "end": 64.577,
+      "caption": "食べたのは\n[[お菓子]]やおやつ",
+      "narration": "食べたのも、ごはんではなく、お菓子やおやつでした。",
+      "audioSec": 3.312,
       "cafe": {
         "pairs": [
           {
@@ -836,16 +841,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "breakfast_nook"
+        "place": "festival_food_row"
       }
     },
     {
       "id": "e15",
-      "start": 56.272,
-      "end": 61.256,
-      "caption": "話題は\n[[楽しい話]]だけ",
-      "narration": "話題は、楽しい出会いの話だけで、ケンカの場面は、調べていません。",
-      "audioSec": 4.944,
+      "start": 64.577,
+      "end": 69.459,
+      "caption": "[[実験]]での結果",
+      "narration": "実験での結果なので、実際のデートで同じになるかは、分かっていません。",
+      "audioSec": 4.843,
       "cafe": {
         "pairs": [
           {
@@ -855,16 +860,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "carousel_plaza"
+        "place": "donut_shop"
       }
     },
     {
       "id": "e16",
-      "start": 61.256,
-      "end": 65.681,
-      "caption": "対象は\n[[20〜30代]]が中心",
-      "narration": "対象は、二十代から三十代が中心の、男女のカップルです。",
-      "audioSec": 4.385,
+      "start": 69.459,
+      "end": 73.707,
+      "caption": "[[自分で選んだ]]場合は\n調べていない",
+      "narration": "また、二人が自分で同じものを選んだ場合は、調べていません。",
+      "audioSec": 4.208,
       "cafe": {
         "pairs": [
           {
@@ -874,16 +879,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "river_cruise"
+        "place": "rooftop_bbq"
       }
     },
     {
       "id": "e17",
-      "start": 65.681,
-      "end": 69.856,
-      "caption": "最近\n[[一緒に笑った話]]は？",
-      "narration": "あなたが二人で、最近いちばん笑った話は、何ですか？",
-      "audioSec": 4.135,
+      "start": 73.707,
+      "end": 79.311,
+      "caption": "最近、二人で\n[[同じもの]]を食べた？",
+      "narration": "あなたが、最近、二人で同じものを食べて、おいしかったのは、何ですか？",
+      "audioSec": 5.564,
       "cafe": {
         "pairs": [
           {
@@ -893,13 +898,13 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "apartment_stairs_night"
+        "place": "popcorn_cart_cinema"
       }
     },
     {
       "id": "e18",
-      "start": 69.856,
-      "end": 72.91,
+      "start": 79.311,
+      "end": 82.366,
       "caption": "[[コメント]]で教えてね",
       "narration": "コメントで、教えてくださいね。",
       "audioSec": 2.114,
@@ -912,7 +917,7 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "drive_in_lot"
+        "place": "ice_cream_truck_beach"
       }
     }
   ]
