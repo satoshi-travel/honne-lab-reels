@@ -1,0 +1,329 @@
+{
+  "title": "嫌なことがあった日、ハグは？",
+  "note": "心理学の研究の紹介です(個人差があります)",
+  "sources": [
+    "Murphy, Janicki-Deverts & Cohen (2018) Receiving a hug is associated with the attenuation of negative mood that occurs on days with interpersonal conflict. PLoS ONE, 13(10), e0203522 (PMC本文で確認)"
+  ],
+  "beats": [
+    {
+      "id": "e01",
+      "shot": "CF7",
+      "caption": "嫌なことがあった日\n[[ハグ]]で変わる？",
+      "narration": "嫌なことがあった日、ハグされると、気持ちは変わると思いますか？",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.4,
+              2.3
+            ],
+            "hearts": true
+          }
+        ],
+        "place": "bus_shelter_drizzle"
+      }
+    },
+    {
+      "id": "e02",
+      "shot": "CF4",
+      "caption": "[[ハグ]]された日は\n落ち込みが小さめ",
+      "narration": "実は、嫌なことがあった日でも、ハグされた日は、気分の落ち込みが小さめだった、という研究があります。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.33,
+              2.23
+            ]
+          }
+        ],
+        "place": "office_copy_room"
+      }
+    },
+    {
+      "id": "e03",
+      "shot": "CF1",
+      "caption": "対象は[[404人]]\n18〜55歳の大人",
+      "narration": "調べたのは、十八歳から五十五歳の、四百四人の大人です。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.26,
+              2.1599999999999997
+            ]
+          }
+        ],
+        "place": "phone_booth_night"
+      },
+      "stat": {
+        "big": "404人",
+        "lines": [
+          "18〜55歳の健康な大人"
+        ]
+      }
+    },
+    {
+      "id": "e04",
+      "shot": "CF6",
+      "caption": "夜に電話で\n[[14日間]]聞き取り",
+      "narration": "毎晩、電話で、十四日間、その日のことを聞きました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.19,
+              2.09
+            ]
+          }
+        ],
+        "place": "stationery_calendar_shop"
+      }
+    },
+    {
+      "id": "e05",
+      "shot": "CF7",
+      "caption": "[[揉め事]]と[[ハグ]]と\n[[気分]]を答える",
+      "narration": "その日、誰かと揉めたか、誰かにハグされたか、そして気分を、答えてもらいました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.12,
+              2.0199999999999996
+            ]
+          }
+        ],
+        "place": "meeting_room_glass"
+      }
+    },
+    {
+      "id": "e06",
+      "shot": "CF4",
+      "caption": "揉めた日は\n[[気分が下がった]]",
+      "narration": "揉め事があった日は、嫌な気分が強くなり、前向きな気分は下がっていました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.05,
+              1.9499999999999997
+            ]
+          }
+        ],
+        "place": "office_lift_lobby"
+      }
+    },
+    {
+      "id": "e07",
+      "shot": "CF6",
+      "caption": "でも[[ハグ]]された日は\n落ち込みが小さめ",
+      "narration": "けれど、揉め事があった日でも、ハグされた日は、嫌な気分の増え方が、小さめでした。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.98,
+              1.88
+            ]
+          }
+        ],
+        "place": "genkan_doorway"
+      },
+      "stat": {
+        "big": "ハグで小さめ",
+        "lines": [
+          "揉め事があった日の、嫌な気分の増え方"
+        ]
+      }
+    },
+    {
+      "id": "e08",
+      "shot": "CF7",
+      "caption": "前向きな気分の\n下がり方も[[小さめ]]",
+      "narration": "前向きな気分の下がり方も、ハグされた日のほうが、小さめでした。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.91,
+              1.8099999999999998
+            ]
+          }
+        ],
+        "place": "living_room_sofa"
+      }
+    },
+    {
+      "id": "e09",
+      "shot": "CF4",
+      "caption": "[[次の日]]も\n差が出た",
+      "narration": "さらに、揉め事があって、ハグがなかった日は、次の日も、嫌な気分が残りやすい傾向でした。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.8399999999999999,
+              1.7399999999999998
+            ]
+          }
+        ],
+        "place": "bedroom_morning_light"
+      }
+    },
+    {
+      "id": "e10",
+      "shot": "CF1",
+      "caption": "男性も女性も\n[[同じ傾向]]",
+      "narration": "この傾向は、男性でも女性でも、同じようにみられました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.7699999999999998,
+              1.6699999999999997
+            ]
+          }
+        ],
+        "place": "balcony_night_rail"
+      }
+    },
+    {
+      "id": "e11",
+      "shot": "CF6",
+      "caption": "嫌なことがあった日は\n[[ハグしていい？]]",
+      "narration": "ひとつの提案として、嫌なことがあった日は、ハグしていい？と、聞いてみましょう。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.6999999999999997,
+              1.5999999999999996
+            ],
+            "hearts": true
+          }
+        ],
+        "place": "riverside_footbridge"
+      }
+    },
+    {
+      "id": "e12",
+      "shot": "CF7",
+      "caption": "ただし\n[[全体の傾向]]",
+      "narration": "ただし、これは、全体の傾向です。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.63,
+              1.5299999999999998
+            ]
+          }
+        ],
+        "place": "bookstore_aisle_night"
+      }
+    },
+    {
+      "id": "e13",
+      "shot": "CF4",
+      "caption": "[[誰から]]のハグかは\n調べていない",
+      "narration": "誰からのハグかは、調べていません。恋人とは限りません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.5599999999999998,
+              1.4599999999999997
+            ]
+          }
+        ],
+        "place": "coin_laundry_window"
+      }
+    },
+    {
+      "id": "e14",
+      "shot": "CF1",
+      "caption": "ハグが[[原因]]とは\n言い切れない",
+      "narration": "ハグのおかげで気分が良くなった、と言い切ることは、できません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.4899999999999998,
+              1.3899999999999997
+            ]
+          }
+        ],
+        "place": "convenience_store_night"
+      }
+    },
+    {
+      "id": "e15",
+      "shot": "CF6",
+      "caption": "揉め事の[[大きさ]]や\nハグの[[長さ]]も不明",
+      "narration": "揉め事の大きさや、ハグの長さも、調べていません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.42,
+              1.3199999999999998
+            ]
+          }
+        ],
+        "place": "umbrella_shop"
+      }
+    },
+    {
+      "id": "e16",
+      "shot": "CF7",
+      "caption": "健康な大人の\n[[自己申告]]",
+      "narration": "対象は、健康な大人で、電話での自己申告です。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.3499999999999999,
+              1.2499999999999998
+            ]
+          }
+        ],
+        "place": "tea_house_garden"
+      }
+    },
+    {
+      "id": "e17",
+      "shot": "CF4",
+      "caption": "嫌な日、何に\n[[ほっと]]する？",
+      "narration": "あなたは、嫌なことがあった日、何をしてもらうと、ほっとしますか？",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.2799999999999998,
+              1.1799999999999997
+            ]
+          }
+        ],
+        "place": "ramen_cart_night"
+      }
+    },
+    {
+      "id": "e18",
+      "shot": "CF6",
+      "caption": "[[コメント]]で教えてね",
+      "narration": "コメントで、教えてくださいね。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.2099999999999997,
+              1.1099999999999997
+            ]
+          }
+        ],
+        "place": "snowy_lamp_street"
+      }
+    }
+  ]
+}
