@@ -1,0 +1,335 @@
+{
+  "title": "ケンカのとき、「私たち」と言うと？",
+  "note": "心理学の研究の紹介です(個人差があります)",
+  "sources": [
+    "Seider, Hirschberger, Nelson & Levenson (2009) We can work it out: Age differences in relational pronouns, physiology, and behavior in marital conflict. Psychology and Aging, 24(3), 604-613 (PMC本文で確認)"
+  ],
+  "beats": [
+    {
+      "id": "e01",
+      "shot": "CF7",
+      "caption": "ケンカのとき\n[[私たち]]と言うと？",
+      "narration": "ケンカになったとき、「私たち」という言葉を使うと、何か変わると思いますか？",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.4,
+              2.3
+            ],
+            "hearts": true
+          }
+        ],
+        "place": "kitchen_sink_dusk"
+      }
+    },
+    {
+      "id": "e02",
+      "shot": "CF4",
+      "caption": "[[私たち]]が多い話し合いは\n相手が[[前向き]]",
+      "narration": "実は、話し合いの中で、「私たち」が多いほど、相手の気持ちが前向きだった、という研究があります。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.33,
+              2.23
+            ]
+          }
+        ],
+        "place": "station_platform_amber"
+      }
+    },
+    {
+      "id": "e03",
+      "shot": "CF1",
+      "caption": "[[中年]]と[[高齢]]の夫婦\n[[154組]]",
+      "narration": "調べたのは、中年と高齢の夫婦、百五十四組です。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.26,
+              2.16
+            ]
+          }
+        ],
+        "place": "carpark_roof_sunset"
+      },
+      "stat": {
+        "big": "154組",
+        "lines": [
+          "中年と高齢の夫婦"
+        ]
+      }
+    },
+    {
+      "id": "e04",
+      "shot": "CF6",
+      "caption": "意見がぶつかる話題を\n[[15分]]話し合い",
+      "narration": "意見が分かれる話題について、十五分間、話し合ってもらいました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.19,
+              2.09
+            ]
+          }
+        ],
+        "place": "kotatsu_winter_room"
+      }
+    },
+    {
+      "id": "e05",
+      "shot": "CF7",
+      "caption": "「[[私たち]]」と\n「私・あなた」を数えた",
+      "narration": "その会話の中で、「私たち」という言葉と、「私」や「あなた」という言葉が、どれくらい出たかを、数えました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.12,
+              2.02
+            ]
+          }
+        ],
+        "place": "laundry_fold_room"
+      }
+    },
+    {
+      "id": "e06",
+      "shot": "CF4",
+      "caption": "[[私たち]]が多いと\n相手の気持ちが[[前向き]]",
+      "narration": "「私たち」の割合が高いほど、相手の前向きな気持ちが、多く見られました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.05,
+              1.95
+            ]
+          }
+        ],
+        "place": "supermarket_fresh_aisle"
+      },
+      "stat": {
+        "big": "私たち多め",
+        "lines": [
+          "相手の前向きな気持ちが多め"
+        ]
+      }
+    },
+    {
+      "id": "e07",
+      "shot": "CF6",
+      "caption": "[[マイナス]]の気持ちは\n少なめ",
+      "narration": "マイナスの気持ちは、少なめでした。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.98,
+              1.88
+            ]
+          }
+        ],
+        "place": "stair_landing_light"
+      }
+    },
+    {
+      "id": "e08",
+      "shot": "CF7",
+      "caption": "相手の[[体の反応]]も\n低め",
+      "narration": "相手の、心拍や汗などの、体の反応も、低めでした。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.91,
+              1.81
+            ]
+          }
+        ],
+        "place": "veranda_plants_evening"
+      }
+    },
+    {
+      "id": "e09",
+      "shot": "CF4",
+      "caption": "「私」「あなた」が多いと\n[[マイナス]]が多め",
+      "narration": "反対に、「私」や「あなた」が多いと、二人とも、マイナスの気持ちが多めでした。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.84,
+              1.74
+            ]
+          }
+        ],
+        "place": "fishmarket_morning_stalls"
+      },
+      "stat": {
+        "big": "私・あなた多め",
+        "lines": [
+          "二人ともマイナスの気持ちが多め"
+        ]
+      }
+    },
+    {
+      "id": "e10",
+      "shot": "CF1",
+      "caption": "[[高齢]]の夫婦のほうが\n「私たち」が多め",
+      "narration": "「私たち」は、高齢の夫婦のほうが、多く使っていました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.77,
+              1.67
+            ]
+          }
+        ],
+        "place": "onsen_town_lobby"
+      }
+    },
+    {
+      "id": "e11",
+      "shot": "CF6",
+      "caption": "「あなたは」より\n[[私たちは]]どうしよう",
+      "narration": "ひとつの提案として、「あなたは」と言う代わりに、「私たちは、どうしようか」と、言ってみましょう。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.7,
+              1.6
+            ],
+            "hearts": true
+          }
+        ],
+        "place": "bike_parking_lot"
+      }
+    },
+    {
+      "id": "e12",
+      "shot": "CF7",
+      "caption": "ただし\n[[全体の傾向]]",
+      "narration": "ただし、これは、全体の傾向です。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.63,
+              1.53
+            ]
+          }
+        ],
+        "place": "hardware_aisle"
+      }
+    },
+    {
+      "id": "e13",
+      "shot": "CF4",
+      "caption": "「私たち」が[[原因]]とは\n言い切れない",
+      "narration": "「私たち」と言ったから、うまくいった、と言い切ることは、できません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.56,
+              1.46
+            ]
+          }
+        ],
+        "place": "skating_rink_edge"
+      }
+    },
+    {
+      "id": "e14",
+      "shot": "CF1",
+      "caption": "年代の差は\n[[世代の違い]]かも",
+      "narration": "年代による差は、世代の違いによる可能性もあります。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.49,
+              1.39
+            ]
+          }
+        ],
+        "place": "blossom_walkway"
+      }
+    },
+    {
+      "id": "e15",
+      "shot": "CF6",
+      "caption": "長く連れ添った\n[[初婚]]の夫婦が対象",
+      "narration": "対象は、長く連れ添った、初めての結婚の夫婦で、アメリカの一地域の人たちです。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.42,
+              1.32
+            ]
+          }
+        ],
+        "place": "trailhead_sign"
+      }
+    },
+    {
+      "id": "e16",
+      "shot": "CF7",
+      "caption": "[[夫婦]]の結果で\n恋人とは限らない",
+      "narration": "結婚している夫婦の結果で、恋人どうしとは、限りません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.35,
+              1.25
+            ]
+          }
+        ],
+        "place": "pottery_workshop"
+      }
+    },
+    {
+      "id": "e17",
+      "shot": "CF4",
+      "caption": "ケンカのとき\n最初の[[一言]]は？",
+      "narration": "あなたは、ケンカのとき、最初に、どんな一言を言いますか？",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.28,
+              1.18
+            ]
+          }
+        ],
+        "place": "bowling_lane"
+      }
+    },
+    {
+      "id": "e18",
+      "shot": "CF6",
+      "caption": "[[コメント]]で教えてね",
+      "narration": "コメントで、教えてくださいね。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.21,
+              1.11
+            ]
+          }
+        ],
+        "place": "lighthouse_pier"
+      }
+    }
+  ]
+}
