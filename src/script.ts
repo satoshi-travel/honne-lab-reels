@@ -48,15 +48,15 @@ export type VideoScript = {
 };
 
 export const script: VideoScript = {
-  "title": "ケンカのとき、「私たち」と言うと？",
+  "title": "一緒に寝ると、眠りは変わる？",
   "fps": 30,
-  "durationSec": 91.78,
+  "durationSec": 76.09,
   "pairCount": 10,
   "matchStart": 0.2,
   "matchEnd": 2.6,
   "note": "心理学の研究の紹介です(個人差があります)",
   "sources": [
-    "Seider, Hirschberger, Nelson & Levenson (2009) We can work it out: Age differences in relational pronouns, physiology, and behavior in marital conflict. Psychology and Aging, 24(3), 604-613 (PMC本文で確認)"
+    "Drews, Wallot, Brysch, Berger-Johannsen, Weinhold, Mitkidis, Baier, Lechinger, Roepstorff & Göder (2020) Bed-Sharing in Couples Is Associated With Increased and Stabilized REM Sleep and Sleep-Stage Synchronization. Frontiers in Psychiatry, 11 (本文で確認)"
   ],
   "cameraKeys": [
     {
@@ -74,7 +74,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 5.633,
+      "t": 4.157,
       "pos": [
         0,
         2.3,
@@ -88,7 +88,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 5.667,
+      "t": 4.191,
       "pos": [
         0,
         1.9,
@@ -102,7 +102,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 13.201,
+      "t": 10.283,
       "pos": [
         0,
         1.8,
@@ -116,7 +116,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 13.235,
+      "t": 10.317,
       "pos": [
         0,
         3.4,
@@ -130,7 +130,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 17.396,
+      "t": 13.893,
       "pos": [
         0,
         2.8,
@@ -144,7 +144,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 17.43,
+      "t": 13.927,
       "pos": [
         5.5,
         2.2,
@@ -158,7 +158,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 21.897,
+      "t": 18.4,
       "pos": [
         4.2,
         2.0,
@@ -172,7 +172,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 21.931,
+      "t": 18.434,
       "pos": [
         0,
         2.6,
@@ -186,7 +186,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 31.449,
+      "t": 22.042,
       "pos": [
         0,
         2.3,
@@ -200,7 +200,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 31.483,
+      "t": 22.076,
       "pos": [
         0,
         1.9,
@@ -214,7 +214,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 36.908,
+      "t": 27.382,
       "pos": [
         0,
         1.8,
@@ -228,7 +228,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 36.942,
+      "t": 27.416,
       "pos": [
         5.5,
         2.2,
@@ -242,7 +242,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 39.192,
+      "t": 31.198,
       "pos": [
         4.2,
         2.0,
@@ -256,7 +256,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 39.226,
+      "t": 31.232,
       "pos": [
         0,
         2.6,
@@ -270,7 +270,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 43.606,
+      "t": 35.246,
       "pos": [
         0,
         2.3,
@@ -284,7 +284,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 43.64,
+      "t": 35.28,
       "pos": [
         0,
         1.9,
@@ -298,7 +298,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 50.791,
+      "t": 41.193,
       "pos": [
         0,
         1.8,
@@ -312,7 +312,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 50.825,
+      "t": 41.227,
       "pos": [
         0,
         3.4,
@@ -326,7 +326,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 55.265,
+      "t": 44.934,
       "pos": [
         0,
         2.8,
@@ -340,7 +340,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 55.299,
+      "t": 44.968,
       "pos": [
         5.5,
         2.2,
@@ -354,7 +354,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 62.601,
+      "t": 49.427,
       "pos": [
         4.2,
         2.0,
@@ -368,7 +368,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 62.635,
+      "t": 49.461,
       "pos": [
         0,
         2.6,
@@ -382,7 +382,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 65.457,
+      "t": 54.306,
       "pos": [
         0,
         2.3,
@@ -396,7 +396,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 65.491,
+      "t": 54.34,
       "pos": [
         0,
         1.9,
@@ -410,7 +410,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 70.626,
+      "t": 57.162,
       "pos": [
         0,
         1.8,
@@ -424,7 +424,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 70.66,
+      "t": 57.196,
       "pos": [
         0,
         3.4,
@@ -438,7 +438,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 74.119,
+      "t": 59.674,
       "pos": [
         0,
         2.8,
@@ -452,7 +452,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 74.153,
+      "t": 59.708,
       "pos": [
         5.5,
         2.2,
@@ -466,7 +466,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 80.046,
+      "t": 64.584,
       "pos": [
         4.2,
         2.0,
@@ -480,7 +480,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 80.08,
+      "t": 64.618,
       "pos": [
         0,
         2.6,
@@ -494,7 +494,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 84.198,
+      "t": 68.793,
       "pos": [
         0,
         2.3,
@@ -508,7 +508,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 84.232,
+      "t": 68.827,
       "pos": [
         0,
         1.9,
@@ -522,7 +522,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 88.691,
+      "t": 73.001,
       "pos": [
         0,
         1.8,
@@ -536,7 +536,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 88.725,
+      "t": 73.035,
       "pos": [
         5.5,
         2.2,
@@ -550,7 +550,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 91.746,
+      "t": 76.056,
       "pos": [
         4.2,
         2.0,
@@ -568,10 +568,10 @@ export const script: VideoScript = {
     {
       "id": "e01",
       "start": 0.0,
-      "end": 5.667,
-      "caption": "ケンカのとき\n[[私たち]]と言うと？",
-      "narration": "ケンカになったとき、「私たち」という言葉を使うと、何か変わると思いますか？",
-      "audioSec": 5.587,
+      "end": 4.191,
+      "caption": "一緒に寝ると\n[[眠り]]は変わる？",
+      "narration": "好きな人と、一緒に寝ると、眠りは変わると思いますか？",
+      "audioSec": 4.111,
       "cafe": {
         "pairs": [
           {
@@ -582,16 +582,16 @@ export const script: VideoScript = {
             "hearts": true
           }
         ],
-        "place": "kitchen_sink_dusk"
+        "place": "bedroom_lamp_night"
       }
     },
     {
       "id": "e02",
-      "start": 5.667,
-      "end": 13.235,
-      "caption": "[[私たち]]が多い話し合いは\n相手が[[前向き]]",
-      "narration": "実は、話し合いの中で、「私たち」が多いほど、相手の気持ちが前向きだった、という研究があります。",
-      "audioSec": 7.528,
+      "start": 4.191,
+      "end": 10.317,
+      "caption": "並んで寝た夜は\n[[夢を見やすい眠り]]が増えた",
+      "narration": "実は、並んで寝た夜は、夢を見やすい眠りが、増えていた、という研究があります。",
+      "audioSec": 6.087,
       "cafe": {
         "pairs": [
           {
@@ -601,16 +601,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "station_platform_amber"
+        "place": "sleeper_train_cabin"
       }
     },
     {
       "id": "e03",
-      "start": 13.235,
-      "end": 17.43,
-      "caption": "[[中年]]と[[高齢]]の夫婦\n[[154組]]",
-      "narration": "調べたのは、中年と高齢の夫婦、百五十四組です。",
-      "audioSec": 4.154,
+      "start": 10.317,
+      "end": 13.927,
+      "caption": "若い[[恋人]]どうし\n[[12組]]",
+      "narration": "調べたのは、若い恋人どうし、十二組です。",
+      "audioSec": 3.57,
       "cafe": {
         "pairs": [
           {
@@ -620,22 +620,22 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "carpark_roof_sunset"
+        "place": "hotel_room_city_night"
       },
       "stat": {
-        "big": "154組",
+        "big": "12組",
         "lines": [
-          "中年と高齢の夫婦"
+          "若い恋人どうし"
         ]
       }
     },
     {
       "id": "e04",
-      "start": 17.43,
-      "end": 21.931,
-      "caption": "意見がぶつかる話題を\n[[15分]]話し合い",
-      "narration": "意見が分かれる話題について、十五分間、話し合ってもらいました。",
-      "audioSec": 4.462,
+      "start": 13.927,
+      "end": 18.434,
+      "caption": "ベッドを[[並べた夜]]と\n[[別々の夜]]を比べた",
+      "narration": "ベッドを並べて寝る夜と、別々の部屋で寝る夜を、比べました。",
+      "audioSec": 4.467,
       "cafe": {
         "pairs": [
           {
@@ -645,16 +645,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "kotatsu_winter_room"
+        "place": "ryokan_futon_room"
       }
     },
     {
       "id": "e05",
-      "start": 21.931,
-      "end": 31.483,
-      "caption": "「[[私たち]]」と\n「私・あなた」を数えた",
-      "narration": "その会話の中で、「私たち」という言葉と、「私」や「あなた」という言葉が、どれくらい出たかを、数えました。",
-      "audioSec": 9.511,
+      "start": 18.434,
+      "end": 22.076,
+      "caption": "眠りを[[機械]]で\n一晩中測った",
+      "narration": "眠りの段階は、一晩中、機械で測っています。",
+      "audioSec": 3.602,
       "cafe": {
         "pairs": [
           {
@@ -664,16 +664,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "laundry_fold_room"
+        "place": "sleep_lab_room"
       }
     },
     {
       "id": "e06",
-      "start": 31.483,
-      "end": 36.942,
-      "caption": "[[私たち]]が多いと\n相手の気持ちが[[前向き]]",
-      "narration": "「私たち」の割合が高いほど、相手の前向きな気持ちが、多く見られました。",
-      "audioSec": 5.419,
+      "start": 22.076,
+      "end": 27.416,
+      "caption": "夢を見やすい眠りが\n[[約1割]]多め",
+      "narration": "二人で寝た夜は、夢を見やすい眠りの割合が、約一割、多めでした。",
+      "audioSec": 5.3,
       "cafe": {
         "pairs": [
           {
@@ -683,22 +683,22 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "supermarket_fresh_aisle"
+        "place": "camper_van_night"
       },
       "stat": {
-        "big": "私たち多め",
+        "big": "23%と21%",
         "lines": [
-          "相手の前向きな気持ちが多め"
+          "一晩の眠りに占める割合"
         ]
       }
     },
     {
       "id": "e07",
-      "start": 36.942,
-      "end": 39.226,
-      "caption": "[[マイナス]]の気持ちは\n少なめ",
-      "narration": "マイナスの気持ちは、少なめでした。",
-      "audioSec": 2.244,
+      "start": 27.416,
+      "end": 31.232,
+      "caption": "その眠りが\n[[途切れにくい]]",
+      "narration": "その眠りが、途中で途切れる回数も、少なめでした。",
+      "audioSec": 3.776,
       "cafe": {
         "pairs": [
           {
@@ -708,16 +708,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "stair_landing_light"
+        "place": "tent_starry_field"
       }
     },
     {
       "id": "e08",
-      "start": 39.226,
-      "end": 43.64,
-      "caption": "相手の[[体の反応]]も\n低め",
-      "narration": "相手の、心拍や汗などの、体の反応も、低めでした。",
-      "audioSec": 4.374,
+      "start": 31.232,
+      "end": 35.28,
+      "caption": "二人の眠りの[[段階]]が\n[[重なる]]時間も長め",
+      "narration": "二人の眠りの段階が、同じになる時間も、長めでした。",
+      "audioSec": 4.008,
       "cafe": {
         "pairs": [
           {
@@ -727,16 +727,22 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "veranda_plants_evening"
+        "place": "hammock_lake_dusk"
+      },
+      "stat": {
+        "big": "47%と37%",
+        "lines": [
+          "眠りの段階が同じ時間"
+        ]
       }
     },
     {
       "id": "e09",
-      "start": 43.64,
-      "end": 50.825,
-      "caption": "「私」「あなた」が多いと\n[[マイナス]]が多め",
-      "narration": "反対に、「私」や「あなた」が多いと、二人とも、マイナスの気持ちが多めでした。",
-      "audioSec": 7.145,
+      "start": 35.28,
+      "end": 41.227,
+      "caption": "[[深い眠り]]の量や\n[[朝の自己評価]]は差なし",
+      "narration": "ただし、深い眠りの量や、ぐっすり眠れたかの自己評価には、差はありませんでした。",
+      "audioSec": 5.907,
       "cafe": {
         "pairs": [
           {
@@ -746,22 +752,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "fishmarket_morning_stalls"
-      },
-      "stat": {
-        "big": "私・あなた多め",
-        "lines": [
-          "二人ともマイナスの気持ちが多め"
-        ]
+        "place": "morning_bedroom_curtain"
       }
     },
     {
       "id": "e10",
-      "start": 50.825,
-      "end": 55.299,
-      "caption": "[[高齢]]の夫婦のほうが\n「私たち」が多め",
-      "narration": "「私たち」は、高齢の夫婦のほうが、多く使っていました。",
-      "audioSec": 4.433,
+      "start": 41.227,
+      "end": 44.968,
+      "caption": "体の動きは\n[[二人のほうが多め]]",
+      "narration": "体の動きは、二人で寝た夜のほうが、多めでした。",
+      "audioSec": 3.701,
       "cafe": {
         "pairs": [
           {
@@ -771,55 +771,55 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "onsen_town_lobby"
+        "place": "sofa_movie_night"
       }
     },
     {
       "id": "e11",
-      "start": 55.299,
-      "end": 62.635,
-      "caption": "「あなたは」より\n[[私たちは]]どうしよう",
-      "narration": "ひとつの提案として、「あなたは」と言う代わりに、「私たちは、どうしようか」と、言ってみましょう。",
-      "audioSec": 7.297,
+      "start": 44.968,
+      "end": 49.461,
+      "caption": "眠りの質が[[上がる]]とは\n言えない",
+      "narration": "なので、一緒に寝ると、眠りの質が上がる、とは言えません。",
+      "audioSec": 4.453,
       "cafe": {
         "pairs": [
           {
             "gap": [
               1.7,
               1.6
-            ],
-            "hearts": true
+            ]
           }
         ],
-        "place": "bike_parking_lot"
+        "place": "bedding_shop_aisle"
       }
     },
     {
       "id": "e12",
-      "start": 62.635,
-      "end": 65.491,
-      "caption": "ただし\n[[全体の傾向]]",
-      "narration": "ただし、これは、全体の傾向です。",
-      "audioSec": 2.816,
+      "start": 49.461,
+      "end": 54.34,
+      "caption": "今夜は[[おやすみ]]を\n言い合ってから寝てみる",
+      "narration": "ひとつの提案として、今夜は、おやすみを言い合ってから、寝てみましょう。",
+      "audioSec": 4.839,
       "cafe": {
         "pairs": [
           {
             "gap": [
               1.63,
               1.53
-            ]
+            ],
+            "hearts": true
           }
         ],
-        "place": "hardware_aisle"
+        "place": "fireplace_lodge_lounge"
       }
     },
     {
       "id": "e13",
-      "start": 65.491,
-      "end": 70.66,
-      "caption": "「私たち」が[[原因]]とは\n言い切れない",
-      "narration": "「私たち」と言ったから、うまくいった、と言い切ることは、できません。",
-      "audioSec": 5.129,
+      "start": 54.34,
+      "end": 57.196,
+      "caption": "ただし\n[[全体の傾向]]",
+      "narration": "ただし、これは、全体の傾向です。",
+      "audioSec": 2.816,
       "cafe": {
         "pairs": [
           {
@@ -829,16 +829,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "skating_rink_edge"
+        "place": "ferry_deck_night"
       }
     },
     {
       "id": "e14",
-      "start": 70.66,
-      "end": 74.153,
-      "caption": "年代の差は\n[[世代の違い]]かも",
-      "narration": "年代による差は、世代の違いによる可能性もあります。",
-      "audioSec": 3.453,
+      "start": 57.196,
+      "end": 59.708,
+      "caption": "[[12組]]だけの\n小さな研究",
+      "narration": "十二組だけの、小さな研究です。",
+      "audioSec": 2.472,
       "cafe": {
         "pairs": [
           {
@@ -848,16 +848,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "blossom_walkway"
+        "place": "observatory_dome"
       }
     },
     {
       "id": "e15",
-      "start": 74.153,
-      "end": 80.08,
-      "caption": "長く連れ添った\n[[初婚]]の夫婦が対象",
-      "narration": "対象は、長く連れ添った、初めての結婚の夫婦で、アメリカの一地域の人たちです。",
-      "audioSec": 5.887,
+      "start": 59.708,
+      "end": 64.618,
+      "caption": "[[若くて健康]]な人が\n[[実験室]]で寝た結果",
+      "narration": "若くて健康な人たちが、実験室で寝た結果で、自宅とは限りません。",
+      "audioSec": 4.87,
       "cafe": {
         "pairs": [
           {
@@ -867,16 +867,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "trailhead_sign"
+        "place": "rooftop_stargazing"
       }
     },
     {
       "id": "e16",
-      "start": 80.08,
-      "end": 84.232,
-      "caption": "[[夫婦]]の結果で\n恋人とは限らない",
-      "narration": "結婚している夫婦の結果で、恋人どうしとは、限りません。",
-      "audioSec": 4.112,
+      "start": 64.618,
+      "end": 68.827,
+      "caption": "夢を見やすい眠りが\n増えた[[意味]]は未調査",
+      "narration": "夢を見やすい眠りが増えて、何が良いのかは、調べていません。",
+      "audioSec": 4.169,
       "cafe": {
         "pairs": [
           {
@@ -886,16 +886,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "pottery_workshop"
+        "place": "night_market_lane"
       }
     },
     {
       "id": "e17",
-      "start": 84.232,
-      "end": 88.725,
-      "caption": "ケンカのとき\n最初の[[一言]]は？",
-      "narration": "あなたは、ケンカのとき、最初に、どんな一言を言いますか？",
-      "audioSec": 4.454,
+      "start": 68.827,
+      "end": 73.035,
+      "caption": "あなたは\n[[一緒に寝る派]]？",
+      "narration": "あなたは、誰かと一緒に寝る派ですか？ 一人で寝る派ですか？",
+      "audioSec": 4.169,
       "cafe": {
         "pairs": [
           {
@@ -905,13 +905,13 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "bowling_lane"
+        "place": "lakeside_cabin_porch"
       }
     },
     {
       "id": "e18",
-      "start": 88.725,
-      "end": 91.78,
+      "start": 73.035,
+      "end": 76.09,
       "caption": "[[コメント]]で教えてね",
       "narration": "コメントで、教えてくださいね。",
       "audioSec": 2.114,
@@ -924,7 +924,7 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "lighthouse_pier"
+        "place": "breakfast_balcony_morning"
       }
     }
   ]

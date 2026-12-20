@@ -1,0 +1,335 @@
+{
+  "title": "一緒に寝ると、眠りは変わる？",
+  "note": "心理学の研究の紹介です(個人差があります)",
+  "sources": [
+    "Drews, Wallot, Brysch, Berger-Johannsen, Weinhold, Mitkidis, Baier, Lechinger, Roepstorff & Göder (2020) Bed-Sharing in Couples Is Associated With Increased and Stabilized REM Sleep and Sleep-Stage Synchronization. Frontiers in Psychiatry, 11 (本文で確認)"
+  ],
+  "beats": [
+    {
+      "id": "e01",
+      "shot": "CF7",
+      "caption": "一緒に寝ると\n[[眠り]]は変わる？",
+      "narration": "好きな人と、一緒に寝ると、眠りは変わると思いますか？",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.4,
+              2.3
+            ],
+            "hearts": true
+          }
+        ],
+        "place": "bedroom_lamp_night"
+      }
+    },
+    {
+      "id": "e02",
+      "shot": "CF4",
+      "caption": "並んで寝た夜は\n[[夢を見やすい眠り]]が増えた",
+      "narration": "実は、並んで寝た夜は、夢を見やすい眠りが、増えていた、という研究があります。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.33,
+              2.23
+            ]
+          }
+        ],
+        "place": "sleeper_train_cabin"
+      }
+    },
+    {
+      "id": "e03",
+      "shot": "CF1",
+      "caption": "若い[[恋人]]どうし\n[[12組]]",
+      "narration": "調べたのは、若い恋人どうし、十二組です。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.26,
+              2.16
+            ]
+          }
+        ],
+        "place": "hotel_room_city_night"
+      },
+      "stat": {
+        "big": "12組",
+        "lines": [
+          "若い恋人どうし"
+        ]
+      }
+    },
+    {
+      "id": "e04",
+      "shot": "CF6",
+      "caption": "ベッドを[[並べた夜]]と\n[[別々の夜]]を比べた",
+      "narration": "ベッドを並べて寝る夜と、別々の部屋で寝る夜を、比べました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.19,
+              2.09
+            ]
+          }
+        ],
+        "place": "ryokan_futon_room"
+      }
+    },
+    {
+      "id": "e05",
+      "shot": "CF7",
+      "caption": "眠りを[[機械]]で\n一晩中測った",
+      "narration": "眠りの段階は、一晩中、機械で測っています。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.12,
+              2.02
+            ]
+          }
+        ],
+        "place": "sleep_lab_room"
+      }
+    },
+    {
+      "id": "e06",
+      "shot": "CF4",
+      "caption": "夢を見やすい眠りが\n[[約1割]]多め",
+      "narration": "二人で寝た夜は、夢を見やすい眠りの割合が、約一割、多めでした。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.05,
+              1.95
+            ]
+          }
+        ],
+        "place": "camper_van_night"
+      },
+      "stat": {
+        "big": "23%と21%",
+        "lines": [
+          "一晩の眠りに占める割合"
+        ]
+      }
+    },
+    {
+      "id": "e07",
+      "shot": "CF6",
+      "caption": "その眠りが\n[[途切れにくい]]",
+      "narration": "その眠りが、途中で途切れる回数も、少なめでした。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.98,
+              1.88
+            ]
+          }
+        ],
+        "place": "tent_starry_field"
+      }
+    },
+    {
+      "id": "e08",
+      "shot": "CF7",
+      "caption": "二人の眠りの[[段階]]が\n[[重なる]]時間も長め",
+      "narration": "二人の眠りの段階が、同じになる時間も、長めでした。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.91,
+              1.81
+            ]
+          }
+        ],
+        "place": "hammock_lake_dusk"
+      },
+      "stat": {
+        "big": "47%と37%",
+        "lines": [
+          "眠りの段階が同じ時間"
+        ]
+      }
+    },
+    {
+      "id": "e09",
+      "shot": "CF4",
+      "caption": "[[深い眠り]]の量や\n[[朝の自己評価]]は差なし",
+      "narration": "ただし、深い眠りの量や、ぐっすり眠れたかの自己評価には、差はありませんでした。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.84,
+              1.74
+            ]
+          }
+        ],
+        "place": "morning_bedroom_curtain"
+      }
+    },
+    {
+      "id": "e10",
+      "shot": "CF1",
+      "caption": "体の動きは\n[[二人のほうが多め]]",
+      "narration": "体の動きは、二人で寝た夜のほうが、多めでした。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.77,
+              1.67
+            ]
+          }
+        ],
+        "place": "sofa_movie_night"
+      }
+    },
+    {
+      "id": "e11",
+      "shot": "CF6",
+      "caption": "眠りの質が[[上がる]]とは\n言えない",
+      "narration": "なので、一緒に寝ると、眠りの質が上がる、とは言えません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.7,
+              1.6
+            ]
+          }
+        ],
+        "place": "bedding_shop_aisle"
+      }
+    },
+    {
+      "id": "e12",
+      "shot": "CF7",
+      "caption": "今夜は[[おやすみ]]を\n言い合ってから寝てみる",
+      "narration": "ひとつの提案として、今夜は、おやすみを言い合ってから、寝てみましょう。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.63,
+              1.53
+            ],
+            "hearts": true
+          }
+        ],
+        "place": "fireplace_lodge_lounge"
+      }
+    },
+    {
+      "id": "e13",
+      "shot": "CF4",
+      "caption": "ただし\n[[全体の傾向]]",
+      "narration": "ただし、これは、全体の傾向です。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.56,
+              1.46
+            ]
+          }
+        ],
+        "place": "ferry_deck_night"
+      }
+    },
+    {
+      "id": "e14",
+      "shot": "CF1",
+      "caption": "[[12組]]だけの\n小さな研究",
+      "narration": "十二組だけの、小さな研究です。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.49,
+              1.39
+            ]
+          }
+        ],
+        "place": "observatory_dome"
+      }
+    },
+    {
+      "id": "e15",
+      "shot": "CF6",
+      "caption": "[[若くて健康]]な人が\n[[実験室]]で寝た結果",
+      "narration": "若くて健康な人たちが、実験室で寝た結果で、自宅とは限りません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.42,
+              1.32
+            ]
+          }
+        ],
+        "place": "rooftop_stargazing"
+      }
+    },
+    {
+      "id": "e16",
+      "shot": "CF7",
+      "caption": "夢を見やすい眠りが\n増えた[[意味]]は未調査",
+      "narration": "夢を見やすい眠りが増えて、何が良いのかは、調べていません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.35,
+              1.25
+            ]
+          }
+        ],
+        "place": "night_market_lane"
+      }
+    },
+    {
+      "id": "e17",
+      "shot": "CF4",
+      "caption": "あなたは\n[[一緒に寝る派]]？",
+      "narration": "あなたは、誰かと一緒に寝る派ですか？ 一人で寝る派ですか？",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.28,
+              1.18
+            ]
+          }
+        ],
+        "place": "lakeside_cabin_porch"
+      }
+    },
+    {
+      "id": "e18",
+      "shot": "CF6",
+      "caption": "[[コメント]]で教えてね",
+      "narration": "コメントで、教えてくださいね。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.21,
+              1.11
+            ]
+          }
+        ],
+        "place": "breakfast_balcony_morning"
+      }
+    }
+  ]
+}
