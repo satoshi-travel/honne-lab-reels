@@ -48,15 +48,15 @@ export type VideoScript = {
 };
 
 export const script: VideoScript = {
-  "title": "一緒に寝ると、眠りは変わる？",
+  "title": "好きな人の仕草を真似すると？",
   "fps": 30,
-  "durationSec": 76.09,
+  "durationSec": 75.401,
   "pairCount": 10,
   "matchStart": 0.2,
   "matchEnd": 2.6,
   "note": "心理学の研究の紹介です(個人差があります)",
   "sources": [
-    "Drews, Wallot, Brysch, Berger-Johannsen, Weinhold, Mitkidis, Baier, Lechinger, Roepstorff & Göder (2020) Bed-Sharing in Couples Is Associated With Increased and Stabilized REM Sleep and Sleep-Stage Synchronization. Frontiers in Psychiatry, 11 (本文で確認)"
+    "Chartrand & Bargh (1999) The chameleon effect: The perception-behavior link and social interaction. Journal of Personality and Social Psychology, 76(6) (実験2の本文で確認)"
   ],
   "cameraKeys": [
     {
@@ -74,7 +74,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 4.157,
+      "t": 4.863,
       "pos": [
         0,
         2.3,
@@ -88,7 +88,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 4.191,
+      "t": 4.897,
       "pos": [
         0,
         1.9,
@@ -102,7 +102,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 10.283,
+      "t": 10.883,
       "pos": [
         0,
         1.8,
@@ -116,7 +116,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 10.317,
+      "t": 10.917,
       "pos": [
         0,
         3.4,
@@ -130,7 +130,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 13.893,
+      "t": 13.371,
       "pos": [
         0,
         2.8,
@@ -144,7 +144,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 13.927,
+      "t": 13.405,
       "pos": [
         5.5,
         2.2,
@@ -158,7 +158,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 18.4,
+      "t": 18.272,
       "pos": [
         4.2,
         2.0,
@@ -172,7 +172,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 18.434,
+      "t": 18.306,
       "pos": [
         0,
         2.6,
@@ -186,7 +186,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 22.042,
+      "t": 25.504,
       "pos": [
         0,
         2.3,
@@ -200,7 +200,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 22.076,
+      "t": 25.538,
       "pos": [
         0,
         1.9,
@@ -214,7 +214,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 27.382,
+      "t": 29.91,
       "pos": [
         0,
         1.8,
@@ -228,91 +228,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 27.416,
-      "pos": [
-        5.5,
-        2.2,
-        9.5
-      ],
-      "look": [
-        0,
-        1.1,
-        0
-      ],
-      "fov": 46
-    },
-    {
-      "t": 31.198,
-      "pos": [
-        4.2,
-        2.0,
-        8.2
-      ],
-      "look": [
-        0,
-        1.1,
-        0
-      ],
-      "fov": 44
-    },
-    {
-      "t": 31.232,
-      "pos": [
-        0,
-        2.6,
-        11
-      ],
-      "look": [
-        0,
-        1.1,
-        0
-      ],
-      "fov": 46
-    },
-    {
-      "t": 35.246,
-      "pos": [
-        0,
-        2.3,
-        9.5
-      ],
-      "look": [
-        0,
-        1.1,
-        0
-      ],
-      "fov": 46
-    },
-    {
-      "t": 35.28,
-      "pos": [
-        0,
-        1.9,
-        8.4
-      ],
-      "look": [
-        0,
-        1.25,
-        0
-      ],
-      "fov": 42
-    },
-    {
-      "t": 41.193,
-      "pos": [
-        0,
-        1.8,
-        7.2
-      ],
-      "look": [
-        0,
-        1.25,
-        0
-      ],
-      "fov": 42
-    },
-    {
-      "t": 41.227,
+      "t": 29.944,
       "pos": [
         0,
         3.4,
@@ -326,7 +242,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 44.934,
+      "t": 32.984,
       "pos": [
         0,
         2.8,
@@ -340,7 +256,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 44.968,
+      "t": 33.018,
       "pos": [
         5.5,
         2.2,
@@ -354,7 +270,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 49.427,
+      "t": 37.742,
       "pos": [
         4.2,
         2.0,
@@ -368,7 +284,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 49.461,
+      "t": 37.776,
       "pos": [
         0,
         2.6,
@@ -382,7 +298,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 54.306,
+      "t": 41.693,
       "pos": [
         0,
         2.3,
@@ -396,7 +312,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 54.34,
+      "t": 41.727,
       "pos": [
         0,
         1.9,
@@ -410,7 +326,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 57.162,
+      "t": 44.897,
       "pos": [
         0,
         1.8,
@@ -424,7 +340,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 57.196,
+      "t": 44.931,
       "pos": [
         0,
         3.4,
@@ -438,7 +354,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 59.674,
+      "t": 51.125,
       "pos": [
         0,
         2.8,
@@ -452,7 +368,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 59.708,
+      "t": 51.159,
       "pos": [
         5.5,
         2.2,
@@ -466,7 +382,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 64.584,
+      "t": 53.981,
       "pos": [
         4.2,
         2.0,
@@ -480,7 +396,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 64.618,
+      "t": 54.015,
       "pos": [
         0,
         2.6,
@@ -494,7 +410,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 68.793,
+      "t": 57.819,
       "pos": [
         0,
         2.3,
@@ -508,7 +424,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 68.827,
+      "t": 57.853,
       "pos": [
         0,
         1.9,
@@ -522,7 +438,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 73.001,
+      "t": 60.51,
       "pos": [
         0,
         1.8,
@@ -536,7 +452,35 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 73.035,
+      "t": 60.544,
+      "pos": [
+        0,
+        3.4,
+        16.5
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "t": 63.92,
+      "pos": [
+        0,
+        2.8,
+        13.5
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "t": 63.954,
       "pos": [
         5.5,
         2.2,
@@ -550,7 +494,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 76.056,
+      "t": 67.626,
       "pos": [
         4.2,
         2.0,
@@ -562,16 +506,72 @@ export const script: VideoScript = {
         0
       ],
       "fov": 44
+    },
+    {
+      "t": 67.66,
+      "pos": [
+        0,
+        2.6,
+        11
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "t": 72.312,
+      "pos": [
+        0,
+        2.3,
+        9.5
+      ],
+      "look": [
+        0,
+        1.1,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "t": 72.346,
+      "pos": [
+        0,
+        1.9,
+        8.4
+      ],
+      "look": [
+        0,
+        1.25,
+        0
+      ],
+      "fov": 42
+    },
+    {
+      "t": 75.367,
+      "pos": [
+        0,
+        1.8,
+        7.2
+      ],
+      "look": [
+        0,
+        1.25,
+        0
+      ],
+      "fov": 42
     }
   ],
   "scenes": [
     {
       "id": "e01",
       "start": 0.0,
-      "end": 4.191,
-      "caption": "一緒に寝ると\n[[眠り]]は変わる？",
-      "narration": "好きな人と、一緒に寝ると、眠りは変わると思いますか？",
-      "audioSec": 4.111,
+      "end": 4.897,
+      "caption": "好きな人の仕草を\n[[真似する]]と好かれる？",
+      "narration": "好きな人の仕草を、さりげなく真似すると、好かれやすくなると思いますか？",
+      "audioSec": 4.817,
       "cafe": {
         "pairs": [
           {
@@ -582,16 +582,16 @@ export const script: VideoScript = {
             "hearts": true
           }
         ],
-        "place": "bedroom_lamp_night"
+        "place": "bookstore_cafe_corner"
       }
     },
     {
       "id": "e02",
-      "start": 4.191,
-      "end": 10.317,
-      "caption": "並んで寝た夜は\n[[夢を見やすい眠り]]が増えた",
-      "narration": "実は、並んで寝た夜は、夢を見やすい眠りが、増えていた、という研究があります。",
-      "audioSec": 6.087,
+      "start": 4.897,
+      "end": 10.917,
+      "caption": "合わせてもらうと\n[[感じよく]]思った",
+      "narration": "実は、仕草を合わせてもらった人のほうが、相手を感じよく思った、という研究があります。",
+      "audioSec": 5.98,
       "cafe": {
         "pairs": [
           {
@@ -601,16 +601,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "sleeper_train_cabin"
+        "place": "beer_garden_terrace"
       }
     },
     {
       "id": "e03",
-      "start": 10.317,
-      "end": 13.927,
-      "caption": "若い[[恋人]]どうし\n[[12組]]",
-      "narration": "調べたのは、若い恋人どうし、十二組です。",
-      "audioSec": 3.57,
+      "start": 10.917,
+      "end": 13.405,
+      "caption": "[[学生72人]]の実験",
+      "narration": "調べたのは、学生七十二人です。",
+      "audioSec": 2.448,
       "cafe": {
         "pairs": [
           {
@@ -620,22 +620,22 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "hotel_room_city_night"
+        "place": "library_reading_room"
       },
       "stat": {
-        "big": "12組",
+        "big": "72人",
         "lines": [
-          "若い恋人どうし"
+          "学生"
         ]
       }
     },
     {
       "id": "e04",
-      "start": 13.927,
-      "end": 18.434,
-      "caption": "ベッドを[[並べた夜]]と\n[[別々の夜]]を比べた",
-      "narration": "ベッドを並べて寝る夜と、別々の部屋で寝る夜を、比べました。",
-      "audioSec": 4.467,
+      "start": 13.405,
+      "end": 18.306,
+      "caption": "初対面の相手と\n[[15分]]、写真の説明",
+      "narration": "初対面の相手と、十五分、写真を見て、説明し合いました。",
+      "audioSec": 4.861,
       "cafe": {
         "pairs": [
           {
@@ -645,16 +645,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "ryokan_futon_room"
+        "place": "photo_task_lab_room"
       }
     },
     {
       "id": "e05",
-      "start": 18.434,
-      "end": 22.076,
-      "caption": "眠りを[[機械]]で\n一晩中測った",
-      "narration": "眠りの段階は、一晩中、機械で測っています。",
-      "audioSec": 3.602,
+      "start": 18.306,
+      "end": 25.538,
+      "caption": "相手役は\n[[姿勢やしぐさ]]を合わせた",
+      "narration": "相手役は、半分の人には、姿勢やしぐさを、合わせました。残りの人には、合わせませんでした。",
+      "audioSec": 7.192,
       "cafe": {
         "pairs": [
           {
@@ -664,16 +664,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "sleep_lab_room"
+        "place": "clay_workshop_table"
       }
     },
     {
       "id": "e06",
-      "start": 22.076,
-      "end": 27.416,
-      "caption": "夢を見やすい眠りが\n[[約1割]]多め",
-      "narration": "二人で寝た夜は、夢を見やすい眠りの割合が、約一割、多めでした。",
-      "audioSec": 5.3,
+      "start": 25.538,
+      "end": 29.944,
+      "caption": "終わったあと\n[[9段階]]で採点",
+      "narration": "終わったあと、相手の感じのよさを、九段階で答えてもらいました。",
+      "audioSec": 4.366,
       "cafe": {
         "pairs": [
           {
@@ -683,22 +683,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "camper_van_night"
-      },
-      "stat": {
-        "big": "23%と21%",
-        "lines": [
-          "一晩の眠りに占める割合"
-        ]
+        "place": "museum_gallery_bench"
       }
     },
     {
       "id": "e07",
-      "start": 27.416,
-      "end": 31.232,
-      "caption": "その眠りが\n[[途切れにくい]]",
-      "narration": "その眠りが、途中で途切れる回数も、少なめでした。",
-      "audioSec": 3.776,
+      "start": 29.944,
+      "end": 33.018,
+      "caption": "合わせた人のほうが\n[[点数が高め]]",
+      "narration": "合わせてもらった人のほうが、点数が高めでした。",
+      "audioSec": 3.034,
       "cafe": {
         "pairs": [
           {
@@ -708,16 +702,22 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "tent_starry_field"
+        "place": "ice_cream_shop_summer"
+      },
+      "stat": {
+        "big": "6.6と5.9",
+        "lines": [
+          "感じのよさ(9点満点)"
+        ]
       }
     },
     {
       "id": "e08",
-      "start": 31.232,
-      "end": 35.28,
-      "caption": "二人の眠りの[[段階]]が\n[[重なる]]時間も長め",
-      "narration": "二人の眠りの段階が、同じになる時間も、長めでした。",
-      "audioSec": 4.008,
+      "start": 33.018,
+      "end": 37.776,
+      "caption": "[[話しやすさ]]も\n高め",
+      "narration": "やりとりの、スムーズさも、合わせてもらった人のほうが、高めでした。",
+      "audioSec": 4.718,
       "cafe": {
         "pairs": [
           {
@@ -727,22 +727,22 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "hammock_lake_dusk"
+        "place": "ramen_counter_night"
       },
       "stat": {
-        "big": "47%と37%",
+        "big": "6.8と6.0",
         "lines": [
-          "眠りの段階が同じ時間"
+          "スムーズさ(9点満点)"
         ]
       }
     },
     {
       "id": "e09",
-      "start": 35.28,
-      "end": 41.227,
-      "caption": "[[深い眠り]]の量や\n[[朝の自己評価]]は差なし",
-      "narration": "ただし、深い眠りの量や、ぐっすり眠れたかの自己評価には、差はありませんでした。",
-      "audioSec": 5.907,
+      "start": 37.776,
+      "end": 41.727,
+      "caption": "合わせられたと\n[[気づいた人]]はほぼゼロ",
+      "narration": "しかも、合わせられたことに気づいた人は、ほぼいませんでした。",
+      "audioSec": 3.91,
       "cafe": {
         "pairs": [
           {
@@ -752,16 +752,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "morning_bedroom_curtain"
+        "place": "kaiten_sushi_counter"
       }
     },
     {
       "id": "e10",
-      "start": 41.227,
-      "end": 44.968,
-      "caption": "体の動きは\n[[二人のほうが多め]]",
-      "narration": "体の動きは、二人で寝た夜のほうが、多めでした。",
-      "audioSec": 3.701,
+      "start": 41.727,
+      "end": 44.931,
+      "caption": "でも[[好かれる]]とは\n言い切れない",
+      "narration": "ただ、真似をすれば好かれる、とは言い切れません。",
+      "audioSec": 3.165,
       "cafe": {
         "pairs": [
           {
@@ -771,55 +771,55 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "sofa_movie_night"
+        "place": "flower_shop_front"
       }
     },
     {
       "id": "e11",
-      "start": 44.968,
-      "end": 49.461,
-      "caption": "眠りの質が[[上がる]]とは\n言えない",
-      "narration": "なので、一緒に寝ると、眠りの質が上がる、とは言えません。",
-      "audioSec": 4.453,
+      "start": 44.931,
+      "end": 51.159,
+      "caption": "さりげなく\n[[合わせて]]みる",
+      "narration": "ひとつの提案として、相手がうなずいたら、自分もうなずく。さりげなく、合わせてみましょう。",
+      "audioSec": 6.188,
       "cafe": {
         "pairs": [
           {
             "gap": [
               1.7,
               1.6
-            ]
+            ],
+            "hearts": true
           }
         ],
-        "place": "bedding_shop_aisle"
+        "place": "izakaya_tatami_booth"
       }
     },
     {
       "id": "e12",
-      "start": 49.461,
-      "end": 54.34,
-      "caption": "今夜は[[おやすみ]]を\n言い合ってから寝てみる",
-      "narration": "ひとつの提案として、今夜は、おやすみを言い合ってから、寝てみましょう。",
-      "audioSec": 4.839,
+      "start": 51.159,
+      "end": 54.015,
+      "caption": "ただし\n[[全体の傾向]]",
+      "narration": "ただし、これは、全体の傾向です。",
+      "audioSec": 2.816,
       "cafe": {
         "pairs": [
           {
             "gap": [
               1.63,
               1.53
-            ],
-            "hearts": true
+            ]
           }
         ],
-        "place": "fireplace_lodge_lounge"
+        "place": "station_platform_evening"
       }
     },
     {
       "id": "e13",
-      "start": 54.34,
-      "end": 57.196,
-      "caption": "ただし\n[[全体の傾向]]",
-      "narration": "ただし、これは、全体の傾向です。",
-      "audioSec": 2.816,
+      "start": 54.015,
+      "end": 57.853,
+      "caption": "[[初対面の学生]]の結果\n恋人どうしではない",
+      "narration": "初対面の学生どうしの結果で、恋人どうしではありません。",
+      "audioSec": 3.798,
       "cafe": {
         "pairs": [
           {
@@ -829,16 +829,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "ferry_deck_night"
+        "place": "picnic_riverbank_blanket"
       }
     },
     {
       "id": "e14",
-      "start": 57.196,
-      "end": 59.708,
-      "caption": "[[12組]]だけの\n小さな研究",
-      "narration": "十二組だけの、小さな研究です。",
-      "audioSec": 2.472,
+      "start": 57.853,
+      "end": 60.544,
+      "caption": "[[72人]]だけの\n小さな研究",
+      "narration": "七十二人だけの、小さな研究です。",
+      "audioSec": 2.652,
       "cafe": {
         "pairs": [
           {
@@ -848,16 +848,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "observatory_dome"
+        "place": "arcade_game_center"
       }
     },
     {
       "id": "e15",
-      "start": 59.708,
-      "end": 64.618,
-      "caption": "[[若くて健康]]な人が\n[[実験室]]で寝た結果",
-      "narration": "若くて健康な人たちが、実験室で寝た結果で、自宅とは限りません。",
-      "audioSec": 4.87,
+      "start": 60.544,
+      "end": 63.954,
+      "caption": "[[わざとらしい]]真似は\nわからない",
+      "narration": "わざとらしい真似が、好かれるかは、わかっていません。",
+      "audioSec": 3.369,
       "cafe": {
         "pairs": [
           {
@@ -867,16 +867,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "rooftop_stargazing"
+        "place": "karaoke_box_room"
       }
     },
     {
       "id": "e16",
-      "start": 64.618,
-      "end": 68.827,
-      "caption": "夢を見やすい眠りが\n増えた[[意味]]は未調査",
-      "narration": "夢を見やすい眠りが増えて、何が良いのかは、調べていません。",
-      "audioSec": 4.169,
+      "start": 63.954,
+      "end": 67.66,
+      "caption": "測ったのは\n[[感じのよさ]]",
+      "narration": "測ったのは、感じのよさで、恋の気持ちではありません。",
+      "audioSec": 3.667,
       "cafe": {
         "pairs": [
           {
@@ -886,16 +886,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "night_market_lane"
+        "place": "footbath_hot_spring_town"
       }
     },
     {
       "id": "e17",
-      "start": 68.827,
-      "end": 73.035,
-      "caption": "あなたは\n[[一緒に寝る派]]？",
-      "narration": "あなたは、誰かと一緒に寝る派ですか？ 一人で寝る派ですか？",
-      "audioSec": 4.169,
+      "start": 67.66,
+      "end": 72.346,
+      "caption": "つい[[真似]]して\nしまうこと、ある？",
+      "narration": "あなたは、好きな人の仕草を、つい真似してしまうこと、ありますか？",
+      "audioSec": 4.646,
       "cafe": {
         "pairs": [
           {
@@ -905,13 +905,13 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "lakeside_cabin_porch"
+        "place": "lantern_festival_street"
       }
     },
     {
       "id": "e18",
-      "start": 73.035,
-      "end": 76.09,
+      "start": 72.346,
+      "end": 75.401,
       "caption": "[[コメント]]で教えてね",
       "narration": "コメントで、教えてくださいね。",
       "audioSec": 2.114,
@@ -924,7 +924,7 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "breakfast_balcony_morning"
+        "place": "bakery_street_morning"
       }
     }
   ]
