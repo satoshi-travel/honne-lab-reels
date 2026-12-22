@@ -48,15 +48,15 @@ export type VideoScript = {
 };
 
 export const script: VideoScript = {
-  "title": "好きな人の仕草を真似すると？",
+  "title": "久しぶりの連絡、電話とメールどっち？",
   "fps": 30,
-  "durationSec": 75.401,
+  "durationSec": 71.964,
   "pairCount": 10,
   "matchStart": 0.2,
   "matchEnd": 2.6,
   "note": "心理学の研究の紹介です(個人差があります)",
   "sources": [
-    "Chartrand & Bargh (1999) The chameleon effect: The perception-behavior link and social interaction. Journal of Personality and Social Psychology, 76(6) (実験2の本文で確認)"
+    "Kumar & Epley (2021) It's surprisingly nice to hear you: Misunderstanding the impact of communication media can lead to suboptimal choices of how to connect with others. Journal of Experimental Psychology: General (実験1の論文本文で確認)"
   ],
   "cameraKeys": [
     {
@@ -74,7 +74,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 4.863,
+      "t": 6.026,
       "pos": [
         0,
         2.3,
@@ -88,7 +88,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 4.897,
+      "t": 6.06,
       "pos": [
         0,
         1.9,
@@ -102,7 +102,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 10.883,
+      "t": 11.149,
       "pos": [
         0,
         1.8,
@@ -116,7 +116,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 10.917,
+      "t": 11.183,
       "pos": [
         0,
         3.4,
@@ -130,7 +130,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 13.371,
+      "t": 14.274,
       "pos": [
         0,
         2.8,
@@ -144,7 +144,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 13.405,
+      "t": 14.308,
       "pos": [
         5.5,
         2.2,
@@ -158,7 +158,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 18.272,
+      "t": 18.276,
       "pos": [
         4.2,
         2.0,
@@ -172,7 +172,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 18.306,
+      "t": 18.31,
       "pos": [
         0,
         2.6,
@@ -186,7 +186,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 25.504,
+      "t": 22.077,
       "pos": [
         0,
         2.3,
@@ -200,7 +200,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 25.538,
+      "t": 22.111,
       "pos": [
         0,
         1.9,
@@ -214,7 +214,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 29.91,
+      "t": 25.368,
       "pos": [
         0,
         1.8,
@@ -228,7 +228,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 29.944,
+      "t": 25.402,
       "pos": [
         0,
         3.4,
@@ -242,7 +242,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 32.984,
+      "t": 29.335,
       "pos": [
         0,
         2.8,
@@ -256,7 +256,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 33.018,
+      "t": 29.369,
       "pos": [
         5.5,
         2.2,
@@ -270,7 +270,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 37.742,
+      "t": 32.583,
       "pos": [
         4.2,
         2.0,
@@ -284,7 +284,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 37.776,
+      "t": 32.617,
       "pos": [
         0,
         2.6,
@@ -298,7 +298,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 41.693,
+      "t": 37.352,
       "pos": [
         0,
         2.3,
@@ -312,7 +312,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 41.727,
+      "t": 37.386,
       "pos": [
         0,
         1.9,
@@ -326,7 +326,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 44.897,
+      "t": 41.105,
       "pos": [
         0,
         1.8,
@@ -340,7 +340,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 44.931,
+      "t": 41.139,
       "pos": [
         0,
         3.4,
@@ -354,7 +354,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 51.125,
+      "t": 48.936,
       "pos": [
         0,
         2.8,
@@ -368,7 +368,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 51.159,
+      "t": 48.97,
       "pos": [
         5.5,
         2.2,
@@ -382,7 +382,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 53.981,
+      "t": 51.792,
       "pos": [
         4.2,
         2.0,
@@ -396,7 +396,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 54.015,
+      "t": 51.826,
       "pos": [
         0,
         2.6,
@@ -410,7 +410,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 57.819,
+      "t": 55.61,
       "pos": [
         0,
         2.3,
@@ -424,7 +424,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 57.853,
+      "t": 55.644,
       "pos": [
         0,
         1.9,
@@ -438,7 +438,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 60.51,
+      "t": 59.079,
       "pos": [
         0,
         1.8,
@@ -452,7 +452,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 60.544,
+      "t": 59.113,
       "pos": [
         0,
         3.4,
@@ -466,7 +466,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 63.92,
+      "t": 62.014,
       "pos": [
         0,
         2.8,
@@ -480,7 +480,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 63.954,
+      "t": 62.048,
       "pos": [
         5.5,
         2.2,
@@ -494,7 +494,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 67.626,
+      "t": 64.713,
       "pos": [
         4.2,
         2.0,
@@ -508,7 +508,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 67.66,
+      "t": 64.747,
       "pos": [
         0,
         2.6,
@@ -522,7 +522,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 72.312,
+      "t": 68.876,
       "pos": [
         0,
         2.3,
@@ -536,7 +536,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 72.346,
+      "t": 68.91,
       "pos": [
         0,
         1.9,
@@ -550,7 +550,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 75.367,
+      "t": 71.93,
       "pos": [
         0,
         1.8,
@@ -568,10 +568,10 @@ export const script: VideoScript = {
     {
       "id": "e01",
       "start": 0.0,
-      "end": 4.897,
-      "caption": "好きな人の仕草を\n[[真似する]]と好かれる？",
-      "narration": "好きな人の仕草を、さりげなく真似すると、好かれやすくなると思いますか？",
-      "audioSec": 4.817,
+      "end": 6.06,
+      "caption": "好きな人に\n久しぶりの連絡は\n[[電話]]とメール？",
+      "narration": "久しぶりに、連絡したい人がいます。メールと電話、どっちが距離が縮まると思いますか？",
+      "audioSec": 5.98,
       "cafe": {
         "pairs": [
           {
@@ -582,16 +582,16 @@ export const script: VideoScript = {
             "hearts": true
           }
         ],
-        "place": "bookstore_cafe_corner"
+        "place": "study_desk_night_glow"
       }
     },
     {
       "id": "e02",
-      "start": 4.897,
-      "end": 10.917,
-      "caption": "合わせてもらうと\n[[感じよく]]思った",
-      "narration": "実は、仕草を合わせてもらった人のほうが、相手を感じよく思った、という研究があります。",
-      "audioSec": 5.98,
+      "start": 6.06,
+      "end": 11.183,
+      "caption": "[[電話]]のほうが\nつながりが強め",
+      "narration": "実は、電話で話したほうが、つながりが強かった、という研究があります。",
+      "audioSec": 5.083,
       "cafe": {
         "pairs": [
           {
@@ -601,16 +601,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "beer_garden_terrace"
+        "place": "commuter_train_morning"
       }
     },
     {
       "id": "e03",
-      "start": 10.917,
-      "end": 13.405,
-      "caption": "[[学生72人]]の実験",
-      "narration": "調べたのは、学生七十二人です。",
-      "audioSec": 2.448,
+      "start": 11.183,
+      "end": 14.308,
+      "caption": "[[大学生200人]]の実験",
+      "narration": "調べたのは、大学生、二百人です。",
+      "audioSec": 3.085,
       "cafe": {
         "pairs": [
           {
@@ -620,22 +620,22 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "library_reading_room"
+        "place": "campus_cafeteria_noon"
       },
       "stat": {
-        "big": "72人",
+        "big": "200人",
         "lines": [
-          "学生"
+          "大学生"
         ]
       }
     },
     {
       "id": "e04",
-      "start": 13.405,
-      "end": 18.306,
-      "caption": "初対面の相手と\n[[15分]]、写真の説明",
-      "narration": "初対面の相手と、十五分、写真を見て、説明し合いました。",
-      "audioSec": 4.861,
+      "start": 14.308,
+      "end": 18.31,
+      "caption": "数年ぶりの\n[[昔の友だち]]に連絡",
+      "narration": "数年ぶりの、昔の友だちに、連絡してもらいました。",
+      "audioSec": 3.962,
       "cafe": {
         "pairs": [
           {
@@ -645,16 +645,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "photo_task_lab_room"
+        "place": "school_corridor_lockers"
       }
     },
     {
       "id": "e05",
-      "start": 18.306,
-      "end": 25.538,
-      "caption": "相手役は\n[[姿勢やしぐさ]]を合わせた",
-      "narration": "相手役は、半分の人には、姿勢やしぐさを、合わせました。残りの人には、合わせませんでした。",
-      "audioSec": 7.192,
+      "start": 18.31,
+      "end": 22.111,
+      "caption": "電話かメールか\n[[くじ]]で決めた",
+      "narration": "電話にするか、メールにするかは、くじ引きで決めました。",
+      "audioSec": 3.761,
       "cafe": {
         "pairs": [
           {
@@ -664,16 +664,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "clay_workshop_table"
+        "place": "mailbox_street_corner"
       }
     },
     {
       "id": "e06",
-      "start": 25.538,
-      "end": 29.944,
-      "caption": "終わったあと\n[[9段階]]で採点",
-      "narration": "終わったあと、相手の感じのよさを、九段階で答えてもらいました。",
-      "audioSec": 4.366,
+      "start": 22.111,
+      "end": 25.402,
+      "caption": "一週間後に答えたのは\n[[103人]]",
+      "narration": "一週間後の調査に答えたのは、百三人でした。",
+      "audioSec": 3.251,
       "cafe": {
         "pairs": [
           {
@@ -683,16 +683,22 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "museum_gallery_bench"
+        "place": "dormitory_lounge_evening"
+      },
+      "stat": {
+        "big": "103人",
+        "lines": [
+          "一週間後に回答"
+        ]
       }
     },
     {
       "id": "e07",
-      "start": 29.944,
-      "end": 33.018,
-      "caption": "合わせた人のほうが\n[[点数が高め]]",
-      "narration": "合わせてもらった人のほうが、点数が高めでした。",
-      "audioSec": 3.034,
+      "start": 25.402,
+      "end": 29.369,
+      "caption": "電話の人のほうが\n[[少し高め]]",
+      "narration": "電話の人のほうが、つながりの強さが、少し高めでした。",
+      "audioSec": 3.926,
       "cafe": {
         "pairs": [
           {
@@ -702,22 +708,22 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "ice_cream_shop_summer"
+        "place": "hot_cocoa_stand_winter"
       },
       "stat": {
-        "big": "6.6と5.9",
+        "big": "5.3と4.6",
         "lines": [
-          "感じのよさ(9点満点)"
+          "つながりの強さ(9点満点)"
         ]
       }
     },
     {
       "id": "e08",
-      "start": 33.018,
-      "end": 37.776,
-      "caption": "[[話しやすさ]]も\n高め",
-      "narration": "やりとりの、スムーズさも、合わせてもらった人のほうが、高めでした。",
-      "audioSec": 4.718,
+      "start": 29.369,
+      "end": 32.617,
+      "caption": "[[気まずさ]]は\nほぼ同じ",
+      "narration": "気まずさは、電話もメールも、ほぼ同じでした。",
+      "audioSec": 3.208,
       "cafe": {
         "pairs": [
           {
@@ -727,22 +733,22 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "ramen_counter_night"
+        "place": "rooftop_water_tower_dusk"
       },
       "stat": {
-        "big": "6.8と6.0",
+        "big": "5.6と5.5",
         "lines": [
-          "スムーズさ(9点満点)"
+          "気まずさ(9点満点)"
         ]
       }
     },
     {
       "id": "e09",
-      "start": 37.776,
-      "end": 41.727,
-      "caption": "合わせられたと\n[[気づいた人]]はほぼゼロ",
-      "narration": "しかも、合わせられたことに気づいた人は、ほぼいませんでした。",
-      "audioSec": 3.91,
+      "start": 32.617,
+      "end": 37.386,
+      "caption": "でも始める前は\n[[電話が気まずい]]予想",
+      "narration": "でも、始める前は、電話のほうが気まずいと、予想していました。",
+      "audioSec": 4.729,
       "cafe": {
         "pairs": [
           {
@@ -752,16 +758,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "kaiten_sushi_counter"
+        "place": "pet_shop_window"
       }
     },
     {
       "id": "e10",
-      "start": 41.727,
-      "end": 44.931,
-      "caption": "でも[[好かれる]]とは\n言い切れない",
-      "narration": "ただ、真似をすれば好かれる、とは言い切れません。",
-      "audioSec": 3.165,
+      "start": 37.386,
+      "end": 41.139,
+      "caption": "電話なら距離が\n縮まる、とは[[言い切れない]]",
+      "narration": "ただ、電話をすれば距離が縮まる、とは言い切れません。",
+      "audioSec": 3.713,
       "cafe": {
         "pairs": [
           {
@@ -771,16 +777,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "flower_shop_front"
+        "place": "cycling_road_dawn"
       }
     },
     {
       "id": "e11",
-      "start": 44.931,
-      "end": 51.159,
-      "caption": "さりげなく\n[[合わせて]]みる",
-      "narration": "ひとつの提案として、相手がうなずいたら、自分もうなずく。さりげなく、合わせてみましょう。",
-      "audioSec": 6.188,
+      "start": 41.139,
+      "end": 48.97,
+      "caption": "短い電話を\n[[かけてみる]]",
+      "narration": "ひとつの提案として、気になる人に、短い電話をかけてみる。気まずさは、思ったほど、変わらないかもしれません。",
+      "audioSec": 7.791,
       "cafe": {
         "pairs": [
           {
@@ -791,13 +797,13 @@ export const script: VideoScript = {
             "hearts": true
           }
         ],
-        "place": "izakaya_tatami_booth"
+        "place": "charging_cafe_counter"
       }
     },
     {
       "id": "e12",
-      "start": 51.159,
-      "end": 54.015,
+      "start": 48.97,
+      "end": 51.826,
       "caption": "ただし\n[[全体の傾向]]",
       "narration": "ただし、これは、全体の傾向です。",
       "audioSec": 2.816,
@@ -810,16 +816,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "station_platform_evening"
+        "place": "art_supply_store"
       }
     },
     {
       "id": "e13",
-      "start": 54.015,
-      "end": 57.853,
-      "caption": "[[初対面の学生]]の結果\n恋人どうしではない",
-      "narration": "初対面の学生どうしの結果で、恋人どうしではありません。",
-      "audioSec": 3.798,
+      "start": 51.826,
+      "end": 55.644,
+      "caption": "[[昔の友だち]]の話で\n恋の相手ではない",
+      "narration": "昔の友だちへの連絡の結果で、恋の相手ではありません。",
+      "audioSec": 3.778,
       "cafe": {
         "pairs": [
           {
@@ -829,16 +835,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "picnic_riverbank_blanket"
+        "place": "level_crossing_sunset"
       }
     },
     {
       "id": "e14",
-      "start": 57.853,
-      "end": 60.544,
-      "caption": "[[72人]]だけの\n小さな研究",
-      "narration": "七十二人だけの、小さな研究です。",
-      "audioSec": 2.652,
+      "start": 55.644,
+      "end": 59.113,
+      "caption": "答えた[[103人]]の\n小さな研究",
+      "narration": "答えた、百三人だけの、小さな研究です。",
+      "audioSec": 3.429,
       "cafe": {
         "pairs": [
           {
@@ -848,16 +854,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "arcade_game_center"
+        "place": "pool_bleachers_indoor"
       }
     },
     {
       "id": "e15",
-      "start": 60.544,
-      "end": 63.954,
-      "caption": "[[わざとらしい]]真似は\nわからない",
-      "narration": "わざとらしい真似が、好かれるかは、わかっていません。",
-      "audioSec": 3.369,
+      "start": 59.113,
+      "end": 62.048,
+      "caption": "差は[[それほど大きく]]\nありません",
+      "narration": "電話の差は、それほど、大きくありません。",
+      "audioSec": 2.894,
       "cafe": {
         "pairs": [
           {
@@ -867,16 +873,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "karaoke_box_room"
+        "place": "night_bus_terminal"
       }
     },
     {
       "id": "e16",
-      "start": 63.954,
-      "end": 67.66,
-      "caption": "測ったのは\n[[感じのよさ]]",
-      "narration": "測ったのは、感じのよさで、恋の気持ちではありません。",
-      "audioSec": 3.667,
+      "start": 62.048,
+      "end": 64.747,
+      "caption": "[[声のおかげ]]かは\nわからない",
+      "narration": "声のおかげかどうかは、はっきりしていません。",
+      "audioSec": 2.659,
       "cafe": {
         "pairs": [
           {
@@ -886,16 +892,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "footbath_hot_spring_town"
+        "place": "temple_garden_bench"
       }
     },
     {
       "id": "e17",
-      "start": 67.66,
-      "end": 72.346,
-      "caption": "つい[[真似]]して\nしまうこと、ある？",
-      "narration": "あなたは、好きな人の仕草を、つい真似してしまうこと、ありますか？",
-      "audioSec": 4.646,
+      "start": 64.747,
+      "end": 68.91,
+      "caption": "あなたは\n[[電話派]]？[[メール派]]？",
+      "narration": "あなたは、電話派ですか？ それとも、メール派ですか？",
+      "audioSec": 4.123,
       "cafe": {
         "pairs": [
           {
@@ -905,13 +911,13 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "lantern_festival_street"
+        "place": "christmas_market_square"
       }
     },
     {
       "id": "e18",
-      "start": 72.346,
-      "end": 75.401,
+      "start": 68.91,
+      "end": 71.964,
       "caption": "[[コメント]]で教えてね",
       "narration": "コメントで、教えてくださいね。",
       "audioSec": 2.114,
@@ -924,7 +930,7 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "bakery_street_morning"
+        "place": "sunrise_cafe_terrace"
       }
     }
   ]

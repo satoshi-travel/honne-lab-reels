@@ -3,6 +3,7 @@ import { Doll, Heart } from "./Doll";
 import { easeInOutCubic } from "./layout";
 import type { CafePair, SceneDef } from "./script";
 import { Backdrop3, P3_LOOK, P3_PLACES, type P3Place } from "./Places3";
+import { Backdrop20, P20_LOOK, P20_PLACES, type P20Place } from "./Places20";
 import { Backdrop19, P19_LOOK, P19_PLACES, type P19Place } from "./Places19";
 import { Backdrop18, P18_LOOK, P18_PLACES, type P18Place } from "./Places18";
 import { Backdrop17, P17_LOOK, P17_PLACES, type P17Place } from "./Places17";
@@ -21,7 +22,7 @@ import { Backdrop5, P5_LOOK, P5_PLACES, type P5Place } from "./Places5";
 import { Backdrop4, P4_LOOK, P4_PLACES, type P4Place } from "./Places4";
 import { Backdrop2, CoasterCart, NEW_LOOK, NEW_PLACES, NEW_STAGE, type NewPlace } from "./Places2";
 
-export type Place = "cafe" | "street" | "dinner" | "bar" | "sunset" | "night" | "park" | "aquarium" | "rain" | "fireworks" | NewPlace | P3Place | P4Place | P5Place | P6Place | P7Place | P8Place | P9Place | P10Place | P11Place | P12Place | P13Place | P14Place | P15Place | P16Place | P17Place | P18Place | P19Place;
+export type Place = "cafe" | "street" | "dinner" | "bar" | "sunset" | "night" | "park" | "aquarium" | "rain" | "fireworks" | NewPlace | P3Place | P4Place | P5Place | P6Place | P7Place | P8Place | P9Place | P10Place | P11Place | P12Place | P13Place | P14Place | P15Place | P16Place | P17Place | P18Place | P19Place | P20Place;
 
 export const PLACE_LOOK: Record<string, { bg: string; fog: string; amb: number; ambColor: string; dir: number; dirColor: string; dirPos: [number, number, number] }> = {
   cafe: { bg: "#a8d4f6", fog: "#cfe6f7", amb: 0.85, ambColor: "#ffffff", dir: 1.5, dirColor: "#ffffff", dirPos: [7, 14, 9] },
@@ -53,6 +54,7 @@ Object.assign(PLACE_LOOK, P16_LOOK);
 Object.assign(PLACE_LOOK, P17_LOOK);
 Object.assign(PLACE_LOOK, P18_LOOK);
 Object.assign(PLACE_LOOK, P19_LOOK);
+Object.assign(PLACE_LOOK, P20_LOOK);
 
 const mod = (a: number, n: number) => ((a % n) + n) % n;
 
@@ -629,6 +631,7 @@ export const PlaceBackdrop: React.FC<{ place: Place; frame: number }> = ({ place
     case "fireworks":
       return <Fireworks frame={frame} />;
     default:
+      if ((P20_PLACES as readonly string[]).includes(place)) return <Backdrop20 place={place as P20Place} frame={frame} />;
       if ((P19_PLACES as readonly string[]).includes(place)) return <Backdrop19 place={place as P19Place} frame={frame} />;
       if ((P18_PLACES as readonly string[]).includes(place)) return <Backdrop18 place={place as P18Place} frame={frame} />;
       if ((P17_PLACES as readonly string[]).includes(place)) return <Backdrop17 place={place as P17Place} frame={frame} />;
@@ -662,7 +665,7 @@ export const PlaceStage: React.FC<{ scene: SceneDef; t: number; frame: number; p
   const cafe = scene.cafe!;
   const p = Math.min(1, Math.max(0, (t - scene.start) / Math.max(0.1, scene.end - scene.start)));
   const e = easeInOutCubic(p);
-  const ns = (P3_PLACES as readonly string[]).includes(place) || (P5_PLACES as readonly string[]).includes(place) || (P6_PLACES as readonly string[]).includes(place) || (P7_PLACES as readonly string[]).includes(place) || (P8_PLACES as readonly string[]).includes(place) || (P9_PLACES as readonly string[]).includes(place) || (P10_PLACES as readonly string[]).includes(place) || (P11_PLACES as readonly string[]).includes(place) || (P12_PLACES as readonly string[]).includes(place) || (P13_PLACES as readonly string[]).includes(place) || (P14_PLACES as readonly string[]).includes(place) || (P15_PLACES as readonly string[]).includes(place) || (P16_PLACES as readonly string[]).includes(place) || (P17_PLACES as readonly string[]).includes(place) || (P18_PLACES as readonly string[]).includes(place) || (P19_PLACES as readonly string[]).includes(place) || (P4_PLACES as readonly string[]).includes(place) ? { mode: "front" as const, y: 0 } : (NEW_PLACES as readonly string[]).includes(place) ? NEW_STAGE[place as NewPlace] : null;
+  const ns = (P3_PLACES as readonly string[]).includes(place) || (P5_PLACES as readonly string[]).includes(place) || (P6_PLACES as readonly string[]).includes(place) || (P7_PLACES as readonly string[]).includes(place) || (P8_PLACES as readonly string[]).includes(place) || (P9_PLACES as readonly string[]).includes(place) || (P10_PLACES as readonly string[]).includes(place) || (P11_PLACES as readonly string[]).includes(place) || (P12_PLACES as readonly string[]).includes(place) || (P13_PLACES as readonly string[]).includes(place) || (P14_PLACES as readonly string[]).includes(place) || (P15_PLACES as readonly string[]).includes(place) || (P16_PLACES as readonly string[]).includes(place) || (P17_PLACES as readonly string[]).includes(place) || (P18_PLACES as readonly string[]).includes(place) || (P19_PLACES as readonly string[]).includes(place) || (P20_PLACES as readonly string[]).includes(place) || (P4_PLACES as readonly string[]).includes(place) ? { mode: "front" as const, y: 0 } : (NEW_PLACES as readonly string[]).includes(place) ? NEW_STAGE[place as NewPlace] : null;
   const mode: "face" | "walk" | "watch" | "close" | "cart" | "bench" | "front" = ns
     ? ns.mode
     : place === "street" ? "walk" : place === "sunset" || place === "night" || place === "aquarium" || place === "fireworks" ? "watch" : place === "rain" ? "close" : "face";
