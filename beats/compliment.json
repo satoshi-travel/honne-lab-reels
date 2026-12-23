@@ -1,0 +1,335 @@
+{
+  "title": "好きな人を褒めたら、引かれる？",
+  "note": "心理学の研究の紹介です(個人差があります)",
+  "sources": [
+    "Boothby & Bohns (2021) Why a simple act of kindness is not as simple as it seems: Underestimating the positive impact of our compliments on others. Personality and Social Psychology Bulletin, 47(5), 826-840 (論文の要約と本文で確認)"
+  ],
+  "beats": [
+    {
+      "id": "e01",
+      "shot": "CF7",
+      "caption": "好きな人の\n服、素敵だな。\n[[褒めたら]]引かれる？",
+      "narration": "好きな人の服が、素敵だなと思った。でも、褒めたら、引かれませんか？",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.4,
+              2.3
+            ],
+            "hearts": true
+          }
+        ],
+        "place": "sidewalk_cafe_autumn"
+      }
+    },
+    {
+      "id": "e02",
+      "shot": "CF4",
+      "caption": "褒められた人は\n[[思ったより嬉しい]]",
+      "narration": "実は、褒められた人は、褒めた人が思うより、嬉しかった、という研究があります。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.33,
+              2.23
+            ]
+          }
+        ],
+        "place": "boutique_clothes_rack"
+      }
+    },
+    {
+      "id": "e03",
+      "shot": "CF1",
+      "caption": "[[見知らぬ人]]の服を\n褒めてもらった",
+      "narration": "大学の構内で、すれ違った見知らぬ人の服を、褒めてもらいました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.26,
+              2.16
+            ]
+          }
+        ],
+        "place": "campus_clock_tower_gate"
+      }
+    },
+    {
+      "id": "e04",
+      "shot": "CF6",
+      "caption": "褒めたのは\n[[身につけたもの]]が多め",
+      "narration": "褒めたのは、服や、アクセサリーなど、身につけたものが、多めでした。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.19,
+              2.09
+            ]
+          }
+        ],
+        "place": "stone_steps_alley"
+      }
+    },
+    {
+      "id": "e05",
+      "shot": "CF7",
+      "caption": "褒めた人に\n[[相手の気持ち]]を予想",
+      "narration": "褒めた人には、相手がどう感じるか、予想もしてもらいました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.12,
+              2.02
+            ]
+          }
+        ],
+        "place": "hair_salon_mirror"
+      }
+    },
+    {
+      "id": "e06",
+      "shot": "CF4",
+      "caption": "嬉しさは\n[[予想より高め]]",
+      "narration": "すると、褒められた人の嬉しさは、褒めた人の予想より、高めでした。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.05,
+              1.95
+            ]
+          }
+        ],
+        "place": "office_stairwell_window"
+      },
+      "stat": {
+        "big": "4.7と3.9",
+        "lines": [
+          "嬉しさ 実際と予想(7点満点)"
+        ]
+      }
+    },
+    {
+      "id": "e07",
+      "shot": "CF1",
+      "caption": "[[いやな気持ち]]も\n予想してもらった",
+      "narration": "別の実験では、相手がいやな気持ちになるかも、予想してもらいました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.98,
+              1.88
+            ]
+          }
+        ],
+        "place": "shoe_store_bench"
+      }
+    },
+    {
+      "id": "e08",
+      "shot": "CF6",
+      "caption": "予想は[[4.2]]\n実際は[[2.4]]",
+      "narration": "褒めた人の予想は、四点二。でも、褒められた人の実際は、二点四でした。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.91,
+              1.81
+            ]
+          }
+        ],
+        "place": "coffee_roastery_bar"
+      },
+      "stat": {
+        "big": "4.2と2.4",
+        "lines": [
+          "いやな気持ち 予想と実際(7点満点)"
+        ]
+      }
+    },
+    {
+      "id": "e09",
+      "shot": "CF7",
+      "caption": "褒める側は\n[[心配しすぎ]]",
+      "narration": "つまり、褒める側は、嫌がられるのを、心配しすぎていました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.84,
+              1.74
+            ]
+          }
+        ],
+        "place": "skate_park_dusk"
+      }
+    },
+    {
+      "id": "e10",
+      "shot": "CF4",
+      "caption": "褒めた人の気分も\n[[上がった]]",
+      "narration": "しかも、褒めた人の気分は、褒める前より、褒めたあとのほうが、高くなっていました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.77,
+              1.67
+            ]
+          }
+        ],
+        "place": "chapel_courtyard"
+      },
+      "stat": {
+        "big": "4.1から5.3",
+        "lines": [
+          "褒めた人の気分(7点満点)"
+        ]
+      }
+    },
+    {
+      "id": "e11",
+      "shot": "CF1",
+      "caption": "背景は[[不安]]と\n[[うまく言えるか]]の心配",
+      "narration": "背景には、知らない人と話す不安と、うまく褒められるか、という心配がありました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.7,
+              1.6
+            ],
+            "hearts": true
+          }
+        ],
+        "place": "gift_wrapping_counter"
+      }
+    },
+    {
+      "id": "e12",
+      "shot": "CF6",
+      "caption": "気づいたことを\n[[ひとこと]]褒めてみる",
+      "narration": "ひとつの提案として、気づいたことを、短く、ひとこと褒めてみる。思ったより、引かれないかもしれません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.63,
+              1.53
+            ]
+          }
+        ],
+        "place": "tailor_shop_window"
+      }
+    },
+    {
+      "id": "e13",
+      "shot": "CF7",
+      "caption": "ただし\n[[全体の傾向]]",
+      "narration": "ただし、これは、全体の傾向です。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.56,
+              1.46
+            ]
+          }
+        ],
+        "place": "maple_tunnel_walk"
+      }
+    },
+    {
+      "id": "e14",
+      "shot": "CF4",
+      "caption": "見知らぬ人への\n[[ふつうの褒め言葉]]",
+      "narration": "見知らぬ人への、ふつうの褒め言葉の結果です。恋愛の含みがある言葉は、対象外です。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.49,
+              1.39
+            ]
+          }
+        ],
+        "place": "juice_bar_counter"
+      }
+    },
+    {
+      "id": "e15",
+      "shot": "CF1",
+      "caption": "おもに[[同性]]どうしの\n小さな実験",
+      "narration": "おもに、同性どうしの、小さな実験です。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.42,
+              1.32
+            ]
+          }
+        ],
+        "place": "roller_rink_disco"
+      }
+    },
+    {
+      "id": "e16",
+      "shot": "CF6",
+      "caption": "礼儀で[[やさしく]]\n答えた可能性も",
+      "narration": "褒められた人が、礼儀で、やさしく答えた可能性もあります。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.35,
+              1.25
+            ]
+          }
+        ],
+        "place": "ticket_hall_station"
+      }
+    },
+    {
+      "id": "e17",
+      "shot": "CF7",
+      "caption": "あなたは\n[[褒める]]派？[[褒められる]]派？",
+      "narration": "あなたは、好きな人を、褒めるほうですか？ 褒められるほうが、うれしいですか？",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.28,
+              1.18
+            ]
+          }
+        ],
+        "place": "observation_tower_lobby"
+      }
+    },
+    {
+      "id": "e18",
+      "shot": "CF4",
+      "caption": "[[コメント]]で教えてね",
+      "narration": "コメントで、教えてくださいね。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.21,
+              1.11
+            ]
+          }
+        ],
+        "place": "harbor_crane_night"
+      }
+    }
+  ]
+}
