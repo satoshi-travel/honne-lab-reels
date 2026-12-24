@@ -1,0 +1,324 @@
+{
+  "title": "プレゼントは、高いほど喜ばれる？",
+  "note": "心理学の研究の紹介です(個人差があります)",
+  "sources": [
+    "Flynn & Adams (2009) Money can't buy love: Asymmetric beliefs about gift price and feelings of appreciation. Journal of Experimental Social Psychology, 45(2), 404-409 (論文の要旨で確認)"
+  ],
+  "beats": [
+    {
+      "id": "e01",
+      "shot": "CF7",
+      "caption": "彼の誕生日。\n[[高い]]プレゼントほど\n喜ばれる？",
+      "narration": "彼の誕生日。プレゼントは、高いものほど、喜ばれると思いますか？",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.4,
+              2.3
+            ],
+            "hearts": true
+          }
+        ],
+        "place": "department_gift_floor"
+      }
+    },
+    {
+      "id": "e02",
+      "shot": "CF4",
+      "caption": "贈る側は[[高いほど]]と思う\nもらう側は[[違う]]",
+      "narration": "実は、贈る人は、高いほど喜ばれると考えがち。でも、もらった人は、ちがった、という研究があります。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.33,
+              2.23
+            ]
+          }
+        ],
+        "place": "jewelry_case_boutique"
+      }
+    },
+    {
+      "id": "e03",
+      "shot": "CF1",
+      "caption": "[[三つの実験]]で\n比べました",
+      "narration": "三つの実験で、贈る側と、もらう側の考えを、比べました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.26,
+              2.16
+            ]
+          }
+        ],
+        "place": "handmade_craft_market"
+      }
+    },
+    {
+      "id": "e04",
+      "shot": "CF6",
+      "caption": "贈る側は\n[[思いやり]]が伝わると予想",
+      "narration": "贈る側は、高いプレゼントほど、思いやりが伝わると、考えていました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.19,
+              2.09
+            ]
+          }
+        ],
+        "place": "flower_shop_bucket"
+      }
+    },
+    {
+      "id": "e05",
+      "shot": "CF7",
+      "caption": "でも、もらう側の\n[[感謝]]は値段と関係なし",
+      "narration": "でも、もらった人の感謝は、値段とは、つながっていませんでした。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.12,
+              2.02
+            ]
+          }
+        ],
+        "place": "chocolate_shop_counter"
+      },
+      "stat": {
+        "big": "値段と感謝",
+        "lines": [
+          "もらった人は 関係なし"
+        ]
+      }
+    },
+    {
+      "id": "e06",
+      "shot": "CF4",
+      "caption": "実験室でも\n[[現実の場面]]でも",
+      "narration": "実験室でも、現実の場面でも、同じでした。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.05,
+              1.95
+            ]
+          }
+        ],
+        "place": "stationery_shop_aisle"
+      }
+    },
+    {
+      "id": "e07",
+      "shot": "CF1",
+      "caption": "もらう側のときの\n[[経験]]を活かせない？",
+      "narration": "贈る側になると、自分がもらう側だったときの経験を、うまく使えていないのかもしれません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.98,
+              1.88
+            ]
+          }
+        ],
+        "place": "record_shop_crates"
+      }
+    },
+    {
+      "id": "e08",
+      "shot": "CF6",
+      "caption": "値段で気持ちを\n[[伝えなくていい]]かも",
+      "narration": "つまり、値段で、気持ちを伝えようとしなくても、いいのかもしれません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.91,
+              1.81
+            ]
+          }
+        ],
+        "place": "bakery_morning"
+      }
+    },
+    {
+      "id": "e09",
+      "shot": "CF7",
+      "caption": "予算を\n[[むりに上げない]]",
+      "narration": "ひとつの提案として、予算は、むりに上げない。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.84,
+              1.74
+            ]
+          }
+        ],
+        "place": "balcony_apartment_evening"
+      }
+    },
+    {
+      "id": "e10",
+      "shot": "CF4",
+      "caption": "最近の[[ひとこと]]を\n思い出す",
+      "narration": "相手が最近、口にしていたことを、思い出してみる。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.77,
+              1.67
+            ]
+          }
+        ],
+        "place": "living_room_sofa_night"
+      }
+    },
+    {
+      "id": "e11",
+      "shot": "CF1",
+      "caption": "[[相手のため]]に選んだと\n伝える",
+      "narration": "小さくても、あなたのことを考えて選んだよ、と伝える。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.7,
+              1.6
+            ],
+            "hearts": true
+          }
+        ],
+        "place": "kitchen_cooking_night"
+      }
+    },
+    {
+      "id": "e12",
+      "shot": "CF6",
+      "caption": "ただし\n[[全体の傾向]]",
+      "narration": "ただし、これは、全体の傾向です。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.63,
+              1.53
+            ]
+          }
+        ],
+        "place": "rooftop_garden_dusk"
+      }
+    },
+    {
+      "id": "e13",
+      "shot": "CF7",
+      "caption": "[[恋人]]に限った結果かは\n確かめられていない",
+      "narration": "恋人への贈り物に限った結果かどうかは、確かめられていません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.56,
+              1.46
+            ]
+          }
+        ],
+        "place": "bus_stop_evening"
+      }
+    },
+    {
+      "id": "e14",
+      "shot": "CF4",
+      "caption": "国や関係で\n[[変わる]]かも",
+      "narration": "国や、二人の関係によって、結果が変わるかもしれません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.49,
+              1.39
+            ]
+          }
+        ],
+        "place": "riverside_cycling_path"
+      }
+    },
+    {
+      "id": "e15",
+      "shot": "CF1",
+      "caption": "高価な贈り物が\n[[悪い]]わけではない",
+      "narration": "高いプレゼントが、悪い、という意味でもありません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.42,
+              1.32
+            ]
+          }
+        ],
+        "place": "greenhouse_botanical"
+      }
+    },
+    {
+      "id": "e16",
+      "shot": "CF6",
+      "caption": "[[高い]]？[[小さくても気持ち]]？",
+      "narration": "あなたは、高いプレゼントと、気持ちのこもった小さな贈り物、どちらがうれしいですか？",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.35,
+              1.25
+            ]
+          }
+        ],
+        "place": "pottery_kiln_workshop"
+      }
+    },
+    {
+      "id": "e17",
+      "shot": "CF7",
+      "caption": "[[コメント]]で教えてね",
+      "narration": "コメントで、教えてくださいね。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.28,
+              1.18
+            ]
+          }
+        ],
+        "place": "night_market_stalls"
+      }
+    },
+    {
+      "id": "e18",
+      "shot": "CF4",
+      "caption": "最後まで\n[[ありがとう]]",
+      "narration": "最後まで、見てくれて、ありがとう。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.21,
+              1.11
+            ],
+            "hearts": true
+          }
+        ],
+        "place": "lighthouse_cliff_night"
+      }
+    }
+  ]
+}

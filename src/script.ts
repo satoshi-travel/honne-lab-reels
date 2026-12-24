@@ -48,15 +48,15 @@ export type VideoScript = {
 };
 
 export const script: VideoScript = {
-  "title": "好きな人を褒めたら、引かれる？",
+  "title": "プレゼントは、高いほど喜ばれる？",
   "fps": 30,
-  "durationSec": 89.059,
+  "durationSec": 79.371,
   "pairCount": 10,
   "matchStart": 0.2,
   "matchEnd": 2.6,
   "note": "心理学の研究の紹介です(個人差があります)",
   "sources": [
-    "Boothby & Bohns (2021) Why a simple act of kindness is not as simple as it seems: Underestimating the positive impact of our compliments on others. Personality and Social Psychology Bulletin, 47(5), 826-840 (論文の要約と本文で確認)"
+    "Flynn & Adams (2009) Money can't buy love: Asymmetric beliefs about gift price and feelings of appreciation. Journal of Experimental Social Psychology, 45(2), 404-409 (論文の要旨で確認)"
   ],
   "cameraKeys": [
     {
@@ -74,7 +74,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 5.368,
+      "t": 5.132,
       "pos": [
         0,
         2.3,
@@ -88,7 +88,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 5.402,
+      "t": 5.166,
       "pos": [
         0,
         1.9,
@@ -102,7 +102,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 11.261,
+      "t": 13.307,
       "pos": [
         0,
         1.8,
@@ -116,7 +116,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 11.295,
+      "t": 13.341,
       "pos": [
         0,
         3.4,
@@ -130,7 +130,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 15.843,
+      "t": 18.267,
       "pos": [
         0,
         2.8,
@@ -144,7 +144,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 15.877,
+      "t": 18.301,
       "pos": [
         5.5,
         2.2,
@@ -158,7 +158,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 21.154,
+      "t": 23.531,
       "pos": [
         4.2,
         2.0,
@@ -172,7 +172,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 21.188,
+      "t": 23.565,
       "pos": [
         0,
         2.6,
@@ -186,7 +186,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 25.321,
+      "t": 28.161,
       "pos": [
         0,
         2.3,
@@ -200,7 +200,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 25.355,
+      "t": 28.195,
       "pos": [
         0,
         1.9,
@@ -214,7 +214,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 30.319,
+      "t": 31.712,
       "pos": [
         0,
         1.8,
@@ -228,7 +228,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 30.353,
+      "t": 31.746,
       "pos": [
         0,
         3.4,
@@ -242,7 +242,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 34.94,
+      "t": 37.576,
       "pos": [
         0,
         2.8,
@@ -256,7 +256,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 34.974,
+      "t": 37.61,
       "pos": [
         5.5,
         2.2,
@@ -270,7 +270,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 40.93,
+      "t": 42.479,
       "pos": [
         4.2,
         2.0,
@@ -284,7 +284,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 40.964,
+      "t": 42.513,
       "pos": [
         0,
         2.6,
@@ -298,7 +298,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 45.477,
+      "t": 45.794,
       "pos": [
         0,
         2.3,
@@ -312,7 +312,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 45.511,
+      "t": 45.828,
       "pos": [
         0,
         1.9,
@@ -326,7 +326,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 51.325,
+      "t": 49.363,
       "pos": [
         0,
         1.8,
@@ -340,7 +340,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 51.359,
+      "t": 49.397,
       "pos": [
         0,
         3.4,
@@ -354,7 +354,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 57.195,
+      "t": 53.151,
       "pos": [
         0,
         2.8,
@@ -368,7 +368,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 57.229,
+      "t": 53.185,
       "pos": [
         5.5,
         2.2,
@@ -382,7 +382,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 64.448,
+      "t": 56.007,
       "pos": [
         4.2,
         2.0,
@@ -396,7 +396,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 64.482,
+      "t": 56.041,
       "pos": [
         0,
         2.6,
@@ -410,7 +410,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 67.303,
+      "t": 60.116,
       "pos": [
         0,
         2.3,
@@ -424,7 +424,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 67.337,
+      "t": 60.15,
       "pos": [
         0,
         1.9,
@@ -438,7 +438,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 73.356,
+      "t": 64.235,
       "pos": [
         0,
         1.8,
@@ -452,7 +452,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 73.39,
+      "t": 64.269,
       "pos": [
         0,
         3.4,
@@ -466,7 +466,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 76.535,
+      "t": 67.763,
       "pos": [
         0,
         2.8,
@@ -480,7 +480,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 76.569,
+      "t": 67.797,
       "pos": [
         5.5,
         2.2,
@@ -494,7 +494,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 80.468,
+      "t": 73.642,
       "pos": [
         4.2,
         2.0,
@@ -508,7 +508,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 80.502,
+      "t": 73.676,
       "pos": [
         0,
         2.6,
@@ -522,7 +522,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 85.97,
+      "t": 75.797,
       "pos": [
         0,
         2.3,
@@ -536,7 +536,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 86.004,
+      "t": 75.831,
       "pos": [
         0,
         1.9,
@@ -550,7 +550,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 89.025,
+      "t": 79.337,
       "pos": [
         0,
         1.8,
@@ -568,10 +568,10 @@ export const script: VideoScript = {
     {
       "id": "e01",
       "start": 0.0,
-      "end": 5.402,
-      "caption": "好きな人の\n服、素敵だな。\n[[褒めたら]]引かれる？",
-      "narration": "好きな人の服が、素敵だなと思った。でも、褒めたら、引かれませんか？",
-      "audioSec": 5.322,
+      "end": 5.166,
+      "caption": "彼の誕生日。\n[[高い]]プレゼントほど\n喜ばれる？",
+      "narration": "彼の誕生日。プレゼントは、高いものほど、喜ばれると思いますか？",
+      "audioSec": 5.086,
       "cafe": {
         "pairs": [
           {
@@ -582,16 +582,16 @@ export const script: VideoScript = {
             "hearts": true
           }
         ],
-        "place": "sidewalk_cafe_autumn"
+        "place": "department_gift_floor"
       }
     },
     {
       "id": "e02",
-      "start": 5.402,
-      "end": 11.295,
-      "caption": "褒められた人は\n[[思ったより嬉しい]]",
-      "narration": "実は、褒められた人は、褒めた人が思うより、嬉しかった、という研究があります。",
-      "audioSec": 5.853,
+      "start": 5.166,
+      "end": 13.341,
+      "caption": "贈る側は[[高いほど]]と思う\nもらう側は[[違う]]",
+      "narration": "実は、贈る人は、高いほど喜ばれると考えがち。でも、もらった人は、ちがった、という研究があります。",
+      "audioSec": 8.136,
       "cafe": {
         "pairs": [
           {
@@ -601,16 +601,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "boutique_clothes_rack"
+        "place": "jewelry_case_boutique"
       }
     },
     {
       "id": "e03",
-      "start": 11.295,
-      "end": 15.877,
-      "caption": "[[見知らぬ人]]の服を\n褒めてもらった",
-      "narration": "大学の構内で、すれ違った見知らぬ人の服を、褒めてもらいました。",
-      "audioSec": 4.543,
+      "start": 13.341,
+      "end": 18.301,
+      "caption": "[[三つの実験]]で\n比べました",
+      "narration": "三つの実験で、贈る側と、もらう側の考えを、比べました。",
+      "audioSec": 4.919,
       "cafe": {
         "pairs": [
           {
@@ -620,16 +620,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "campus_clock_tower_gate"
+        "place": "handmade_craft_market"
       }
     },
     {
       "id": "e04",
-      "start": 15.877,
-      "end": 21.188,
-      "caption": "褒めたのは\n[[身につけたもの]]が多め",
-      "narration": "褒めたのは、服や、アクセサリーなど、身につけたものが、多めでした。",
-      "audioSec": 5.27,
+      "start": 18.301,
+      "end": 23.565,
+      "caption": "贈る側は\n[[思いやり]]が伝わると予想",
+      "narration": "贈る側は、高いプレゼントほど、思いやりが伝わると、考えていました。",
+      "audioSec": 5.224,
       "cafe": {
         "pairs": [
           {
@@ -639,16 +639,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "stone_steps_alley"
+        "place": "flower_shop_bucket"
       }
     },
     {
       "id": "e05",
-      "start": 21.188,
-      "end": 25.355,
-      "caption": "褒めた人に\n[[相手の気持ち]]を予想",
-      "narration": "褒めた人には、相手がどう感じるか、予想もしてもらいました。",
-      "audioSec": 4.127,
+      "start": 23.565,
+      "end": 28.195,
+      "caption": "でも、もらう側の\n[[感謝]]は値段と関係なし",
+      "narration": "でも、もらった人の感謝は、値段とは、つながっていませんでした。",
+      "audioSec": 4.591,
       "cafe": {
         "pairs": [
           {
@@ -658,16 +658,22 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "hair_salon_mirror"
+        "place": "chocolate_shop_counter"
+      },
+      "stat": {
+        "big": "値段と感謝",
+        "lines": [
+          "もらった人は 関係なし"
+        ]
       }
     },
     {
       "id": "e06",
-      "start": 25.355,
-      "end": 30.353,
-      "caption": "嬉しさは\n[[予想より高め]]",
-      "narration": "すると、褒められた人の嬉しさは、褒めた人の予想より、高めでした。",
-      "audioSec": 4.958,
+      "start": 28.195,
+      "end": 31.746,
+      "caption": "実験室でも\n[[現実の場面]]でも",
+      "narration": "実験室でも、現実の場面でも、同じでした。",
+      "audioSec": 3.51,
       "cafe": {
         "pairs": [
           {
@@ -677,22 +683,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "office_stairwell_window"
-      },
-      "stat": {
-        "big": "4.7と3.9",
-        "lines": [
-          "嬉しさ 実際と予想(7点満点)"
-        ]
+        "place": "stationery_shop_aisle"
       }
     },
     {
       "id": "e07",
-      "start": 30.353,
-      "end": 34.974,
-      "caption": "[[いやな気持ち]]も\n予想してもらった",
-      "narration": "別の実験では、相手がいやな気持ちになるかも、予想してもらいました。",
-      "audioSec": 4.581,
+      "start": 31.746,
+      "end": 37.61,
+      "caption": "もらう側のときの\n[[経験]]を活かせない？",
+      "narration": "贈る側になると、自分がもらう側だったときの経験を、うまく使えていないのかもしれません。",
+      "audioSec": 5.825,
       "cafe": {
         "pairs": [
           {
@@ -702,16 +702,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "shoe_store_bench"
+        "place": "record_shop_crates"
       }
     },
     {
       "id": "e08",
-      "start": 34.974,
-      "end": 40.964,
-      "caption": "予想は[[4.2]]\n実際は[[2.4]]",
-      "narration": "褒めた人の予想は、四点二。でも、褒められた人の実際は、二点四でした。",
-      "audioSec": 5.95,
+      "start": 37.61,
+      "end": 42.513,
+      "caption": "値段で気持ちを\n[[伝えなくていい]]かも",
+      "narration": "つまり、値段で、気持ちを伝えようとしなくても、いいのかもしれません。",
+      "audioSec": 4.863,
       "cafe": {
         "pairs": [
           {
@@ -721,22 +721,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "coffee_roastery_bar"
-      },
-      "stat": {
-        "big": "4.2と2.4",
-        "lines": [
-          "いやな気持ち 予想と実際(7点満点)"
-        ]
+        "place": "bakery_morning"
       }
     },
     {
       "id": "e09",
-      "start": 40.964,
-      "end": 45.511,
-      "caption": "褒める側は\n[[心配しすぎ]]",
-      "narration": "つまり、褒める側は、嫌がられるのを、心配しすぎていました。",
-      "audioSec": 4.507,
+      "start": 42.513,
+      "end": 45.828,
+      "caption": "予算を\n[[むりに上げない]]",
+      "narration": "ひとつの提案として、予算は、むりに上げない。",
+      "audioSec": 3.274,
       "cafe": {
         "pairs": [
           {
@@ -746,16 +740,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "skate_park_dusk"
+        "place": "balcony_apartment_evening"
       }
     },
     {
       "id": "e10",
-      "start": 45.511,
-      "end": 51.359,
-      "caption": "褒めた人の気分も\n[[上がった]]",
-      "narration": "しかも、褒めた人の気分は、褒める前より、褒めたあとのほうが、高くなっていました。",
-      "audioSec": 5.807,
+      "start": 45.828,
+      "end": 49.397,
+      "caption": "最近の[[ひとこと]]を\n思い出す",
+      "narration": "相手が最近、口にしていたことを、思い出してみる。",
+      "audioSec": 3.53,
       "cafe": {
         "pairs": [
           {
@@ -765,22 +759,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "chapel_courtyard"
-      },
-      "stat": {
-        "big": "4.1から5.3",
-        "lines": [
-          "褒めた人の気分(7点満点)"
-        ]
+        "place": "living_room_sofa_night"
       }
     },
     {
       "id": "e11",
-      "start": 51.359,
-      "end": 57.229,
-      "caption": "背景は[[不安]]と\n[[うまく言えるか]]の心配",
-      "narration": "背景には、知らない人と話す不安と、うまく褒められるか、という心配がありました。",
-      "audioSec": 5.831,
+      "start": 49.397,
+      "end": 53.185,
+      "caption": "[[相手のため]]に選んだと\n伝える",
+      "narration": "小さくても、あなたのことを考えて選んだよ、と伝える。",
+      "audioSec": 3.748,
       "cafe": {
         "pairs": [
           {
@@ -791,16 +779,16 @@ export const script: VideoScript = {
             "hearts": true
           }
         ],
-        "place": "gift_wrapping_counter"
+        "place": "kitchen_cooking_night"
       }
     },
     {
       "id": "e12",
-      "start": 57.229,
-      "end": 64.482,
-      "caption": "気づいたことを\n[[ひとこと]]褒めてみる",
-      "narration": "ひとつの提案として、気づいたことを、短く、ひとこと褒めてみる。思ったより、引かれないかもしれません。",
-      "audioSec": 7.212,
+      "start": 53.185,
+      "end": 56.041,
+      "caption": "ただし\n[[全体の傾向]]",
+      "narration": "ただし、これは、全体の傾向です。",
+      "audioSec": 2.816,
       "cafe": {
         "pairs": [
           {
@@ -810,16 +798,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "tailor_shop_window"
+        "place": "rooftop_garden_dusk"
       }
     },
     {
       "id": "e13",
-      "start": 64.482,
-      "end": 67.337,
-      "caption": "ただし\n[[全体の傾向]]",
-      "narration": "ただし、これは、全体の傾向です。",
-      "audioSec": 2.816,
+      "start": 56.041,
+      "end": 60.15,
+      "caption": "[[恋人]]に限った結果かは\n確かめられていない",
+      "narration": "恋人への贈り物に限った結果かどうかは、確かめられていません。",
+      "audioSec": 4.069,
       "cafe": {
         "pairs": [
           {
@@ -829,16 +817,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "maple_tunnel_walk"
+        "place": "bus_stop_evening"
       }
     },
     {
       "id": "e14",
-      "start": 67.337,
-      "end": 73.39,
-      "caption": "見知らぬ人への\n[[ふつうの褒め言葉]]",
-      "narration": "見知らぬ人への、ふつうの褒め言葉の結果です。恋愛の含みがある言葉は、対象外です。",
-      "audioSec": 6.013,
+      "start": 60.15,
+      "end": 64.269,
+      "caption": "国や関係で\n[[変わる]]かも",
+      "narration": "国や、二人の関係によって、結果が変わるかもしれません。",
+      "audioSec": 4.079,
       "cafe": {
         "pairs": [
           {
@@ -848,16 +836,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "juice_bar_counter"
+        "place": "riverside_cycling_path"
       }
     },
     {
       "id": "e15",
-      "start": 73.39,
-      "end": 76.569,
-      "caption": "おもに[[同性]]どうしの\n小さな実験",
-      "narration": "おもに、同性どうしの、小さな実験です。",
-      "audioSec": 3.139,
+      "start": 64.269,
+      "end": 67.797,
+      "caption": "高価な贈り物が\n[[悪い]]わけではない",
+      "narration": "高いプレゼントが、悪い、という意味でもありません。",
+      "audioSec": 3.488,
       "cafe": {
         "pairs": [
           {
@@ -867,16 +855,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "roller_rink_disco"
+        "place": "greenhouse_botanical"
       }
     },
     {
       "id": "e16",
-      "start": 76.569,
-      "end": 80.502,
-      "caption": "礼儀で[[やさしく]]\n答えた可能性も",
-      "narration": "褒められた人が、礼儀で、やさしく答えた可能性もあります。",
-      "audioSec": 3.893,
+      "start": 67.797,
+      "end": 73.676,
+      "caption": "[[高い]]？[[小さくても気持ち]]？",
+      "narration": "あなたは、高いプレゼントと、気持ちのこもった小さな贈り物、どちらがうれしいですか？",
+      "audioSec": 5.84,
       "cafe": {
         "pairs": [
           {
@@ -886,16 +874,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "ticket_hall_station"
+        "place": "pottery_kiln_workshop"
       }
     },
     {
       "id": "e17",
-      "start": 80.502,
-      "end": 86.004,
-      "caption": "あなたは\n[[褒める]]派？[[褒められる]]派？",
-      "narration": "あなたは、好きな人を、褒めるほうですか？ 褒められるほうが、うれしいですか？",
-      "audioSec": 5.462,
+      "start": 73.676,
+      "end": 75.831,
+      "caption": "[[コメント]]で教えてね",
+      "narration": "コメントで、教えてくださいね。",
+      "audioSec": 2.114,
       "cafe": {
         "pairs": [
           {
@@ -905,26 +893,27 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "observation_tower_lobby"
+        "place": "night_market_stalls"
       }
     },
     {
       "id": "e18",
-      "start": 86.004,
-      "end": 89.059,
-      "caption": "[[コメント]]で教えてね",
-      "narration": "コメントで、教えてくださいね。",
-      "audioSec": 2.114,
+      "start": 75.831,
+      "end": 79.371,
+      "caption": "最後まで\n[[ありがとう]]",
+      "narration": "最後まで、見てくれて、ありがとう。",
+      "audioSec": 2.6,
       "cafe": {
         "pairs": [
           {
             "gap": [
               1.21,
               1.11
-            ]
+            ],
+            "hearts": true
           }
         ],
-        "place": "harbor_crane_night"
+        "place": "lighthouse_cliff_night"
       }
     }
   ]
