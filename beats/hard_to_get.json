@@ -1,0 +1,325 @@
+{
+  "title": "追いかけたくなる＝好き？そっけない人が気になる理由",
+  "note": "心理学の研究の紹介です(個人差があります)",
+  "sources": [
+    "Dai, Dong & Jia (2014) When does playing hard to get increase romantic attraction? Journal of Experimental Psychology: General, 143, 521-526 (要旨で確認)"
+  ],
+  "beats": [
+    {
+      "id": "e01",
+      "shot": "CF7",
+      "caption": "なかなか振り向かない人が\n[[気になる]]",
+      "narration": "なかなか、振り向いてくれない人が、なぜか気になる。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.4,
+              2.3
+            ],
+            "hearts": true
+          }
+        ],
+        "place": "window_seat_rainy_cafe"
+      }
+    },
+    {
+      "id": "e02",
+      "shot": "CF4",
+      "caption": "それって本当に\n[[好き]]だから？",
+      "narration": "それって、本当に、好きだから？",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.33,
+              2.23
+            ]
+          }
+        ],
+        "place": "bookshop_poster_corner"
+      }
+    },
+    {
+      "id": "e03",
+      "shot": "CF1",
+      "caption": "[[追いかけたい]]と\n[[好き]]は別かも",
+      "narration": "実は、追いかけたくなる気持ちと、好きになる気持ちは、別かもしれない、という研究があります。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.26,
+              2.16
+            ]
+          }
+        ],
+        "place": "pottery_studio_afternoon"
+      }
+    },
+    {
+      "id": "e04",
+      "shot": "CF6",
+      "caption": "男子大学生が\n[[デート]]を体験",
+      "narration": "男子大学生が、デートの物語を読んだり、短いデートをしたりしました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.19,
+              2.09
+            ]
+          }
+        ],
+        "place": "campus_noticeboard_hall"
+      }
+    },
+    {
+      "id": "e05",
+      "shot": "CF7",
+      "caption": "相手の女性は\n[[二通り]]",
+      "narration": "相手の女性は、二通り。気持ちを見せてくれる人と、そっけなくて、つかみどころのない人。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.12,
+              2.02
+            ]
+          }
+        ],
+        "place": "speed_date_round_tables"
+      },
+      "stat": {
+        "big": "相手は2通り",
+        "lines": [
+          "気持ちを見せる人",
+          "そっけない人"
+        ]
+      }
+    },
+    {
+      "id": "e06",
+      "shot": "CF4",
+      "caption": "つれない人には\n[[追いかけたい]]気持ち",
+      "narration": "つれない人には、追いかけたい気持ちが、強くなりました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.05,
+              1.95
+            ]
+          }
+        ],
+        "place": "cinema_lobby_popcorn"
+      }
+    },
+    {
+      "id": "e07",
+      "shot": "CF1",
+      "caption": "でも[[好感]]は\n見せてくれる人が上",
+      "narration": "でも、好感は、気持ちを見せてくれる人のほうが、高かったのです。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.98,
+              1.88
+            ]
+          }
+        ],
+        "place": "riverside_bike_path"
+      }
+    },
+    {
+      "id": "e08",
+      "shot": "CF6",
+      "caption": "追いかけたくなるのは\n[[もともと気に入った]]人だけ",
+      "narration": "ただし、追いかけたくなったのは、もともと、その人を気に入っていた人だけ。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.91,
+              1.81
+            ]
+          }
+        ],
+        "place": "flower_market_morning"
+      }
+    },
+    {
+      "id": "e09",
+      "shot": "CF7",
+      "caption": "たまたま会った相手は\n[[両方下がった]]",
+      "narration": "たまたま、割り当てられた相手では、つれないと、追いかけたい気持ちも、好感も、下がりました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.84,
+              1.74
+            ]
+          }
+        ],
+        "place": "bus_stop_dusk"
+      }
+    },
+    {
+      "id": "e10",
+      "shot": "CF4",
+      "caption": "[[ドキドキ]]と\n[[心地いい]]は別",
+      "narration": "つまり、焦らされるドキドキと、一緒にいて心地いいは、別かもしれません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.77,
+              1.67
+            ]
+          }
+        ],
+        "place": "arcade_claw_machines"
+      }
+    },
+    {
+      "id": "e11",
+      "shot": "CF1",
+      "caption": "追いかけたい時は\n[[少し立ち止まる]]",
+      "narration": "ひとつの提案として、追いかけたい気持ちが強いときは、少し、立ち止まる。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.7,
+              1.6
+            ],
+            "hearts": true
+          }
+        ],
+        "place": "tea_room_garden_walk"
+      }
+    },
+    {
+      "id": "e12",
+      "shot": "CF6",
+      "caption": "会ったあと\n[[ほっとした？]][[疲れた？]]",
+      "narration": "会ったあとに、ほっとしたか、疲れたか、思い返してみる。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.63,
+              1.53
+            ]
+          }
+        ],
+        "place": "bedroom_window_night"
+      }
+    },
+    {
+      "id": "e13",
+      "shot": "CF7",
+      "caption": "ただし\n[[男子大学生]]の結果",
+      "narration": "ただし、これは、男子大学生の結果です。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.56,
+              1.46
+            ]
+          }
+        ],
+        "place": "university_courtyard_fountain"
+      }
+    },
+    {
+      "id": "e14",
+      "shot": "CF4",
+      "caption": "駆け引きを\n[[すすめる]]意味ではない",
+      "narration": "駆け引きを、すすめる、という意味でもありません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.49,
+              1.39
+            ]
+          }
+        ],
+        "place": "chess_plaza_park"
+      }
+    },
+    {
+      "id": "e15",
+      "shot": "CF1",
+      "caption": "実験の中の\n[[短い出会い]]",
+      "narration": "実験の中の、短い出会いで、恋人どうしの結果ではありません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.42,
+              1.32
+            ]
+          }
+        ],
+        "place": "lab_corridor_posters"
+      }
+    },
+    {
+      "id": "e16",
+      "shot": "CF6",
+      "caption": "[[ドキドキ]]？\n[[安心]]？",
+      "narration": "あなたは、追いかけたくなる人と、安心できる人、どちらに惹かれますか？",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.35,
+              1.25
+            ]
+          }
+        ],
+        "place": "two_doors_hallway"
+      }
+    },
+    {
+      "id": "e17",
+      "shot": "CF7",
+      "caption": "[[コメント]]で教えてね",
+      "narration": "コメントで、教えてくださいね。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.28,
+              1.18
+            ]
+          }
+        ],
+        "place": "hot_spring_street_evening"
+      }
+    },
+    {
+      "id": "e18",
+      "shot": "CF4",
+      "caption": "最後まで\n[[ありがとう]]",
+      "narration": "最後まで、見てくれて、ありがとう。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.21,
+              1.11
+            ],
+            "hearts": true
+          }
+        ],
+        "place": "night_ferry_deck"
+      }
+    }
+  ]
+}
