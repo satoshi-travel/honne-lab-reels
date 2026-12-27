@@ -1,0 +1,324 @@
+{
+  "title": "会話が途切れて気まずいのはなぜ？短い沈黙の研究",
+  "note": "心理学の研究の紹介です(個人差があります)",
+  "sources": [
+    "Koudenburg, Postmes & Gordijn (2011) Disrupting the flow: How brief silences in group conversations affect social needs. Journal of Experimental Social Psychology, 47, 512-515 (大学の研究ポータルの要旨・大学ニュースで確認)"
+  ],
+  "beats": [
+    {
+      "id": "e01",
+      "shot": "CF7",
+      "caption": "会話がふっと途切れて\n[[気まずい]]",
+      "narration": "会話が、ふっと途切れた瞬間。なんだか、気まずくなりませんか？",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.4,
+              2.3
+            ]
+          }
+        ],
+        "place": "izakaya_counter_night"
+      }
+    },
+    {
+      "id": "e02",
+      "shot": "CF4",
+      "caption": "それは[[あなたのせい]]\nじゃないかも",
+      "narration": "それは、あなたのせいでは、ないかもしれません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.33,
+              2.23
+            ]
+          }
+        ],
+        "place": "train_platform_evening"
+      }
+    },
+    {
+      "id": "e03",
+      "shot": "CF1",
+      "caption": "短い[[沈黙]]で\n気持ちが変わる？",
+      "narration": "実は、会話の中の短い沈黙で、気持ちが変わる、という研究があります。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.26,
+              2.16
+            ]
+          }
+        ],
+        "place": "reading_loft_attic"
+      }
+    },
+    {
+      "id": "e04",
+      "shot": "CF6",
+      "caption": "会話の途中に\n[[一度だけ]]沈黙",
+      "narration": "会話の場面で、一度だけ、短い沈黙を入れて、気持ちを聞きました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.19,
+              2.09
+            ]
+          }
+        ],
+        "place": "planetarium_dome_lobby"
+      },
+      "stat": {
+        "big": "沈黙は一度だけ",
+        "lines": [
+          "約4秒の沈黙(実験の一つ)",
+          "そのあと気持ちを聞く"
+        ]
+      }
+    },
+    {
+      "id": "e05",
+      "shot": "CF7",
+      "caption": "沈黙があると\n[[拒絶された]]感じ",
+      "narration": "沈黙があると、不安や、拒絶された感じが、強くなりました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.12,
+              2.02
+            ]
+          }
+        ],
+        "place": "rooftop_beer_garden"
+      }
+    },
+    {
+      "id": "e06",
+      "shot": "CF4",
+      "caption": "[[自信]]も\n下がった",
+      "narration": "自分に自信が持てない感じも、強くなりました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.05,
+              1.95
+            ]
+          }
+        ],
+        "place": "sento_lobby_lockers"
+      }
+    },
+    {
+      "id": "e07",
+      "shot": "CF1",
+      "caption": "沈黙がないと\n[[意見が合う]]感じ",
+      "narration": "沈黙がない会話では、まわりと、意見が合っている感じが、強くなりました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.98,
+              1.88
+            ]
+          }
+        ],
+        "place": "sushi_conveyor_bar"
+      }
+    },
+    {
+      "id": "e08",
+      "shot": "CF6",
+      "caption": "[[気づかなく]]ても\n同じ傾向",
+      "narration": "しかも、沈黙に気づかなかった人にも、同じ傾向が出ました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.91,
+              1.81
+            ]
+          }
+        ],
+        "place": "mountain_hut_porch"
+      }
+    },
+    {
+      "id": "e09",
+      "shot": "CF7",
+      "caption": "気まずさは\n[[流れが止まる]]から？",
+      "narration": "気まずさは、沈黙そのものより、流れが止まることから、来るのかもしれません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.84,
+              1.74
+            ]
+          }
+        ],
+        "place": "ropeway_gondola_station"
+      }
+    },
+    {
+      "id": "e10",
+      "shot": "CF4",
+      "caption": "沈黙が来たら\n[[ひと呼吸]]",
+      "narration": "ひとつの提案として、沈黙が来たら、ひと呼吸おいてみる。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.77,
+              1.67
+            ]
+          }
+        ],
+        "place": "bowling_alley_lanes"
+      }
+    },
+    {
+      "id": "e11",
+      "shot": "CF1",
+      "caption": "[[聞き返し]]を\nひとこと足す",
+      "narration": "そして、それでどうなったの、と、聞き返しをひとこと、足してみる。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.7,
+              1.6
+            ],
+            "hearts": true
+          }
+        ],
+        "place": "lotus_pond_boardwalk"
+      }
+    },
+    {
+      "id": "e12",
+      "shot": "CF6",
+      "caption": "沈黙が[[悪い]]\nという意味ではない",
+      "narration": "ただし、沈黙が悪い、という意味ではありません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.63,
+              1.53
+            ]
+          }
+        ],
+        "place": "karaoke_corridor"
+      }
+    },
+    {
+      "id": "e13",
+      "shot": "CF7",
+      "caption": "[[実験の中]]の\n会話の結果",
+      "narration": "これは、実験の中の会話の結果です。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.56,
+              1.46
+            ]
+          }
+        ],
+        "place": "bakery_morning_counter"
+      }
+    },
+    {
+      "id": "e14",
+      "shot": "CF4",
+      "caption": "[[恋人]]どうしの\n結果ではない",
+      "narration": "恋人どうしの結果では、ありません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.49,
+              1.39
+            ]
+          }
+        ],
+        "place": "lighthouse_cliff_path"
+      }
+    },
+    {
+      "id": "e15",
+      "shot": "CF1",
+      "caption": "一部は[[想像]]した\n場面での結果",
+      "narration": "しかも、一部は、想像してもらった場面での結果です。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.42,
+              1.32
+            ]
+          }
+        ],
+        "place": "ice_rink_side"
+      }
+    },
+    {
+      "id": "e16",
+      "shot": "CF6",
+      "caption": "沈黙は[[平気]]？\n[[気になる]]？",
+      "narration": "あなたは、沈黙が平気な人ですか？ それとも、気になる人ですか？",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.35,
+              1.25
+            ]
+          }
+        ],
+        "place": "shrine_festival_alley"
+      }
+    },
+    {
+      "id": "e17",
+      "shot": "CF7",
+      "caption": "[[コメント]]で教えてね",
+      "narration": "コメントで、教えてくださいね。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.28,
+              1.18
+            ]
+          }
+        ],
+        "place": "snowy_station_square"
+      }
+    },
+    {
+      "id": "e18",
+      "shot": "CF4",
+      "caption": "最後まで\n[[ありがとう]]",
+      "narration": "最後まで、見てくれて、ありがとう。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.21,
+              1.11
+            ],
+            "hearts": true
+          }
+        ],
+        "place": "sunrise_beach_pier"
+      }
+    }
+  ]
+}
