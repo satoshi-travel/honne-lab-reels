@@ -1,0 +1,323 @@
+{
+  "title": "ありがとうを伝えると、二人の関係は変わる？毎日の感謝の研究",
+  "note": "心理学の研究の紹介です(個人差があります)",
+  "sources": [
+    "Algoe, Gable & Maisel (2010) It's the little things: Everyday gratitude as a booster shot for romantic relationships. Personal Relationships, 17, 217-233 (大学の研究室の書誌情報・ScienceDaily/EurekAlertのプレスリリースで確認)"
+  ],
+  "beats": [
+    {
+      "id": "e01",
+      "shot": "CF7",
+      "caption": "彼がしてくれた\n[[ちょっとしたこと]]",
+      "narration": "彼がしてくれた、ちょっとしたこと。ちゃんと、ありがとうって、言えてますか？",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.4,
+              2.3
+            ]
+          }
+        ],
+        "place": "breakfast_nook_toast"
+      }
+    },
+    {
+      "id": "e02",
+      "shot": "CF4",
+      "caption": "その[[一言]]が\n二人を支える？",
+      "narration": "実は、その一言が、二人の関係を支えるかもしれません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.33,
+              2.23
+            ]
+          }
+        ],
+        "place": "tram_stop_rain_dusk"
+      }
+    },
+    {
+      "id": "e03",
+      "shot": "CF1",
+      "caption": "毎日の気持ちを\n[[記録]]した研究",
+      "narration": "そんな研究があります。カップルに、毎日の気持ちを、記録してもらいました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.26,
+              2.16
+            ]
+          }
+        ],
+        "place": "florist_shop_front"
+      }
+    },
+    {
+      "id": "e04",
+      "shot": "CF6",
+      "caption": "[[65組]]以上の\nカップル",
+      "narration": "対象は、六十五組以上の、続いている恋人どうしです。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.19,
+              2.09
+            ]
+          }
+        ],
+        "place": "laundromat_evening"
+      },
+      "stat": {
+        "big": "65組以上",
+        "lines": [
+          "続いている恋人どうし",
+          "毎日の気持ちを記録"
+        ]
+      }
+    },
+    {
+      "id": "e05",
+      "shot": "CF7",
+      "caption": "ありがたいと感じた日は\n[[満足]]が高め",
+      "narration": "ありがたい、と感じた日は、関係への満足や、つながりの感じが、高めでした。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.12,
+              2.02
+            ]
+          }
+        ],
+        "place": "umbrella_shop_arcade"
+      }
+    },
+    {
+      "id": "e06",
+      "shot": "CF4",
+      "caption": "その効果は\n[[次の日]]にも",
+      "narration": "しかも、その違いは、次の日にも、見られたそうです。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.05,
+              1.95
+            ]
+          }
+        ],
+        "place": "ramen_yatai_night"
+      }
+    },
+    {
+      "id": "e07",
+      "shot": "CF1",
+      "caption": "[[申し訳ない]]気持ちは\n助けにならず",
+      "narration": "一方で、借りができた、申し訳ない、という気持ちは、関係を保つ助けになりませんでした。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.98,
+              1.88
+            ]
+          }
+        ],
+        "place": "glass_blowing_studio"
+      }
+    },
+    {
+      "id": "e08",
+      "shot": "CF6",
+      "caption": "[[ごめんね]]より\n[[ありがとう]]",
+      "narration": "ごめんね、より、ありがとう。そのほうが、二人に合っているのかもしれません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.91,
+              1.81
+            ]
+          }
+        ],
+        "place": "riverbank_cycling_road"
+      }
+    },
+    {
+      "id": "e09",
+      "shot": "CF7",
+      "caption": "ドアを開けてくれた\n[[その瞬間]]",
+      "narration": "たとえば、彼がドアを開けてくれたとき。「ありがとう」と、すぐに伝えます。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.84,
+              1.74
+            ]
+          }
+        ],
+        "place": "pharmacy_counter_evening"
+      }
+    },
+    {
+      "id": "e10",
+      "shot": "CF4",
+      "caption": "[[うれしかった]]を\nひと言足す",
+      "narration": "「助かった」「うれしかった」を、ひと言足してみる。これは、制作側の提案です。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.77,
+              1.67
+            ]
+          }
+        ],
+        "place": "ferris_wheel_base"
+      }
+    },
+    {
+      "id": "e11",
+      "shot": "CF1",
+      "caption": "さりげない行動に\n[[気づく]]",
+      "narration": "彼は、さりげなくやったことほど、気づいてもらえるとうれしい、と言われます。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.7,
+              1.6
+            ]
+          }
+        ],
+        "place": "onsen_street_steps"
+      }
+    },
+    {
+      "id": "e12",
+      "shot": "CF6",
+      "caption": "続いている\n恋人どうしの結果",
+      "narration": "ただし、これは、続いている恋人どうしの研究です。出会ったばかりの二人の結果ではありません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.63,
+              1.53
+            ]
+          }
+        ],
+        "place": "tea_house_tatami"
+      }
+    },
+    {
+      "id": "e13",
+      "shot": "CF7",
+      "caption": "[[自己申告]]の記録",
+      "narration": "毎日の気持ちを、自分で答えてもらった記録です。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.56,
+              1.46
+            ]
+          }
+        ],
+        "place": "dumpling_steamer_stall"
+      }
+    },
+    {
+      "id": "e14",
+      "shot": "CF4",
+      "caption": "[[伝え方]]の効果は\n未確認",
+      "narration": "感じた気持ちが中心で、どう伝えると効くのかは、確認できていません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.49,
+              1.39
+            ]
+          }
+        ],
+        "place": "observatory_hill_deck"
+      }
+    },
+    {
+      "id": "e15",
+      "shot": "CF1",
+      "caption": "[[個人差]]あり",
+      "narration": "全体の傾向で、人や場面によって、結果は変わるかもしれません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.42,
+              1.32
+            ]
+          }
+        ],
+        "place": "orchard_picnic_blanket"
+      }
+    },
+    {
+      "id": "e16",
+      "shot": "CF6",
+      "caption": "言う？[[言われる]]？",
+      "narration": "あなたは、ありがとうを、言うほうですか？ 言われるほうですか？",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.35,
+              1.25
+            ]
+          }
+        ],
+        "place": "harbor_crane_dock"
+      }
+    },
+    {
+      "id": "e17",
+      "shot": "CF7",
+      "caption": "[[コメント]]で教えてね",
+      "narration": "コメントで、教えてくださいね。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.28,
+              1.18
+            ]
+          }
+        ],
+        "place": "gift_wrap_counter"
+      }
+    },
+    {
+      "id": "e18",
+      "shot": "CF4",
+      "caption": "最後まで\n[[ありがとう]]",
+      "narration": "最後まで、見てくれて、ありがとう。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.21,
+              1.11
+            ],
+            "hearts": true
+          }
+        ],
+        "place": "rooftop_laundry_dawn"
+      }
+    }
+  ]
+}
