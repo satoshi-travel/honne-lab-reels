@@ -1,0 +1,323 @@
+{
+  "title": "彼を理想に近いと見る人は、満足が下がりにくい？新婚夫婦3年の研究",
+  "note": "心理学の研究の紹介です(個人差があります)",
+  "sources": [
+    "Murray, Griffin, Derrick, Harris, Aloni & Leder (2011) Tempting fate or inviting happiness? Unrealistic idealization prevents the decline of marital satisfaction. Psychological Science, 22, 619-626 (PMCの著者原稿で確認)"
+  ],
+  "beats": [
+    {
+      "id": "e01",
+      "shot": "CF7",
+      "caption": "付き合って\n数か月、[[冷めてきた]]？",
+      "narration": "付き合って、数か月。彼の、見えなかった部分が見えて、なんだか、冷めてきた。そんなこと、ありませんか？",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.4,
+              2.3
+            ]
+          }
+        ],
+        "place": "genkan_shoes_evening"
+      }
+    },
+    {
+      "id": "e02",
+      "shot": "CF4",
+      "caption": "実は[[見方]]で\n先が変わるかも",
+      "narration": "実は、彼を、どう見るかで、その先の満足が、変わるかもしれません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.33,
+              2.23
+            ]
+          }
+        ],
+        "place": "lakeside_boat_dock"
+      }
+    },
+    {
+      "id": "e03",
+      "shot": "CF1",
+      "caption": "新婚の夫婦を\n[[3年]]追った研究",
+      "narration": "そんな研究があります。結婚したばかりの夫婦を、三年間、追いかけました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.26,
+              2.16
+            ]
+          }
+        ],
+        "place": "chapel_garden_white"
+      }
+    },
+    {
+      "id": "e04",
+      "shot": "CF6",
+      "caption": "対象は\n[[222組]]",
+      "narration": "対象は、二百二十二組の、結婚したばかりの夫婦です。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.19,
+              2.09
+            ]
+          }
+        ],
+        "place": "registry_office_steps"
+      },
+      "stat": {
+        "big": "222組",
+        "lines": [
+          "結婚2〜6か月の夫婦",
+          "約3年・半年ごとに調査"
+        ]
+      }
+    },
+    {
+      "id": "e05",
+      "shot": "CF7",
+      "caption": "パートナーは\n[[理想に近い]]？",
+      "narration": "自分の理想の相手と、今のパートナーが、どれくらい近いと感じるかを、答えてもらいました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.12,
+              2.02
+            ]
+          }
+        ],
+        "place": "fitting_room_boutique"
+      }
+    },
+    {
+      "id": "e06",
+      "shot": "CF4",
+      "caption": "満足は\n[[だんだん下がる]]",
+      "narration": "全体では、結婚への満足は、時間とともに、下がっていきました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              2.05,
+              1.95
+            ]
+          }
+        ],
+        "place": "ginkgo_leaf_avenue"
+      }
+    },
+    {
+      "id": "e07",
+      "shot": "CF1",
+      "caption": "でも[[理想に近い]]と\n見る人は",
+      "narration": "ところが、最初から、相手を理想に近いと見ていた人は、満足がほとんど下がりませんでした。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.98,
+              1.88
+            ]
+          }
+        ],
+        "place": "hot_air_balloon_field"
+      }
+    },
+    {
+      "id": "e08",
+      "shot": "CF6",
+      "caption": "そう見ない人は\n[[大きく下がった]]",
+      "narration": "そう見ていなかった人は、満足が、大きく下がりました。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.91,
+              1.81
+            ]
+          }
+        ],
+        "place": "empty_playground_dusk"
+      }
+    },
+    {
+      "id": "e09",
+      "shot": "CF7",
+      "caption": "[[相手から]]\n理想に見られても",
+      "narration": "さらに、相手から理想に近いと見られている人も、下がり方が、ゆるやかでした。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.84,
+              1.74
+            ]
+          }
+        ],
+        "place": "portrait_gallery_wall"
+      }
+    },
+    {
+      "id": "e10",
+      "shot": "CF4",
+      "caption": "性格や気分を\n考えても[[同じ]]",
+      "narration": "自己肯定感や、落ち込みやすさなどを考えに入れても、同じ傾向でした。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.77,
+              1.67
+            ]
+          }
+        ],
+        "place": "pottery_wheel_atelier"
+      }
+    },
+    {
+      "id": "e11",
+      "shot": "CF1",
+      "caption": "欠点が見えたら\n[[いいところ]]も",
+      "narration": "たとえば、彼の欠点が見えたとき。同時に、いいところも、ひとつ思い出してみる。これは、制作側の提案です。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.7,
+              1.6
+            ]
+          }
+        ],
+        "place": "balcony_herb_garden"
+      }
+    },
+    {
+      "id": "e12",
+      "shot": "CF6",
+      "caption": "男性は\n[[尊敬]]されると",
+      "narration": "彼は、尊敬されていると感じると、がんばれる、と言われます。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.63,
+              1.53
+            ]
+          }
+        ],
+        "place": "garage_workshop_night"
+      }
+    },
+    {
+      "id": "e13",
+      "shot": "CF7",
+      "caption": "[[新婚]]の夫婦の結果",
+      "narration": "ただし、これは、結婚したばかりの夫婦の研究です。付き合って数か月の二人の結果では、ありません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.56,
+              1.46
+            ]
+          }
+        ],
+        "place": "snow_cabin_window"
+      }
+    },
+    {
+      "id": "e14",
+      "shot": "CF4",
+      "caption": "[[原因]]とは\n言い切れない",
+      "narration": "理想に見ることが、原因とは、言い切れません。ほかの理由が、あるかもしれません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.49,
+              1.39
+            ]
+          }
+        ],
+        "place": "signpost_crossroads_dusk"
+      }
+    },
+    {
+      "id": "e15",
+      "shot": "CF1",
+      "caption": "[[個人差]]あり",
+      "narration": "欠点に目をつぶる、という意味ではありません。人や場面で、結果は変わるかもしれません。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.42,
+              1.32
+            ]
+          }
+        ],
+        "place": "library_study_corner"
+      }
+    },
+    {
+      "id": "e16",
+      "shot": "CF6",
+      "caption": "先に目に入るのは？",
+      "narration": "あなたは、彼の、いいところと、気になるところ、どちらが先に、目に入りますか？",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.35,
+              1.25
+            ]
+          }
+        ],
+        "place": "record_listening_bar"
+      }
+    },
+    {
+      "id": "e17",
+      "shot": "CF7",
+      "caption": "[[コメント]]で教えてね",
+      "narration": "コメントで、教えてくださいね。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.28,
+              1.18
+            ]
+          }
+        ],
+        "place": "shrine_lantern_year_end"
+      }
+    },
+    {
+      "id": "e18",
+      "shot": "CF4",
+      "caption": "最後まで\n[[ありがとう]]",
+      "narration": "最後まで、見てくれて、ありがとう。",
+      "cafe": {
+        "pairs": [
+          {
+            "gap": [
+              1.21,
+              1.11
+            ],
+            "hearts": true
+          }
+        ],
+        "place": "countdown_clock_square"
+      }
+    }
+  ]
+}

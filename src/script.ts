@@ -48,15 +48,15 @@ export type VideoScript = {
 };
 
 export const script: VideoScript = {
-  "title": "ありがとうを伝えると、二人の関係は変わる？毎日の感謝の研究",
+  "title": "彼を理想に近いと見る人は、満足が下がりにくい？新婚夫婦3年の研究",
   "fps": 30,
-  "durationSec": 86.695,
+  "durationSec": 98.319,
   "pairCount": 10,
   "matchStart": 0.2,
   "matchEnd": 2.6,
   "note": "心理学の研究の紹介です(個人差があります)",
   "sources": [
-    "Algoe, Gable & Maisel (2010) It's the little things: Everyday gratitude as a booster shot for romantic relationships. Personal Relationships, 17, 217-233 (大学の研究室の書誌情報・ScienceDaily/EurekAlertのプレスリリースで確認)"
+    "Murray, Griffin, Derrick, Harris, Aloni & Leder (2011) Tempting fate or inviting happiness? Unrealistic idealization prevents the decline of marital satisfaction. Psychological Science, 22, 619-626 (PMCの著者原稿で確認)"
   ],
   "cameraKeys": [
     {
@@ -74,7 +74,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 5.451,
+      "t": 8.544,
       "pos": [
         0,
         2.3,
@@ -88,7 +88,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 5.485,
+      "t": 8.578,
       "pos": [
         0,
         1.9,
@@ -102,7 +102,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 9.524,
+      "t": 13.862,
       "pos": [
         0,
         1.8,
@@ -116,7 +116,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 9.558,
+      "t": 13.896,
       "pos": [
         0,
         3.4,
@@ -130,7 +130,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 14.864,
+      "t": 19.239,
       "pos": [
         0,
         2.8,
@@ -144,7 +144,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 14.898,
+      "t": 19.273,
       "pos": [
         5.5,
         2.2,
@@ -158,7 +158,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 18.999,
+      "t": 23.336,
       "pos": [
         4.2,
         2.0,
@@ -172,7 +172,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 19.033,
+      "t": 23.37,
       "pos": [
         0,
         2.6,
@@ -186,7 +186,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 24.986,
+      "t": 29.413,
       "pos": [
         0,
         2.3,
@@ -200,7 +200,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 25.02,
+      "t": 29.447,
       "pos": [
         0,
         1.9,
@@ -214,7 +214,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 28.902,
+      "t": 34.346,
       "pos": [
         0,
         1.8,
@@ -228,7 +228,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 28.936,
+      "t": 34.38,
       "pos": [
         0,
         3.4,
@@ -242,7 +242,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 35.652,
+      "t": 40.518,
       "pos": [
         0,
         2.8,
@@ -256,7 +256,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 35.686,
+      "t": 40.552,
       "pos": [
         5.5,
         2.2,
@@ -270,7 +270,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 41.011,
+      "t": 44.307,
       "pos": [
         4.2,
         2.0,
@@ -284,7 +284,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 41.045,
+      "t": 44.341,
       "pos": [
         0,
         2.6,
@@ -298,7 +298,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 46.448,
+      "t": 49.688,
       "pos": [
         0,
         2.3,
@@ -312,7 +312,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 46.482,
+      "t": 49.722,
       "pos": [
         0,
         1.9,
@@ -326,7 +326,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 52.733,
+      "t": 54.755,
       "pos": [
         0,
         1.8,
@@ -340,7 +340,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 52.767,
+      "t": 54.789,
       "pos": [
         0,
         3.4,
@@ -354,7 +354,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 57.667,
+      "t": 63.116,
       "pos": [
         0,
         2.8,
@@ -368,7 +368,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 57.701,
+      "t": 63.15,
       "pos": [
         5.5,
         2.2,
@@ -382,7 +382,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 64.112,
+      "t": 67.517,
       "pos": [
         4.2,
         2.0,
@@ -396,7 +396,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 64.146,
+      "t": 67.551,
       "pos": [
         0,
         2.6,
@@ -410,7 +410,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 67.31,
+      "t": 74.683,
       "pos": [
         0,
         2.3,
@@ -424,7 +424,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 67.344,
+      "t": 74.717,
       "pos": [
         0,
         1.9,
@@ -438,7 +438,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 72.001,
+      "t": 80.525,
       "pos": [
         0,
         1.8,
@@ -452,7 +452,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 72.035,
+      "t": 80.559,
       "pos": [
         0,
         3.4,
@@ -466,7 +466,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 76.555,
+      "t": 86.425,
       "pos": [
         0,
         2.8,
@@ -480,7 +480,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 76.589,
+      "t": 86.459,
       "pos": [
         5.5,
         2.2,
@@ -494,7 +494,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 80.966,
+      "t": 92.591,
       "pos": [
         4.2,
         2.0,
@@ -508,7 +508,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 81.0,
+      "t": 92.625,
       "pos": [
         0,
         2.6,
@@ -522,7 +522,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 83.121,
+      "t": 94.745,
       "pos": [
         0,
         2.3,
@@ -536,7 +536,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 83.155,
+      "t": 94.779,
       "pos": [
         0,
         1.9,
@@ -550,7 +550,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 86.661,
+      "t": 98.285,
       "pos": [
         0,
         1.8,
@@ -568,10 +568,10 @@ export const script: VideoScript = {
     {
       "id": "e01",
       "start": 0.0,
-      "end": 5.485,
-      "caption": "彼がしてくれた\n[[ちょっとしたこと]]",
-      "narration": "彼がしてくれた、ちょっとしたこと。ちゃんと、ありがとうって、言えてますか？",
-      "audioSec": 5.405,
+      "end": 8.578,
+      "caption": "付き合って\n数か月、[[冷めてきた]]？",
+      "narration": "付き合って、数か月。彼の、見えなかった部分が見えて、なんだか、冷めてきた。そんなこと、ありませんか？",
+      "audioSec": 8.498,
       "cafe": {
         "pairs": [
           {
@@ -581,16 +581,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "breakfast_nook_toast"
+        "place": "genkan_shoes_evening"
       }
     },
     {
       "id": "e02",
-      "start": 5.485,
-      "end": 9.558,
-      "caption": "その[[一言]]が\n二人を支える？",
-      "narration": "実は、その一言が、二人の関係を支えるかもしれません。",
-      "audioSec": 4.033,
+      "start": 8.578,
+      "end": 13.896,
+      "caption": "実は[[見方]]で\n先が変わるかも",
+      "narration": "実は、彼を、どう見るかで、その先の満足が、変わるかもしれません。",
+      "audioSec": 5.278,
       "cafe": {
         "pairs": [
           {
@@ -600,16 +600,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "tram_stop_rain_dusk"
+        "place": "lakeside_boat_dock"
       }
     },
     {
       "id": "e03",
-      "start": 9.558,
-      "end": 14.898,
-      "caption": "毎日の気持ちを\n[[記録]]した研究",
-      "narration": "そんな研究があります。カップルに、毎日の気持ちを、記録してもらいました。",
-      "audioSec": 5.299,
+      "start": 13.896,
+      "end": 19.273,
+      "caption": "新婚の夫婦を\n[[3年]]追った研究",
+      "narration": "そんな研究があります。結婚したばかりの夫婦を、三年間、追いかけました。",
+      "audioSec": 5.337,
       "cafe": {
         "pairs": [
           {
@@ -619,16 +619,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "florist_shop_front"
+        "place": "chapel_garden_white"
       }
     },
     {
       "id": "e04",
-      "start": 14.898,
-      "end": 19.033,
-      "caption": "[[65組]]以上の\nカップル",
-      "narration": "対象は、六十五組以上の、続いている恋人どうしです。",
-      "audioSec": 4.095,
+      "start": 19.273,
+      "end": 23.37,
+      "caption": "対象は\n[[222組]]",
+      "narration": "対象は、二百二十二組の、結婚したばかりの夫婦です。",
+      "audioSec": 4.057,
       "cafe": {
         "pairs": [
           {
@@ -638,23 +638,23 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "laundromat_evening"
+        "place": "registry_office_steps"
       },
       "stat": {
-        "big": "65組以上",
+        "big": "222組",
         "lines": [
-          "続いている恋人どうし",
-          "毎日の気持ちを記録"
+          "結婚2〜6か月の夫婦",
+          "約3年・半年ごとに調査"
         ]
       }
     },
     {
       "id": "e05",
-      "start": 19.033,
-      "end": 25.02,
-      "caption": "ありがたいと感じた日は\n[[満足]]が高め",
-      "narration": "ありがたい、と感じた日は、関係への満足や、つながりの感じが、高めでした。",
-      "audioSec": 5.947,
+      "start": 23.37,
+      "end": 29.447,
+      "caption": "パートナーは\n[[理想に近い]]？",
+      "narration": "自分の理想の相手と、今のパートナーが、どれくらい近いと感じるかを、答えてもらいました。",
+      "audioSec": 6.037,
       "cafe": {
         "pairs": [
           {
@@ -664,16 +664,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "umbrella_shop_arcade"
+        "place": "fitting_room_boutique"
       }
     },
     {
       "id": "e06",
-      "start": 25.02,
-      "end": 28.936,
-      "caption": "その効果は\n[[次の日]]にも",
-      "narration": "しかも、その違いは、次の日にも、見られたそうです。",
-      "audioSec": 3.876,
+      "start": 29.447,
+      "end": 34.38,
+      "caption": "満足は\n[[だんだん下がる]]",
+      "narration": "全体では、結婚への満足は、時間とともに、下がっていきました。",
+      "audioSec": 4.892,
       "cafe": {
         "pairs": [
           {
@@ -683,16 +683,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "ramen_yatai_night"
+        "place": "ginkgo_leaf_avenue"
       }
     },
     {
       "id": "e07",
-      "start": 28.936,
-      "end": 35.686,
-      "caption": "[[申し訳ない]]気持ちは\n助けにならず",
-      "narration": "一方で、借りができた、申し訳ない、という気持ちは、関係を保つ助けになりませんでした。",
-      "audioSec": 6.711,
+      "start": 34.38,
+      "end": 40.552,
+      "caption": "でも[[理想に近い]]と\n見る人は",
+      "narration": "ところが、最初から、相手を理想に近いと見ていた人は、満足がほとんど下がりませんでした。",
+      "audioSec": 6.132,
       "cafe": {
         "pairs": [
           {
@@ -702,16 +702,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "glass_blowing_studio"
+        "place": "hot_air_balloon_field"
       }
     },
     {
       "id": "e08",
-      "start": 35.686,
-      "end": 41.045,
-      "caption": "[[ごめんね]]より\n[[ありがとう]]",
-      "narration": "ごめんね、より、ありがとう。そのほうが、二人に合っているのかもしれません。",
-      "audioSec": 5.318,
+      "start": 40.552,
+      "end": 44.341,
+      "caption": "そう見ない人は\n[[大きく下がった]]",
+      "narration": "そう見ていなかった人は、満足が、大きく下がりました。",
+      "audioSec": 3.749,
       "cafe": {
         "pairs": [
           {
@@ -721,16 +721,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "riverbank_cycling_road"
+        "place": "empty_playground_dusk"
       }
     },
     {
       "id": "e09",
-      "start": 41.045,
-      "end": 46.482,
-      "caption": "ドアを開けてくれた\n[[その瞬間]]",
-      "narration": "たとえば、彼がドアを開けてくれたとき。「ありがとう」と、すぐに伝えます。",
-      "audioSec": 5.397,
+      "start": 44.341,
+      "end": 49.722,
+      "caption": "[[相手から]]\n理想に見られても",
+      "narration": "さらに、相手から理想に近いと見られている人も、下がり方が、ゆるやかでした。",
+      "audioSec": 5.341,
       "cafe": {
         "pairs": [
           {
@@ -740,16 +740,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "pharmacy_counter_evening"
+        "place": "portrait_gallery_wall"
       }
     },
     {
       "id": "e10",
-      "start": 46.482,
-      "end": 52.767,
-      "caption": "[[うれしかった]]を\nひと言足す",
-      "narration": "「助かった」「うれしかった」を、ひと言足してみる。これは、制作側の提案です。",
-      "audioSec": 6.245,
+      "start": 49.722,
+      "end": 54.789,
+      "caption": "性格や気分を\n考えても[[同じ]]",
+      "narration": "自己肯定感や、落ち込みやすさなどを考えに入れても、同じ傾向でした。",
+      "audioSec": 5.028,
       "cafe": {
         "pairs": [
           {
@@ -759,16 +759,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "ferris_wheel_base"
+        "place": "pottery_wheel_atelier"
       }
     },
     {
       "id": "e11",
-      "start": 52.767,
-      "end": 57.701,
-      "caption": "さりげない行動に\n[[気づく]]",
-      "narration": "彼は、さりげなくやったことほど、気づいてもらえるとうれしい、と言われます。",
-      "audioSec": 4.894,
+      "start": 54.789,
+      "end": 63.15,
+      "caption": "欠点が見えたら\n[[いいところ]]も",
+      "narration": "たとえば、彼の欠点が見えたとき。同時に、いいところも、ひとつ思い出してみる。これは、制作側の提案です。",
+      "audioSec": 8.321,
       "cafe": {
         "pairs": [
           {
@@ -778,16 +778,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "onsen_street_steps"
+        "place": "balcony_herb_garden"
       }
     },
     {
       "id": "e12",
-      "start": 57.701,
-      "end": 64.146,
-      "caption": "続いている\n恋人どうしの結果",
-      "narration": "ただし、これは、続いている恋人どうしの研究です。出会ったばかりの二人の結果ではありません。",
-      "audioSec": 6.406,
+      "start": 63.15,
+      "end": 67.551,
+      "caption": "男性は\n[[尊敬]]されると",
+      "narration": "彼は、尊敬されていると感じると、がんばれる、と言われます。",
+      "audioSec": 4.361,
       "cafe": {
         "pairs": [
           {
@@ -797,16 +797,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "tea_house_tatami"
+        "place": "garage_workshop_night"
       }
     },
     {
       "id": "e13",
-      "start": 64.146,
-      "end": 67.344,
-      "caption": "[[自己申告]]の記録",
-      "narration": "毎日の気持ちを、自分で答えてもらった記録です。",
-      "audioSec": 3.158,
+      "start": 67.551,
+      "end": 74.717,
+      "caption": "[[新婚]]の夫婦の結果",
+      "narration": "ただし、これは、結婚したばかりの夫婦の研究です。付き合って数か月の二人の結果では、ありません。",
+      "audioSec": 7.126,
       "cafe": {
         "pairs": [
           {
@@ -816,16 +816,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "dumpling_steamer_stall"
+        "place": "snow_cabin_window"
       }
     },
     {
       "id": "e14",
-      "start": 67.344,
-      "end": 72.035,
-      "caption": "[[伝え方]]の効果は\n未確認",
-      "narration": "感じた気持ちが中心で、どう伝えると効くのかは、確認できていません。",
-      "audioSec": 4.651,
+      "start": 74.717,
+      "end": 80.559,
+      "caption": "[[原因]]とは\n言い切れない",
+      "narration": "理想に見ることが、原因とは、言い切れません。ほかの理由が、あるかもしれません。",
+      "audioSec": 5.802,
       "cafe": {
         "pairs": [
           {
@@ -835,16 +835,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "observatory_hill_deck"
+        "place": "signpost_crossroads_dusk"
       }
     },
     {
       "id": "e15",
-      "start": 72.035,
-      "end": 76.589,
+      "start": 80.559,
+      "end": 86.459,
       "caption": "[[個人差]]あり",
-      "narration": "全体の傾向で、人や場面によって、結果は変わるかもしれません。",
-      "audioSec": 4.514,
+      "narration": "欠点に目をつぶる、という意味ではありません。人や場面で、結果は変わるかもしれません。",
+      "audioSec": 5.86,
       "cafe": {
         "pairs": [
           {
@@ -854,16 +854,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "orchard_picnic_blanket"
+        "place": "library_study_corner"
       }
     },
     {
       "id": "e16",
-      "start": 76.589,
-      "end": 81.0,
-      "caption": "言う？[[言われる]]？",
-      "narration": "あなたは、ありがとうを、言うほうですか？ 言われるほうですか？",
-      "audioSec": 4.371,
+      "start": 86.459,
+      "end": 92.625,
+      "caption": "先に目に入るのは？",
+      "narration": "あなたは、彼の、いいところと、気になるところ、どちらが先に、目に入りますか？",
+      "audioSec": 6.126,
       "cafe": {
         "pairs": [
           {
@@ -873,13 +873,13 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "harbor_crane_dock"
+        "place": "record_listening_bar"
       }
     },
     {
       "id": "e17",
-      "start": 81.0,
-      "end": 83.155,
+      "start": 92.625,
+      "end": 94.779,
       "caption": "[[コメント]]で教えてね",
       "narration": "コメントで、教えてくださいね。",
       "audioSec": 2.114,
@@ -892,13 +892,13 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "gift_wrap_counter"
+        "place": "shrine_lantern_year_end"
       }
     },
     {
       "id": "e18",
-      "start": 83.155,
-      "end": 86.695,
+      "start": 94.779,
+      "end": 98.319,
       "caption": "最後まで\n[[ありがとう]]",
       "narration": "最後まで、見てくれて、ありがとう。",
       "audioSec": 2.6,
@@ -912,7 +912,7 @@ export const script: VideoScript = {
             "hearts": true
           }
         ],
-        "place": "rooftop_laundry_dawn"
+        "place": "countdown_clock_square"
       }
     }
   ]
