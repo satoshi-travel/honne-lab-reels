@@ -1,0 +1,323 @@
+{
+ "title": "大事な日の前に彼のシャツのにおい?恋人のにおいでストレスがやわらぐ研究",
+ "note": "心理学の研究の紹介です(個人差があります)",
+ "sources": [
+  "Hofer, Collins, Whillans & Chen (2018) Olfactory cues from romantic partners and strangers influence women's responses to stress. Journal of Personality and Social Psychology (学会・大学のプレスリリースと、後年の総説で確認。論文本文は未確認)"
+ ],
+ "beats": [
+  {
+   "id": "e01",
+   "shot": "CF7",
+   "caption": "大事な日の朝、\n彼の[[Tシャツ]]を…",
+   "narration": "大事な日の朝。彼が置いていった、Tシャツを、なんとなく、手に取った。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.4,
+       2.3
+      ]
+     }
+    ],
+    "place": "closet_shirt_shelf"
+   }
+  },
+  {
+   "id": "e02",
+   "shot": "CF4",
+   "caption": "においで\n[[落ち着く]]？",
+   "narration": "実は、恋人のにおいで、ストレスが、やわらぐかもしれない、という研究があります。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.33,
+       2.23
+      ]
+     }
+    ],
+    "place": "laundry_balcony_morning"
+   }
+  },
+  {
+   "id": "e03",
+   "shot": "CF1",
+   "caption": "[[96組]]の\nカップルの実験",
+   "narration": "調べたのは、九十六組の、カップルです。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.26,
+       2.16
+      ]
+     }
+    ],
+    "place": "bakery_oven_counter"
+   },
+   "stat": {
+    "big": "96組",
+    "lines": [
+     "恋人どうし・女性がにおいをかぐ",
+     "彼が着たシャツ/他人/新品"
+    ]
+   }
+  },
+  {
+   "id": "e04",
+   "shot": "CF6",
+   "caption": "彼が[[24時間]]\n着たシャツ",
+   "narration": "男性に、二十四時間、シャツを着てもらい、女性が、そのにおいを、かぎました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.19,
+       2.09
+      ]
+     }
+    ],
+    "place": "laundry_room_dryer"
+   }
+  },
+  {
+   "id": "e05",
+   "shot": "CF7",
+   "caption": "シャツは\n[[3種類]]",
+   "narration": "シャツは、三種類。恋人が着たもの、知らない人が着たもの、着ていない、新品です。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.12,
+       2.02
+      ]
+     }
+    ],
+    "place": "perfume_counter"
+   }
+  },
+  {
+   "id": "e06",
+   "shot": "CF4",
+   "caption": "どれかは\n[[知らされない]]",
+   "narration": "どのシャツかは、女性には、伝えられませんでした。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.05,
+       1.95
+      ]
+     }
+    ],
+    "place": "flower_shop_front"
+   }
+  },
+  {
+   "id": "e07",
+   "shot": "CF1",
+   "caption": "そのあと\n[[緊張する課題]]",
+   "narration": "そのあと、模擬の面接と、暗算という、緊張する課題を、行いました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.98,
+       1.88
+      ]
+     }
+    ],
+    "place": "elevator_office_lobby"
+   }
+  },
+  {
+   "id": "e08",
+   "shot": "CF6",
+   "caption": "恋人のシャツは\n[[ストレス低め]]",
+   "narration": "すると、恋人のシャツをかいだ女性は、ストレスを感じる度合いが、低めでした。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.91,
+       1.81
+      ]
+     }
+    ],
+    "place": "exam_desk_hall"
+   }
+  },
+  {
+   "id": "e09",
+   "shot": "CF7",
+   "caption": "知らない人の\nシャツは…",
+   "narration": "知らない人のシャツでは、ストレスのホルモンが、高めになっていました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.84,
+       1.74
+      ]
+     }
+    ],
+    "place": "rainy_bus_stop_evening"
+   }
+  },
+  {
+   "id": "e10",
+   "shot": "CF4",
+   "caption": "気づけた人は\n[[さらに低め]]",
+   "narration": "恋人のシャツだと、気づけた人は、そのホルモンも、低めでした。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.77,
+       1.67
+      ]
+     }
+    ],
+    "place": "phone_call_stairwell"
+   }
+  },
+  {
+   "id": "e11",
+   "shot": "CF1",
+   "caption": "理由は\n[[安心]]かも",
+   "narration": "研究者は、知らない人のにおいには、人は警戒しやすいから、と考えています。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.7,
+       1.6
+      ]
+     }
+    ],
+    "place": "winter_scarf_shop"
+   }
+  },
+  {
+   "id": "e12",
+   "shot": "CF6",
+   "caption": "彼のシャツを\n[[そばに]]",
+   "narration": "緊張する日の前は、彼が着たシャツを、そばに置いてみる。これは、制作側の提案です。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.63,
+       1.53
+      ]
+     }
+    ],
+    "place": "pillow_bedroom_night"
+   }
+  },
+  {
+   "id": "e13",
+   "shot": "CF7",
+   "caption": "彼には[[内緒]]？",
+   "narration": "彼には、ちょっと、言いにくい、秘密かもしれませんね。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.56,
+       1.46
+      ]
+     }
+    ],
+    "place": "clothesline_rooftop_sunset"
+   }
+  },
+  {
+   "id": "e14",
+   "shot": "CF4",
+   "caption": "においを\nかいだのは[[女性]]だけ",
+   "narration": "ただし、においをかいだのは、女性だけです。男性の結果は、分かっていません。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.49,
+       1.39
+      ]
+     }
+    ],
+    "place": "presentation_podium_stage"
+   }
+  },
+  {
+   "id": "e15",
+   "shot": "CF1",
+   "caption": "[[言い切れない]]",
+   "narration": "ストレスの度合いは、自分で答えたものです。人や場面で、結果は変わるかもしれません。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.42,
+       1.32
+      ]
+     }
+    ],
+    "place": "train_platform_rush"
+   }
+  },
+  {
+   "id": "e16",
+   "shot": "CF6",
+   "caption": "彼のにおいで\n[[落ち着いた]]こと",
+   "narration": "あなたは、彼のにおいで、ほっとしたこと、ありますか？",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.35,
+       1.25
+      ]
+     }
+    ],
+    "place": "camping_tent_night"
+   }
+  },
+  {
+   "id": "e17",
+   "shot": "CF7",
+   "caption": "[[コメント]]で\n教えてね",
+   "narration": "コメントで、教えてくださいね。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.28,
+       1.18
+      ]
+     }
+    ],
+    "place": "morning_kitchen_toast"
+   }
+  },
+  {
+   "id": "e18",
+   "shot": "CF4",
+   "caption": "最後まで\n[[ありがとう]]",
+   "narration": "最後まで、見てくれて、ありがとう。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.21,
+       1.11
+      ],
+      "hearts": true
+     }
+    ],
+    "place": "cozy_window_seat_evening"
+   }
+  }
+ ]
+}
