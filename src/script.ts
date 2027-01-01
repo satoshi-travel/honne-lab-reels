@@ -48,15 +48,15 @@ export type VideoScript = {
 };
 
 export const script: VideoScript = {
-  "title": "大事な日の前に彼のシャツのにおい?恋人のにおいでストレスがやわらぐ研究",
+  "title": "電話の切り時が分からない?会話は二人が望むタイミングで終わらない研究",
   "fps": 30,
-  "durationSec": 88.186,
+  "durationSec": 96.048,
   "pairCount": 10,
   "matchStart": 0.2,
   "matchEnd": 2.6,
   "note": "心理学の研究の紹介です(個人差があります)",
   "sources": [
-    "Hofer, Collins, Whillans & Chen (2018) Olfactory cues from romantic partners and strangers influence women's responses to stress. Journal of Personality and Social Psychology (学会・大学のプレスリリースと、後年の総説で確認。論文本文は未確認)"
+    "Mastroianni, Gilbert, Cooney & Wilson (2021) Do conversations end when people want them to? PNAS (PMCの論文本文で確認)"
   ],
   "cameraKeys": [
     {
@@ -74,7 +74,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 5.529,
+      "t": 5.484,
       "pos": [
         0,
         2.3,
@@ -88,7 +88,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 5.563,
+      "t": 5.518,
       "pos": [
         0,
         1.9,
@@ -102,7 +102,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 11.432,
+      "t": 12.006,
       "pos": [
         0,
         1.8,
@@ -116,7 +116,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 11.466,
+      "t": 12.04,
       "pos": [
         0,
         3.4,
@@ -130,7 +130,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 14.664,
+      "t": 15.441,
       "pos": [
         0,
         2.8,
@@ -144,7 +144,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 14.698,
+      "t": 15.475,
       "pos": [
         5.5,
         2.2,
@@ -158,7 +158,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 20.665,
+      "t": 21.535,
       "pos": [
         4.2,
         2.0,
@@ -172,7 +172,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 20.699,
+      "t": 21.569,
       "pos": [
         0,
         2.6,
@@ -186,7 +186,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 27.144,
+      "t": 25.711,
       "pos": [
         0,
         2.3,
@@ -200,7 +200,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 27.178,
+      "t": 25.745,
       "pos": [
         0,
         1.9,
@@ -214,7 +214,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 30.484,
+      "t": 33.931,
       "pos": [
         0,
         1.8,
@@ -228,7 +228,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 30.518,
+      "t": 33.965,
       "pos": [
         0,
         3.4,
@@ -242,7 +242,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 36.406,
+      "t": 39.521,
       "pos": [
         0,
         2.8,
@@ -256,7 +256,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 36.44,
+      "t": 39.555,
       "pos": [
         5.5,
         2.2,
@@ -270,7 +270,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 41.958,
+      "t": 44.946,
       "pos": [
         4.2,
         2.0,
@@ -284,7 +284,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 41.992,
+      "t": 44.98,
       "pos": [
         0,
         2.6,
@@ -298,7 +298,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 46.268,
+      "t": 50.95,
       "pos": [
         0,
         2.3,
@@ -312,7 +312,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 46.302,
+      "t": 50.984,
       "pos": [
         0,
         1.9,
@@ -326,7 +326,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 50.808,
+      "t": 55.794,
       "pos": [
         0,
         1.8,
@@ -340,7 +340,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 50.842,
+      "t": 55.828,
       "pos": [
         0,
         3.4,
@@ -354,7 +354,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 56.324,
+      "t": 61.803,
       "pos": [
         0,
         2.8,
@@ -368,7 +368,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 56.358,
+      "t": 61.837,
       "pos": [
         5.5,
         2.2,
@@ -382,7 +382,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 62.664,
+      "t": 69.394,
       "pos": [
         4.2,
         2.0,
@@ -396,7 +396,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 62.698,
+      "t": 69.428,
       "pos": [
         0,
         2.6,
@@ -410,7 +410,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 66.831,
+      "t": 72.549,
       "pos": [
         0,
         2.3,
@@ -424,7 +424,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 66.865,
+      "t": 72.583,
       "pos": [
         0,
         1.9,
@@ -438,7 +438,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 72.619,
+      "t": 76.482,
       "pos": [
         0,
         1.8,
@@ -452,7 +452,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 72.653,
+      "t": 76.516,
       "pos": [
         0,
         3.4,
@@ -466,7 +466,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 78.451,
+      "t": 84.217,
       "pos": [
         0,
         2.8,
@@ -480,7 +480,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 78.485,
+      "t": 84.251,
       "pos": [
         5.5,
         2.2,
@@ -494,7 +494,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 82.457,
+      "t": 90.319,
       "pos": [
         4.2,
         2.0,
@@ -508,7 +508,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 82.491,
+      "t": 90.353,
       "pos": [
         0,
         2.6,
@@ -522,7 +522,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 84.612,
+      "t": 92.474,
       "pos": [
         0,
         2.3,
@@ -536,7 +536,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 84.646,
+      "t": 92.508,
       "pos": [
         0,
         1.9,
@@ -550,7 +550,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 88.152,
+      "t": 96.014,
       "pos": [
         0,
         1.8,
@@ -568,10 +568,10 @@ export const script: VideoScript = {
     {
       "id": "e01",
       "start": 0.0,
-      "end": 5.563,
-      "caption": "大事な日の朝、\n彼の[[Tシャツ]]を…",
-      "narration": "大事な日の朝。彼が置いていった、Tシャツを、なんとなく、手に取った。",
-      "audioSec": 5.483,
+      "end": 5.518,
+      "caption": "長電話、\n[[切り時]]が分からない",
+      "narration": "楽しい電話なのに、切るタイミングが、分からない。そんな夜、ありませんか？",
+      "audioSec": 5.438,
       "cafe": {
         "pairs": [
           {
@@ -581,16 +581,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "closet_shirt_shelf"
+        "place": "sofa_phone_night"
       }
     },
     {
       "id": "e02",
-      "start": 5.563,
-      "end": 11.466,
-      "caption": "においで\n[[落ち着く]]？",
-      "narration": "実は、恋人のにおいで、ストレスが、やわらぐかもしれない、という研究があります。",
-      "audioSec": 5.863,
+      "start": 5.518,
+      "end": 12.04,
+      "caption": "実は\n[[ほぼ一致しない]]",
+      "narration": "実は、会話が、二人の終わらせたいタイミングで終わることは、ほとんどない、という研究があります。",
+      "audioSec": 6.483,
       "cafe": {
         "pairs": [
           {
@@ -600,16 +600,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "laundry_balcony_morning"
+        "place": "station_gate_farewell"
       }
     },
     {
       "id": "e03",
-      "start": 11.466,
-      "end": 14.698,
-      "caption": "[[96組]]の\nカップルの実験",
-      "narration": "調べたのは、九十六組の、カップルです。",
-      "audioSec": 3.193,
+      "start": 12.04,
+      "end": 15.475,
+      "caption": "[[932件]]の会話を\n調べた",
+      "narration": "調べたのは、九百三十二件の、会話です。",
+      "audioSec": 3.395,
       "cafe": {
         "pairs": [
           {
@@ -619,23 +619,23 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "bakery_oven_counter"
+        "place": "ramen_counter_late"
       },
       "stat": {
-        "big": "96組",
+        "big": "932件",
         "lines": [
-          "恋人どうし・女性がにおいをかぐ",
-          "彼が着たシャツ/他人/新品"
+          "恋人・友人・家族との会話",
+          "初対面どうしの会話"
         ]
       }
     },
     {
       "id": "e04",
-      "start": 14.698,
-      "end": 20.699,
-      "caption": "彼が[[24時間]]\n着たシャツ",
-      "narration": "男性に、二十四時間、シャツを着てもらい、女性が、そのにおいを、かぎました。",
-      "audioSec": 5.96,
+      "start": 15.475,
+      "end": 21.569,
+      "caption": "1つ目は\n[[直近の会話]]",
+      "narration": "一つは、恋人や友人、家族との、直近の会話を、思い出して答えるものです。",
+      "audioSec": 6.053,
       "cafe": {
         "pairs": [
           {
@@ -645,16 +645,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "laundry_room_dryer"
+        "place": "bookstore_corner_evening"
       }
     },
     {
       "id": "e05",
-      "start": 20.699,
-      "end": 27.178,
-      "caption": "シャツは\n[[3種類]]",
-      "narration": "シャツは、三種類。恋人が着たもの、知らない人が着たもの、着ていない、新品です。",
-      "audioSec": 6.44,
+      "start": 21.569,
+      "end": 25.745,
+      "caption": "2つ目は\n[[初対面の実験]]",
+      "narration": "もう一つは、初めて会う二人が、研究室で話す実験です。",
+      "audioSec": 4.136,
       "cafe": {
         "pairs": [
           {
@@ -664,16 +664,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "perfume_counter"
+        "place": "lab_two_chairs"
       }
     },
     {
       "id": "e06",
-      "start": 27.178,
-      "end": 30.518,
-      "caption": "どれかは\n[[知らされない]]",
-      "narration": "どのシャツかは、女性には、伝えられませんでした。",
-      "audioSec": 3.299,
+      "start": 25.745,
+      "end": 33.965,
+      "caption": "いつ終わりたかったか\n[[答えた]]",
+      "narration": "話したあとで、自分は、いつ終わりたかったか。相手は、いつ終わりたかったと思うか。それを、答えてもらいました。",
+      "audioSec": 8.18,
       "cafe": {
         "pairs": [
           {
@@ -683,16 +683,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "flower_shop_front"
+        "place": "survey_laptop_desk"
       }
     },
     {
       "id": "e07",
-      "start": 30.518,
-      "end": 36.44,
-      "caption": "そのあと\n[[緊張する課題]]",
-      "narration": "そのあと、模擬の面接と、暗算という、緊張する課題を、行いました。",
-      "audioSec": 5.882,
+      "start": 33.965,
+      "end": 39.555,
+      "caption": "同時に終わりたい\nは[[ほぼゼロ]]",
+      "narration": "すると、二人が、同時に終わりたいと思っていた会話は、ほとんどありませんでした。",
+      "audioSec": 5.551,
       "cafe": {
         "pairs": [
           {
@@ -702,16 +702,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "elevator_office_lobby"
+        "place": "convenience_store_front"
       }
     },
     {
       "id": "e08",
-      "start": 36.44,
-      "end": 41.992,
-      "caption": "恋人のシャツは\n[[ストレス低め]]",
-      "narration": "すると、恋人のシャツをかいだ女性は、ストレスを感じる度合いが、低めでした。",
-      "audioSec": 5.512,
+      "start": 39.555,
+      "end": 44.98,
+      "caption": "片方だけ\n[[終わりたかった]]",
+      "narration": "片方だけが、そろそろ終わりたい、と思っていた会話は、少なくありませんでした。",
+      "audioSec": 5.385,
       "cafe": {
         "pairs": [
           {
@@ -721,16 +721,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "exam_desk_hall"
+        "place": "riverside_bench_dusk"
       }
     },
     {
       "id": "e09",
-      "start": 41.992,
-      "end": 46.302,
-      "caption": "知らない人の\nシャツは…",
-      "narration": "知らない人のシャツでは、ストレスのホルモンが、高めになっていました。",
-      "audioSec": 4.27,
+      "start": 44.98,
+      "end": 50.984,
+      "caption": "望んだ長さと\n[[半分ズレ]]",
+      "narration": "望んだ長さと、実際の長さは、会話の、およそ半分も、ズレていました。",
+      "audioSec": 5.964,
       "cafe": {
         "pairs": [
           {
@@ -740,16 +740,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "rainy_bus_stop_evening"
+        "place": "cinema_lobby_exit"
       }
     },
     {
       "id": "e10",
-      "start": 46.302,
-      "end": 50.842,
-      "caption": "気づけた人は\n[[さらに低め]]",
-      "narration": "恋人のシャツだと、気づけた人は、そのホルモンも、低めでした。",
-      "audioSec": 4.5,
+      "start": 50.984,
+      "end": 55.828,
+      "caption": "相手の本音は\n[[分からない]]",
+      "narration": "そして、相手が、いつ終わりたいのかは、ほとんど分かっていませんでした。",
+      "audioSec": 4.804,
       "cafe": {
         "pairs": [
           {
@@ -759,16 +759,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "phone_call_stairwell"
+        "place": "observation_deck_night"
       }
     },
     {
       "id": "e11",
-      "start": 50.842,
-      "end": 56.358,
-      "caption": "理由は\n[[安心]]かも",
-      "narration": "研究者は、知らない人のにおいには、人は警戒しやすいから、と考えています。",
-      "audioSec": 5.476,
+      "start": 55.828,
+      "end": 61.837,
+      "caption": "理由は\n[[言い出しにくい]]",
+      "narration": "研究者は、終わりたい気持ちを、お互いに、言い出しにくいからだ、と考えています。",
+      "audioSec": 5.969,
       "cafe": {
         "pairs": [
           {
@@ -778,16 +778,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "winter_scarf_shop"
+        "place": "park_fountain_dusk"
       }
     },
     {
       "id": "e12",
-      "start": 56.358,
-      "end": 62.698,
-      "caption": "彼のシャツを\n[[そばに]]",
-      "narration": "緊張する日の前は、彼が着たシャツを、そばに置いてみる。これは、制作側の提案です。",
-      "audioSec": 6.3,
+      "start": 61.837,
+      "end": 69.428,
+      "caption": "先に\n[[楽しかった、と]]",
+      "narration": "そろそろ切るね、今日、楽しかった。そう、先に言ってみる。これは、制作側の提案です。",
+      "audioSec": 7.551,
       "cafe": {
         "pairs": [
           {
@@ -797,16 +797,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "pillow_bedroom_night"
+        "place": "balcony_night_call"
       }
     },
     {
       "id": "e13",
-      "start": 62.698,
-      "end": 66.865,
-      "caption": "彼には[[内緒]]？",
-      "narration": "彼には、ちょっと、言いにくい、秘密かもしれませんね。",
-      "audioSec": 4.127,
+      "start": 69.428,
+      "end": 72.583,
+      "caption": "彼も\n[[言い出せない]]だけ？",
+      "narration": "彼も、言い出せないだけ、かもしれませんね。",
+      "audioSec": 3.115,
       "cafe": {
         "pairs": [
           {
@@ -816,16 +816,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "clothesline_rooftop_sunset"
+        "place": "train_window_night"
       }
     },
     {
       "id": "e14",
-      "start": 66.865,
-      "end": 72.653,
-      "caption": "においを\nかいだのは[[女性]]だけ",
-      "narration": "ただし、においをかいだのは、女性だけです。男性の結果は、分かっていません。",
-      "audioSec": 5.747,
+      "start": 72.583,
+      "end": 76.516,
+      "caption": "希望は\n[[自己申告]]",
+      "narration": "ただし、会話の長さの希望は、自分で答えたものです。",
+      "audioSec": 3.893,
       "cafe": {
         "pairs": [
           {
@@ -835,16 +835,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "presentation_podium_stage"
+        "place": "cafe_terrace_clock"
       }
     },
     {
       "id": "e15",
-      "start": 72.653,
-      "end": 78.485,
+      "start": 76.516,
+      "end": 84.251,
       "caption": "[[言い切れない]]",
-      "narration": "ストレスの度合いは、自分で答えたものです。人や場面で、結果は変わるかもしれません。",
-      "audioSec": 5.792,
+      "narration": "参加者は、ネットの調査と、大学の研究に集まった人たちで、人や場面で、結果は変わるかもしれません。",
+      "audioSec": 7.696,
       "cafe": {
         "pairs": [
           {
@@ -854,16 +854,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "train_platform_rush"
+        "place": "campus_lawn_noon"
       }
     },
     {
       "id": "e16",
-      "start": 78.485,
-      "end": 82.491,
-      "caption": "彼のにおいで\n[[落ち着いた]]こと",
-      "narration": "あなたは、彼のにおいで、ほっとしたこと、ありますか？",
-      "audioSec": 3.966,
+      "start": 84.251,
+      "end": 90.353,
+      "caption": "あなたは\n[[自分から切る派]]？",
+      "narration": "あなたは、電話を、自分から切る派？それとも、相手が切るのを、待つ派？",
+      "audioSec": 6.062,
       "cafe": {
         "pairs": [
           {
@@ -873,13 +873,13 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "camping_tent_night"
+        "place": "quiet_study_hall"
       }
     },
     {
       "id": "e17",
-      "start": 82.491,
-      "end": 84.646,
+      "start": 90.353,
+      "end": 92.508,
       "caption": "[[コメント]]で\n教えてね",
       "narration": "コメントで、教えてくださいね。",
       "audioSec": 2.114,
@@ -892,13 +892,13 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "morning_kitchen_toast"
+        "place": "sunset_pier_end"
       }
     },
     {
       "id": "e18",
-      "start": 84.646,
-      "end": 88.186,
+      "start": 92.508,
+      "end": 96.048,
       "caption": "最後まで\n[[ありがとう]]",
       "narration": "最後まで、見てくれて、ありがとう。",
       "audioSec": 2.6,
@@ -912,7 +912,7 @@ export const script: VideoScript = {
             "hearts": true
           }
         ],
-        "place": "cozy_window_seat_evening"
+        "place": "snowy_street_lamp_night"
       }
     }
   ]
