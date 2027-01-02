@@ -1,0 +1,323 @@
+{
+ "title": "気になる人に深い話をしたら引かれる?初対面でも深い話のほうが楽しい研究",
+ "note": "心理学の研究の紹介です(個人差があります)",
+ "sources": [
+  "Kardas, Kumar & Epley (2021/2022) Overly shallow? Miscalibrated expectations create a barrier to deeper conversation. JPSP (APAプレスリリースと報道記事で確認、論文本文は未確認)"
+ ],
+ "beats": [
+  {
+   "id": "e01",
+   "shot": "CF7",
+   "caption": "気になる人と\n[[天気の話]]ばかり",
+   "narration": "気になる人との、初めてのごはん。天気の話ばかりで、盛り上がらない。そんな夜、ありませんか？",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.4,
+       2.3
+      ]
+     }
+    ],
+    "place": "bistro_window_table"
+   }
+  },
+  {
+   "id": "e02",
+   "shot": "CF4",
+   "caption": "深い話は\n[[引かれそう]]",
+   "narration": "もっと深い話を聞きたいけれど、引かれそうで、踏み込めない。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.33,
+       2.23
+      ]
+     }
+    ],
+    "place": "rainy_eaves_entrance"
+   }
+  },
+  {
+   "id": "e03",
+   "shot": "CF1",
+   "caption": "実は\n[[深い話のほうが]]",
+   "narration": "実は、深い話のほうが、思ったより、うまくいく、という研究があります。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.26,
+       2.16
+      ]
+     }
+    ],
+    "place": "card_deck_cafe_table"
+   }
+  },
+  {
+   "id": "e04",
+   "shot": "CF6",
+   "caption": "[[12の実験]]\n1800人以上",
+   "narration": "調べたのは、十二の実験、千八百人以上です。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.19,
+       2.09
+      ]
+     }
+    ],
+    "place": "paired_desks_classroom"
+   },
+   "stat": {
+    "big": "1800人以上",
+    "lines": [
+     "12の実験",
+     "初対面どうしが中心"
+    ]
+   }
+  },
+  {
+   "id": "e05",
+   "shot": "CF7",
+   "caption": "初対面の二人が\n[[ペアで話す]]",
+   "narration": "多くの実験では、初めて会う二人が、ペアで話しました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.12,
+       2.02
+      ]
+     }
+    ],
+    "place": "reception_clipboard_desk"
+   }
+  },
+  {
+   "id": "e06",
+   "shot": "CF4",
+   "caption": "浅い質問は\n[[今日の天気]]",
+   "narration": "浅い質問は、たとえば、今日の天気について、どう思うか。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       2.05,
+       1.95
+      ]
+     }
+    ],
+    "place": "weather_tv_lounge"
+   }
+  },
+  {
+   "id": "e07",
+   "shot": "CF1",
+   "caption": "深い質問は\n[[人前で泣いた時]]",
+   "narration": "深い質問は、たとえば、人の前で泣いた時のことを、話してみて。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.98,
+       1.88
+      ]
+     }
+    ],
+    "place": "soft_tissue_lounge"
+   }
+  },
+  {
+   "id": "e08",
+   "shot": "CF6",
+   "caption": "話す前に\n[[予想]]を答える",
+   "narration": "話す前に、気まずさや、つながりを、予想してもらい、話したあとで、実際を答えてもらいました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.91,
+       1.81
+      ]
+     }
+    ],
+    "place": "partition_booths_hall"
+   }
+  },
+  {
+   "id": "e09",
+   "shot": "CF7",
+   "caption": "深い話でも\n[[予想より良い]]",
+   "narration": "すると、深い話でも、予想より気まずくなく、予想より、つながりを感じていました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.84,
+       1.74
+      ]
+     }
+    ],
+    "place": "garden_gazebo_afternoon"
+   }
+  },
+  {
+   "id": "e10",
+   "shot": "CF4",
+   "caption": "その差は\n[[深い話のほうが大きい]]",
+   "narration": "その差は、浅い話より、深い話のほうが、大きかったそうです。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.77,
+       1.67
+      ]
+     }
+    ],
+    "place": "seesaw_playground_dusk"
+   }
+  },
+  {
+   "id": "e11",
+   "shot": "CF1",
+   "caption": "相手の興味を\n[[低く見積もった]]",
+   "narration": "そして、相手が自分の話を、聞きたいと思う気持ちを、人は、低く見積もっていました。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.7,
+       1.6
+      ]
+     }
+    ],
+    "place": "carousel_plaza_night"
+   }
+  },
+  {
+   "id": "e12",
+   "shot": "CF6",
+   "caption": "体験後は\n[[深い話を選ぶ人]]が多い",
+   "narration": "両方を体験したあとは、深い話のほうがよかった、と答えた人が、多かったそうです。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.63,
+       1.53
+      ]
+     }
+    ],
+    "place": "two_doors_corridor"
+   }
+  },
+  {
+   "id": "e13",
+   "shot": "CF7",
+   "caption": "最近\n[[嬉しかったこと]]は？",
+   "narration": "たとえば、最近、ちょっと嬉しかったこと、何？と聞いてみる。これは、制作側の提案です。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.56,
+       1.46
+      ]
+     }
+    ],
+    "place": "lantern_bridge_night"
+   }
+  },
+  {
+   "id": "e14",
+   "shot": "CF4",
+   "caption": "彼も\n[[聞いてほしい]]かも",
+   "narration": "彼も、聞いてほしい話が、あるのかもしれませんね。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.49,
+       1.39
+      ]
+     }
+    ],
+    "place": "tram_stop_evening"
+   }
+  },
+  {
+   "id": "e15",
+   "shot": "CF1",
+   "caption": "恋愛の結果とは\n[[限らない]]",
+   "narration": "ただし、質問を、研究者が決めた実験もあり、恋愛の場面の結果とは、限りません。人や場面で、結果は変わるかもしれません。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.42,
+       1.32
+      ]
+     }
+    ],
+    "place": "archive_shelves_window"
+   }
+  },
+  {
+   "id": "e16",
+   "shot": "CF6",
+   "caption": "あなたは\n[[深い話できる派]]？",
+   "narration": "あなたは、初対面で、深い話、できる派？それとも、浅い話から、派？",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.35,
+       1.25
+      ]
+     }
+    ],
+    "place": "rooftop_garden_sunset"
+   }
+  },
+  {
+   "id": "e17",
+   "shot": "CF7",
+   "caption": "[[コメント]]で\n教えてね",
+   "narration": "コメントで、教えてくださいね。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.28,
+       1.18
+      ]
+     }
+    ],
+    "place": "hill_bench_starry"
+   }
+  },
+  {
+   "id": "e18",
+   "shot": "CF4",
+   "caption": "最後まで\n[[ありがとう]]",
+   "narration": "最後まで、見てくれて、ありがとう。",
+   "cafe": {
+    "pairs": [
+     {
+      "gap": [
+       1.21,
+       1.11
+      ],
+      "hearts": true
+     }
+    ],
+    "place": "light_tunnel_walk_night"
+   }
+  }
+ ]
+}
