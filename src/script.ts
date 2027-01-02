@@ -48,15 +48,15 @@ export type VideoScript = {
 };
 
 export const script: VideoScript = {
-  "title": "電話の切り時が分からない?会話は二人が望むタイミングで終わらない研究",
+  "title": "気になる人に深い話をしたら引かれる?初対面でも深い話のほうが楽しい研究",
   "fps": 30,
-  "durationSec": 96.048,
+  "durationSec": 97.151,
   "pairCount": 10,
   "matchStart": 0.2,
   "matchEnd": 2.6,
   "note": "心理学の研究の紹介です(個人差があります)",
   "sources": [
-    "Mastroianni, Gilbert, Cooney & Wilson (2021) Do conversations end when people want them to? PNAS (PMCの論文本文で確認)"
+    "Kardas, Kumar & Epley (2021/2022) Overly shallow? Miscalibrated expectations create a barrier to deeper conversation. JPSP (APAプレスリリースと報道記事で確認、論文本文は未確認)"
   ],
   "cameraKeys": [
     {
@@ -74,7 +74,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 5.484,
+      "t": 6.997,
       "pos": [
         0,
         2.3,
@@ -88,7 +88,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 5.518,
+      "t": 7.031,
       "pos": [
         0,
         1.9,
@@ -102,7 +102,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 12.006,
+      "t": 11.043,
       "pos": [
         0,
         1.8,
@@ -116,7 +116,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 12.04,
+      "t": 11.077,
       "pos": [
         0,
         3.4,
@@ -130,7 +130,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 15.441,
+      "t": 16.679,
       "pos": [
         0,
         2.8,
@@ -144,7 +144,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 15.475,
+      "t": 16.713,
       "pos": [
         5.5,
         2.2,
@@ -158,7 +158,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 21.535,
+      "t": 20.562,
       "pos": [
         4.2,
         2.0,
@@ -172,7 +172,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 21.569,
+      "t": 20.596,
       "pos": [
         0,
         2.6,
@@ -186,7 +186,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 25.711,
+      "t": 24.513,
       "pos": [
         0,
         2.3,
@@ -200,7 +200,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 25.745,
+      "t": 24.547,
       "pos": [
         0,
         1.9,
@@ -214,7 +214,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 33.931,
+      "t": 29.0,
       "pos": [
         0,
         1.8,
@@ -228,7 +228,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 33.965,
+      "t": 29.034,
       "pos": [
         0,
         3.4,
@@ -242,7 +242,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 39.521,
+      "t": 33.701,
       "pos": [
         0,
         2.8,
@@ -256,7 +256,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 39.555,
+      "t": 33.735,
       "pos": [
         5.5,
         2.2,
@@ -270,7 +270,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 44.946,
+      "t": 40.851,
       "pos": [
         4.2,
         2.0,
@@ -284,7 +284,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 44.98,
+      "t": 40.885,
       "pos": [
         0,
         2.6,
@@ -298,7 +298,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 50.95,
+      "t": 47.175,
       "pos": [
         0,
         2.3,
@@ -312,7 +312,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 50.984,
+      "t": 47.209,
       "pos": [
         0,
         1.9,
@@ -326,7 +326,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 55.794,
+      "t": 51.933,
       "pos": [
         0,
         1.8,
@@ -340,7 +340,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 55.828,
+      "t": 51.967,
       "pos": [
         0,
         3.4,
@@ -354,7 +354,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 61.803,
+      "t": 58.054,
       "pos": [
         0,
         2.8,
@@ -368,7 +368,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 61.837,
+      "t": 58.088,
       "pos": [
         5.5,
         2.2,
@@ -382,7 +382,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 69.394,
+      "t": 63.823,
       "pos": [
         4.2,
         2.0,
@@ -396,7 +396,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 69.428,
+      "t": 63.857,
       "pos": [
         0,
         2.6,
@@ -410,7 +410,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 72.549,
+      "t": 71.436,
       "pos": [
         0,
         2.3,
@@ -424,7 +424,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 72.583,
+      "t": 71.47,
       "pos": [
         0,
         1.9,
@@ -438,7 +438,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 76.482,
+      "t": 75.037,
       "pos": [
         0,
         1.8,
@@ -452,7 +452,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 76.516,
+      "t": 75.071,
       "pos": [
         0,
         3.4,
@@ -466,7 +466,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 84.217,
+      "t": 84.595,
       "pos": [
         0,
         2.8,
@@ -480,7 +480,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 84.251,
+      "t": 84.629,
       "pos": [
         5.5,
         2.2,
@@ -494,7 +494,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 90.319,
+      "t": 91.423,
       "pos": [
         4.2,
         2.0,
@@ -508,7 +508,7 @@ export const script: VideoScript = {
       "fov": 44
     },
     {
-      "t": 90.353,
+      "t": 91.457,
       "pos": [
         0,
         2.6,
@@ -522,7 +522,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 92.474,
+      "t": 93.577,
       "pos": [
         0,
         2.3,
@@ -536,7 +536,7 @@ export const script: VideoScript = {
       "fov": 46
     },
     {
-      "t": 92.508,
+      "t": 93.611,
       "pos": [
         0,
         1.9,
@@ -550,7 +550,7 @@ export const script: VideoScript = {
       "fov": 42
     },
     {
-      "t": 96.014,
+      "t": 97.117,
       "pos": [
         0,
         1.8,
@@ -568,10 +568,10 @@ export const script: VideoScript = {
     {
       "id": "e01",
       "start": 0.0,
-      "end": 5.518,
-      "caption": "長電話、\n[[切り時]]が分からない",
-      "narration": "楽しい電話なのに、切るタイミングが、分からない。そんな夜、ありませんか？",
-      "audioSec": 5.438,
+      "end": 7.031,
+      "caption": "気になる人と\n[[天気の話]]ばかり",
+      "narration": "気になる人との、初めてのごはん。天気の話ばかりで、盛り上がらない。そんな夜、ありませんか？",
+      "audioSec": 6.951,
       "cafe": {
         "pairs": [
           {
@@ -581,16 +581,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "sofa_phone_night"
+        "place": "bistro_window_table"
       }
     },
     {
       "id": "e02",
-      "start": 5.518,
-      "end": 12.04,
-      "caption": "実は\n[[ほぼ一致しない]]",
-      "narration": "実は、会話が、二人の終わらせたいタイミングで終わることは、ほとんどない、という研究があります。",
-      "audioSec": 6.483,
+      "start": 7.031,
+      "end": 11.077,
+      "caption": "深い話は\n[[引かれそう]]",
+      "narration": "もっと深い話を聞きたいけれど、引かれそうで、踏み込めない。",
+      "audioSec": 4.007,
       "cafe": {
         "pairs": [
           {
@@ -600,16 +600,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "station_gate_farewell"
+        "place": "rainy_eaves_entrance"
       }
     },
     {
       "id": "e03",
-      "start": 12.04,
-      "end": 15.475,
-      "caption": "[[932件]]の会話を\n調べた",
-      "narration": "調べたのは、九百三十二件の、会話です。",
-      "audioSec": 3.395,
+      "start": 11.077,
+      "end": 16.713,
+      "caption": "実は\n[[深い話のほうが]]",
+      "narration": "実は、深い話のほうが、思ったより、うまくいく、という研究があります。",
+      "audioSec": 5.596,
       "cafe": {
         "pairs": [
           {
@@ -619,23 +619,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "ramen_counter_late"
-      },
-      "stat": {
-        "big": "932件",
-        "lines": [
-          "恋人・友人・家族との会話",
-          "初対面どうしの会話"
-        ]
+        "place": "card_deck_cafe_table"
       }
     },
     {
       "id": "e04",
-      "start": 15.475,
-      "end": 21.569,
-      "caption": "1つ目は\n[[直近の会話]]",
-      "narration": "一つは、恋人や友人、家族との、直近の会話を、思い出して答えるものです。",
-      "audioSec": 6.053,
+      "start": 16.713,
+      "end": 20.596,
+      "caption": "[[12の実験]]\n1800人以上",
+      "narration": "調べたのは、十二の実験、千八百人以上です。",
+      "audioSec": 3.843,
       "cafe": {
         "pairs": [
           {
@@ -645,16 +638,23 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "bookstore_corner_evening"
+        "place": "paired_desks_classroom"
+      },
+      "stat": {
+        "big": "1800人以上",
+        "lines": [
+          "12の実験",
+          "初対面どうしが中心"
+        ]
       }
     },
     {
       "id": "e05",
-      "start": 21.569,
-      "end": 25.745,
-      "caption": "2つ目は\n[[初対面の実験]]",
-      "narration": "もう一つは、初めて会う二人が、研究室で話す実験です。",
-      "audioSec": 4.136,
+      "start": 20.596,
+      "end": 24.547,
+      "caption": "初対面の二人が\n[[ペアで話す]]",
+      "narration": "多くの実験では、初めて会う二人が、ペアで話しました。",
+      "audioSec": 3.911,
       "cafe": {
         "pairs": [
           {
@@ -664,16 +664,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "lab_two_chairs"
+        "place": "reception_clipboard_desk"
       }
     },
     {
       "id": "e06",
-      "start": 25.745,
-      "end": 33.965,
-      "caption": "いつ終わりたかったか\n[[答えた]]",
-      "narration": "話したあとで、自分は、いつ終わりたかったか。相手は、いつ終わりたかったと思うか。それを、答えてもらいました。",
-      "audioSec": 8.18,
+      "start": 24.547,
+      "end": 29.034,
+      "caption": "浅い質問は\n[[今日の天気]]",
+      "narration": "浅い質問は、たとえば、今日の天気について、どう思うか。",
+      "audioSec": 4.447,
       "cafe": {
         "pairs": [
           {
@@ -683,16 +683,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "survey_laptop_desk"
+        "place": "weather_tv_lounge"
       }
     },
     {
       "id": "e07",
-      "start": 33.965,
-      "end": 39.555,
-      "caption": "同時に終わりたい\nは[[ほぼゼロ]]",
-      "narration": "すると、二人が、同時に終わりたいと思っていた会話は、ほとんどありませんでした。",
-      "audioSec": 5.551,
+      "start": 29.034,
+      "end": 33.735,
+      "caption": "深い質問は\n[[人前で泣いた時]]",
+      "narration": "深い質問は、たとえば、人の前で泣いた時のことを、話してみて。",
+      "audioSec": 4.661,
       "cafe": {
         "pairs": [
           {
@@ -702,16 +702,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "convenience_store_front"
+        "place": "soft_tissue_lounge"
       }
     },
     {
       "id": "e08",
-      "start": 39.555,
-      "end": 44.98,
-      "caption": "片方だけ\n[[終わりたかった]]",
-      "narration": "片方だけが、そろそろ終わりたい、と思っていた会話は、少なくありませんでした。",
-      "audioSec": 5.385,
+      "start": 33.735,
+      "end": 40.885,
+      "caption": "話す前に\n[[予想]]を答える",
+      "narration": "話す前に、気まずさや、つながりを、予想してもらい、話したあとで、実際を答えてもらいました。",
+      "audioSec": 7.11,
       "cafe": {
         "pairs": [
           {
@@ -721,16 +721,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "riverside_bench_dusk"
+        "place": "partition_booths_hall"
       }
     },
     {
       "id": "e09",
-      "start": 44.98,
-      "end": 50.984,
-      "caption": "望んだ長さと\n[[半分ズレ]]",
-      "narration": "望んだ長さと、実際の長さは、会話の、およそ半分も、ズレていました。",
-      "audioSec": 5.964,
+      "start": 40.885,
+      "end": 47.209,
+      "caption": "深い話でも\n[[予想より良い]]",
+      "narration": "すると、深い話でも、予想より気まずくなく、予想より、つながりを感じていました。",
+      "audioSec": 6.284,
       "cafe": {
         "pairs": [
           {
@@ -740,16 +740,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "cinema_lobby_exit"
+        "place": "garden_gazebo_afternoon"
       }
     },
     {
       "id": "e10",
-      "start": 50.984,
-      "end": 55.828,
-      "caption": "相手の本音は\n[[分からない]]",
-      "narration": "そして、相手が、いつ終わりたいのかは、ほとんど分かっていませんでした。",
-      "audioSec": 4.804,
+      "start": 47.209,
+      "end": 51.967,
+      "caption": "その差は\n[[深い話のほうが大きい]]",
+      "narration": "その差は、浅い話より、深い話のほうが、大きかったそうです。",
+      "audioSec": 4.718,
       "cafe": {
         "pairs": [
           {
@@ -759,16 +759,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "observation_deck_night"
+        "place": "seesaw_playground_dusk"
       }
     },
     {
       "id": "e11",
-      "start": 55.828,
-      "end": 61.837,
-      "caption": "理由は\n[[言い出しにくい]]",
-      "narration": "研究者は、終わりたい気持ちを、お互いに、言い出しにくいからだ、と考えています。",
-      "audioSec": 5.969,
+      "start": 51.967,
+      "end": 58.088,
+      "caption": "相手の興味を\n[[低く見積もった]]",
+      "narration": "そして、相手が自分の話を、聞きたいと思う気持ちを、人は、低く見積もっていました。",
+      "audioSec": 6.082,
       "cafe": {
         "pairs": [
           {
@@ -778,16 +778,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "park_fountain_dusk"
+        "place": "carousel_plaza_night"
       }
     },
     {
       "id": "e12",
-      "start": 61.837,
-      "end": 69.428,
-      "caption": "先に\n[[楽しかった、と]]",
-      "narration": "そろそろ切るね、今日、楽しかった。そう、先に言ってみる。これは、制作側の提案です。",
-      "audioSec": 7.551,
+      "start": 58.088,
+      "end": 63.857,
+      "caption": "体験後は\n[[深い話を選ぶ人]]が多い",
+      "narration": "両方を体験したあとは、深い話のほうがよかった、と答えた人が、多かったそうです。",
+      "audioSec": 5.729,
       "cafe": {
         "pairs": [
           {
@@ -797,16 +797,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "balcony_night_call"
+        "place": "two_doors_corridor"
       }
     },
     {
       "id": "e13",
-      "start": 69.428,
-      "end": 72.583,
-      "caption": "彼も\n[[言い出せない]]だけ？",
-      "narration": "彼も、言い出せないだけ、かもしれませんね。",
-      "audioSec": 3.115,
+      "start": 63.857,
+      "end": 71.47,
+      "caption": "最近\n[[嬉しかったこと]]は？",
+      "narration": "たとえば、最近、ちょっと嬉しかったこと、何？と聞いてみる。これは、制作側の提案です。",
+      "audioSec": 7.573,
       "cafe": {
         "pairs": [
           {
@@ -816,16 +816,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "train_window_night"
+        "place": "lantern_bridge_night"
       }
     },
     {
       "id": "e14",
-      "start": 72.583,
-      "end": 76.516,
-      "caption": "希望は\n[[自己申告]]",
-      "narration": "ただし、会話の長さの希望は、自分で答えたものです。",
-      "audioSec": 3.893,
+      "start": 71.47,
+      "end": 75.071,
+      "caption": "彼も\n[[聞いてほしい]]かも",
+      "narration": "彼も、聞いてほしい話が、あるのかもしれませんね。",
+      "audioSec": 3.56,
       "cafe": {
         "pairs": [
           {
@@ -835,16 +835,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "cafe_terrace_clock"
+        "place": "tram_stop_evening"
       }
     },
     {
       "id": "e15",
-      "start": 76.516,
-      "end": 84.251,
-      "caption": "[[言い切れない]]",
-      "narration": "参加者は、ネットの調査と、大学の研究に集まった人たちで、人や場面で、結果は変わるかもしれません。",
-      "audioSec": 7.696,
+      "start": 75.071,
+      "end": 84.629,
+      "caption": "恋愛の結果とは\n[[限らない]]",
+      "narration": "ただし、質問を、研究者が決めた実験もあり、恋愛の場面の結果とは、限りません。人や場面で、結果は変わるかもしれません。",
+      "audioSec": 9.519,
       "cafe": {
         "pairs": [
           {
@@ -854,16 +854,16 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "campus_lawn_noon"
+        "place": "archive_shelves_window"
       }
     },
     {
       "id": "e16",
-      "start": 84.251,
-      "end": 90.353,
-      "caption": "あなたは\n[[自分から切る派]]？",
-      "narration": "あなたは、電話を、自分から切る派？それとも、相手が切るのを、待つ派？",
-      "audioSec": 6.062,
+      "start": 84.629,
+      "end": 91.457,
+      "caption": "あなたは\n[[深い話できる派]]？",
+      "narration": "あなたは、初対面で、深い話、できる派？それとも、浅い話から、派？",
+      "audioSec": 6.788,
       "cafe": {
         "pairs": [
           {
@@ -873,13 +873,13 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "quiet_study_hall"
+        "place": "rooftop_garden_sunset"
       }
     },
     {
       "id": "e17",
-      "start": 90.353,
-      "end": 92.508,
+      "start": 91.457,
+      "end": 93.611,
       "caption": "[[コメント]]で\n教えてね",
       "narration": "コメントで、教えてくださいね。",
       "audioSec": 2.114,
@@ -892,13 +892,13 @@ export const script: VideoScript = {
             ]
           }
         ],
-        "place": "sunset_pier_end"
+        "place": "hill_bench_starry"
       }
     },
     {
       "id": "e18",
-      "start": 92.508,
-      "end": 96.048,
+      "start": 93.611,
+      "end": 97.151,
       "caption": "最後まで\n[[ありがとう]]",
       "narration": "最後まで、見てくれて、ありがとう。",
       "audioSec": 2.6,
@@ -912,7 +912,7 @@ export const script: VideoScript = {
             "hearts": true
           }
         ],
-        "place": "snowy_street_lamp_night"
+        "place": "light_tunnel_walk_night"
       }
     }
   ]
